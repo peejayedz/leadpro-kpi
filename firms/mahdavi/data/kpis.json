@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:37:22.601Z",
+  "generatedAt": "2026-11-29T06:07:25.161Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -21,8 +21,8 @@
   "periods": {
     "today": {
       "label": "Today",
-      "from": 1795845600000,
-      "to": 1795930642601,
+      "from": 1795932000000,
+      "to": 1795932445161,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -160,8 +160,8 @@
     },
     "yesterday": {
       "label": "Yesterday",
-      "from": 1795759200000,
-      "to": 1795845600000,
+      "from": 1795845600000,
+      "to": 1795932000000,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -230,13 +230,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 0,
         "contacted": 0,
-        "contactRatePct": 0,
+        "contactRatePct": null,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": 0,
+        "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -255,40 +255,18 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": 0,
+        "leadToSignedPct": null,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Houston",
-            1,
-            0
-          ],
-          [
-            "Website Number Pool - Houston",
-            1,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            3,
-            0
-          ]
-        ],
-        "attributedLeads": 3,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
         "stageMoved": 0,
-        "attributionPct": 100,
+        "attributionPct": null,
         "funnel": [
           [
             "New leads",
-            3,
+            0,
             "newLeads",
             null
           ],
@@ -322,7 +300,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1795413600000,
-      "to": 1795930642601,
+      "to": 1795932445161,
       "current": {
         "totalLeads": 46,
         "contacted": 0,
@@ -772,8 +750,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795325842601,
-      "to": 1795930642601,
+      "from": 1795327645161,
+      "to": 1795932445161,
       "current": {
         "totalLeads": 47,
         "contacted": 0,
@@ -990,8 +968,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793338642601,
-      "to": 1795930642601,
+      "from": 1793340445161,
+      "to": 1795932445161,
       "current": {
         "totalLeads": 181,
         "contacted": 0,
@@ -1208,8 +1186,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788154642601,
-      "to": 1795930642601,
+      "from": 1788156445161,
+      "to": 1795932445161,
       "current": {
         "totalLeads": 186,
         "contacted": 1,
@@ -1437,7 +1415,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1793509200000,
-      "to": 1795930642601,
+      "to": 1795932445161,
       "current": {
         "totalLeads": 181,
         "contacted": 0,
@@ -1823,7 +1801,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1795930642601,
+      "to": 1795932445161,
       "current": {
         "totalLeads": 182,
         "contacted": 0,
@@ -2243,7 +2221,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-11-29T05:37:22.601Z",
+    "checkedAt": "2026-11-29T06:07:25.161Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
