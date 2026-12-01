@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:37:31.870Z",
+  "generatedAt": "2026-12-01T16:07:30.809Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1796104800000,
-      "to": 1796139451870,
+      "to": 1796141250809,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -33,7 +33,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Houston",
+            1,
+            0
+          ],
+          [
             "Website Number Pool - Houston",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -112,7 +117,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -201,7 +206,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -295,7 +300,7 @@
         "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -356,9 +361,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796018400000,
-      "to": 1796139451870,
+      "to": 1796141250809,
       "current": {
-        "totalLeads": 12,
+        "totalLeads": 13,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -367,7 +372,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -389,7 +394,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            8,
+            9,
             0
           ],
           [
@@ -411,17 +416,17 @@
         "byChannel": [
           [
             "Third Party",
-            12,
+            13,
             0
           ]
         ],
-        "attributedLeads": 12,
+        "attributedLeads": 13,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            12,
+            13,
             "newLeads",
             null
           ],
@@ -461,7 +466,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -565,7 +570,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -664,7 +669,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -766,10 +771,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795534651870,
-      "to": 1796139451870,
+      "from": 1795536450809,
+      "to": 1796141250809,
       "current": {
-        "totalLeads": 37,
+        "totalLeads": 38,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -778,7 +783,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -800,7 +805,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            21,
+            22,
             0
           ],
           [
@@ -827,17 +832,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            38,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 38,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            38,
             "newLeads",
             null
           ],
@@ -877,7 +882,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -984,10 +989,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793547451870,
-      "to": 1796139451870,
+      "from": 1793549250809,
+      "to": 1796141250809,
       "current": {
-        "totalLeads": 193,
+        "totalLeads": 194,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -996,7 +1001,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1018,7 +1023,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            118,
+            119,
             0
           ],
           [
@@ -1060,7 +1065,7 @@
         "byChannel": [
           [
             "Third Party",
-            183,
+            184,
             0
           ],
           [
@@ -1084,13 +1089,13 @@
             0
           ]
         ],
-        "attributedLeads": 193,
+        "attributedLeads": 194,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            193,
+            194,
             "newLeads",
             null
           ],
@@ -1130,7 +1135,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1202,10 +1207,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788363451870,
-      "to": 1796139451870,
+      "from": 1788365250809,
+      "to": 1796141250809,
       "current": {
-        "totalLeads": 197,
+        "totalLeads": 198,
         "contacted": 1,
         "contactRatePct": 0.5,
         "speedToLeadAvgMin": null,
@@ -1214,7 +1219,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -1236,7 +1241,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            118,
+            119,
             0
           ],
           [
@@ -1278,7 +1283,7 @@
         "byChannel": [
           [
             "Third Party",
-            183,
+            184,
             0
           ],
           [
@@ -1302,13 +1307,13 @@
             0
           ]
         ],
-        "attributedLeads": 197,
+        "attributedLeads": 198,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            197,
+            198,
             "newLeads",
             null
           ],
@@ -1348,7 +1353,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 3,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1431,9 +1436,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796139451870,
+      "to": 1796141250809,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1442,7 +1447,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1463,6 +1468,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Houston",
+            1,
+            0
+          ],
+          [
             "Website Number Pool - Houston",
             1,
             0
@@ -1471,17 +1481,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -1521,7 +1531,7 @@
         "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1593,7 +1603,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1727,7 +1737,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1800,9 +1810,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796139451870,
+      "to": 1796141250809,
       "current": {
-        "totalLeads": 194,
+        "totalLeads": 195,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1811,7 +1821,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1833,7 +1843,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            118,
+            119,
             0
           ],
           [
@@ -1875,7 +1885,7 @@
         "byChannel": [
           [
             "Third Party",
-            183,
+            184,
             0
           ],
           [
@@ -1899,13 +1909,13 @@
             0
           ]
         ],
-        "attributedLeads": 194,
+        "attributedLeads": 195,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            194,
+            195,
             "newLeads",
             null
           ],
@@ -1945,7 +1955,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -2039,7 +2049,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2128,7 +2138,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 4,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2220,7 +2230,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-01T15:37:31.870Z",
+    "checkedAt": "2026-12-01T16:07:30.809Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
