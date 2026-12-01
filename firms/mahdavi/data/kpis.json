@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:07:29.501Z",
+  "generatedAt": "2026-12-01T17:37:25.233Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1796104800000,
-      "to": 1796144849501,
+      "to": 1796146645233,
       "current": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Assets",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Houston",
             1,
             0
@@ -67,17 +72,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -366,9 +371,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796018400000,
-      "to": 1796144849501,
+      "to": 1796146645233,
       "current": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -403,6 +408,11 @@
             0
           ],
           [
+            "Google Ads Assets",
+            2,
+            0
+          ],
+          [
             "Website Number Pool - Houston",
             2,
             0
@@ -411,27 +421,22 @@
             "Google Ads Assets - PMAX Houston",
             1,
             0
-          ],
-          [
-            "Google Ads Assets",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            13,
+            14,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -462,7 +467,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 24,
+        "totalLeads": 25,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -493,7 +498,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            15,
+            16,
             0
           ],
           [
@@ -520,17 +525,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            25,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 25,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            25,
             "newLeads",
             null
           ],
@@ -776,8 +781,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795540049501,
-      "to": 1796144849501,
+      "from": 1795541845233,
+      "to": 1796146645233,
       "current": {
         "totalLeads": 35,
         "contacted": 0,
@@ -810,7 +815,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            20,
+            19,
             0
           ],
           [
@@ -820,7 +825,7 @@
           ],
           [
             "Google Ads Assets",
-            3,
+            4,
             0
           ],
           [
@@ -878,7 +883,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 69,
+        "totalLeads": 68,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -914,7 +919,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            17,
+            16,
             0
           ],
           [
@@ -946,7 +951,7 @@
         "byChannel": [
           [
             "Third Party",
-            68,
+            67,
             0
           ],
           [
@@ -955,13 +960,13 @@
             0
           ]
         ],
-        "attributedLeads": 69,
+        "attributedLeads": 68,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            69,
+            68,
             "newLeads",
             null
           ],
@@ -994,10 +999,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793552849501,
-      "to": 1796144849501,
+      "from": 1793554645233,
+      "to": 1796146645233,
       "current": {
-        "totalLeads": 194,
+        "totalLeads": 195,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1038,7 +1043,7 @@
           ],
           [
             "Google Ads Assets",
-            11,
+            12,
             0
           ],
           [
@@ -1070,7 +1075,7 @@
         "byChannel": [
           [
             "Third Party",
-            184,
+            185,
             0
           ],
           [
@@ -1094,13 +1099,13 @@
             0
           ]
         ],
-        "attributedLeads": 194,
+        "attributedLeads": 195,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            194,
+            195,
             "newLeads",
             null
           ],
@@ -1212,10 +1217,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788368849501,
-      "to": 1796144849501,
+      "from": 1788370645233,
+      "to": 1796146645233,
       "current": {
-        "totalLeads": 198,
+        "totalLeads": 199,
         "contacted": 1,
         "contactRatePct": 0.5,
         "speedToLeadAvgMin": null,
@@ -1261,7 +1266,7 @@
           ],
           [
             "Google Ads Assets",
-            11,
+            12,
             0
           ],
           [
@@ -1288,7 +1293,7 @@
         "byChannel": [
           [
             "Third Party",
-            184,
+            185,
             0
           ],
           [
@@ -1312,13 +1317,13 @@
             0
           ]
         ],
-        "attributedLeads": 198,
+        "attributedLeads": 199,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            198,
+            199,
             "newLeads",
             null
           ],
@@ -1441,9 +1446,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796144849501,
+      "to": 1796146645233,
       "current": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1473,6 +1478,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Assets",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Houston",
             1,
             0
@@ -1486,17 +1496,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -1815,9 +1825,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796144849501,
+      "to": 1796146645233,
       "current": {
-        "totalLeads": 195,
+        "totalLeads": 196,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1858,7 +1868,7 @@
           ],
           [
             "Google Ads Assets",
-            11,
+            12,
             0
           ],
           [
@@ -1890,7 +1900,7 @@
         "byChannel": [
           [
             "Third Party",
-            184,
+            185,
             0
           ],
           [
@@ -1914,13 +1924,13 @@
             0
           ]
         ],
-        "attributedLeads": 195,
+        "attributedLeads": 196,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            195,
+            196,
             "newLeads",
             null
           ],
@@ -2235,7 +2245,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-01T17:07:29.501Z",
+    "checkedAt": "2026-12-01T17:37:25.233Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
