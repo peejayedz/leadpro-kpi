@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:07:52.154Z",
+  "generatedAt": "2026-12-01T14:37:50.007Z",
   "location": "Boca Dental",
   "targets": {
     "leadToSignedPct": 8,
@@ -34,10 +34,10 @@
     "today": {
       "label": "Today",
       "from": 1796101200000,
-      "to": 1796134072154,
+      "to": 1796135870007,
       "current": {
-        "totalLeads": 0,
-        "enquiries": 0,
+        "totalLeads": 3,
+        "enquiries": 3,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -48,12 +48,12 @@
         "showRatePct": null,
         "noShows": null,
         "noShowPct": null,
-        "yesPct": null,
+        "yesPct": 0,
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 2,
-        "enquiries": 2,
+        "totalLeads": 3,
+        "enquiries": 3,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -108,10 +108,10 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796134072154,
+      "to": 1796135870007,
       "current": {
-        "totalLeads": 14,
-        "enquiries": 14,
+        "totalLeads": 17,
+        "enquiries": 17,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -181,11 +181,11 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795529272154,
-      "to": 1796134072154,
+      "from": 1795531070007,
+      "to": 1796135870007,
       "current": {
-        "totalLeads": 44,
-        "enquiries": 44,
+        "totalLeads": 47,
+        "enquiries": 47,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -218,11 +218,11 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793542072154,
-      "to": 1796134072154,
+      "from": 1793543870007,
+      "to": 1796135870007,
       "current": {
-        "totalLeads": 224,
-        "enquiries": 224,
+        "totalLeads": 227,
+        "enquiries": 227,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -255,11 +255,11 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788358072154,
-      "to": 1796134072154,
+      "from": 1788359870007,
+      "to": 1796135870007,
       "current": {
-        "totalLeads": 699,
-        "enquiries": 699,
+        "totalLeads": 701,
+        "enquiries": 701,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -274,8 +274,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 481,
-        "enquiries": 481,
+        "totalLeads": 482,
+        "enquiries": 482,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -293,10 +293,10 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796134072154,
+      "to": 1796135870007,
       "current": {
-        "totalLeads": 0,
-        "enquiries": 0,
+        "totalLeads": 3,
+        "enquiries": 3,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -307,7 +307,7 @@
         "showRatePct": null,
         "noShows": null,
         "noShowPct": null,
-        "yesPct": null,
+        "yesPct": 0,
         "stageMoved": 0
       },
       "previous": {
@@ -367,10 +367,10 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796134072154,
+      "to": 1796135870007,
       "current": {
-        "totalLeads": 483,
-        "enquiries": 483,
+        "totalLeads": 486,
+        "enquiries": 486,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -385,8 +385,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 467,
-        "enquiries": 467,
+        "totalLeads": 469,
+        "enquiries": 469,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -443,7 +443,7 @@
     "graduatedAt": "2026-11-20T14:25:38.635Z"
   },
   "sync": {
-    "checkedAt": "2026-12-01T14:07:52.154Z",
+    "checkedAt": "2026-12-01T14:37:50.007Z",
     "holds": 0,
     "heldSince": null,
     "incomplete": false
