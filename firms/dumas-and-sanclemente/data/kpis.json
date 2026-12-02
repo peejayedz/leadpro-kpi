@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:08:15.589Z",
+  "generatedAt": "2026-12-02T16:38:06.399Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1796187600000,
-      "to": 1796227695589,
+      "to": 1796229486399,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Lutz",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Fort Lauderdale",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -411,9 +416,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796227695589,
+      "to": 1796229486399,
       "current": {
-        "totalLeads": 6,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -443,6 +448,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Lutz",
+            3,
+            0
+          ],
+          [
             "Google Business Profile - Fort Lauderdale",
             2,
             0
@@ -451,27 +461,22 @@
             "Website Number Pool",
             2,
             0
-          ],
-          [
-            "Google Business Profile - Lutz",
-            2,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            6,
+            7,
             0
           ]
         ],
-        "attributedLeads": 6,
+        "attributedLeads": 7,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            6,
+            7,
             "newLeads",
             null
           ],
@@ -514,7 +519,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 6,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -549,12 +554,12 @@
             0
           ],
           [
-            "PMAX- Google Ads Extension Number",
-            1,
+            "Website Number Pool",
+            2,
             0
           ],
           [
-            "Website Number Pool",
+            "PMAX- Google Ads Extension Number",
             1,
             0
           ],
@@ -567,17 +572,17 @@
         "byChannel": [
           [
             "Third Party",
-            6,
+            7,
             0
           ]
         ],
-        "attributedLeads": 6,
+        "attributedLeads": 7,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            6,
+            7,
             "newLeads",
             null
           ],
@@ -839,8 +844,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795622895589,
-      "to": 1796227695589,
+      "from": 1795624686399,
+      "to": 1796229486399,
       "current": {
         "totalLeads": 11,
         "contacted": 0,
@@ -873,12 +878,12 @@
         "bySource": [
           [
             "Website Number Pool",
-            6,
+            5,
             0
           ],
           [
             "Google Business Profile - Lutz",
-            3,
+            4,
             0
           ],
           [
@@ -943,7 +948,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 15,
+        "totalLeads": 16,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -979,7 +984,7 @@
           ],
           [
             "Website Number Pool",
-            4,
+            5,
             0
           ],
           [
@@ -996,17 +1001,17 @@
         "byChannel": [
           [
             "Third Party",
-            15,
+            16,
             0
           ]
         ],
-        "attributedLeads": 15,
+        "attributedLeads": 16,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            15,
+            16,
             "newLeads",
             null
           ],
@@ -1051,10 +1056,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793635695589,
-      "to": 1796227695589,
+      "from": 1793637486399,
+      "to": 1796229486399,
       "current": {
-        "totalLeads": 41,
+        "totalLeads": 42,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1085,7 +1090,7 @@
         "bySource": [
           [
             "Google Business Profile - Lutz",
-            15,
+            16,
             0
           ],
           [
@@ -1112,17 +1117,17 @@
         "byChannel": [
           [
             "Third Party",
-            41,
+            42,
             0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 42,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            41,
+            42,
             "newLeads",
             null
           ],
@@ -1278,10 +1283,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788451695589,
-      "to": 1796227695589,
+      "from": 1788453486399,
+      "to": 1796229486399,
       "current": {
-        "totalLeads": 84,
+        "totalLeads": 85,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1312,7 +1317,7 @@
         "bySource": [
           [
             "Google Business Profile - Lutz",
-            43,
+            44,
             0
           ],
           [
@@ -1349,17 +1354,17 @@
         "byChannel": [
           [
             "Third Party",
-            84,
+            85,
             0
           ]
         ],
-        "attributedLeads": 84,
+        "attributedLeads": 85,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            84,
+            85,
             "newLeads",
             null
           ],
@@ -1484,9 +1489,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796227695589,
+      "to": 1796229486399,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1516,6 +1521,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Lutz",
+            2,
+            0
+          ],
+          [
             "Google Business Profile - Fort Lauderdale",
             1,
             0
@@ -1524,27 +1534,22 @@
             "Website Number Pool",
             1,
             0
-          ],
-          [
-            "Google Business Profile - Lutz",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -1908,9 +1913,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796227695589,
+      "to": 1796229486399,
       "current": {
-        "totalLeads": 82,
+        "totalLeads": 83,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1941,7 +1946,7 @@
         "bySource": [
           [
             "Google Business Profile - Lutz",
-            42,
+            43,
             0
           ],
           [
@@ -1978,17 +1983,17 @@
         "byChannel": [
           [
             "Third Party",
-            82,
+            83,
             0
           ]
         ],
-        "attributedLeads": 82,
+        "attributedLeads": 83,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            82,
+            83,
             "newLeads",
             null
           ],
@@ -2295,7 +2300,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-02T16:08:15.589Z",
+    "checkedAt": "2026-12-02T16:38:06.399Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
