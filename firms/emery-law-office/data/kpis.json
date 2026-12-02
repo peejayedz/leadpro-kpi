@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:37:28.073Z",
+  "generatedAt": "2026-12-02T16:07:37.426Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1796187600000,
-      "to": 1796225848073,
+      "to": 1796227657426,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Google Business Profile - Louisville",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -399,9 +411,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796225848073,
+      "to": 1796227657426,
       "current": {
-        "totalLeads": 7,
+        "totalLeads": 8,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -432,7 +444,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            3,
+            4,
             0
           ],
           [
@@ -454,17 +466,17 @@
         "byChannel": [
           [
             "Third Party",
-            7,
+            8,
             0
           ]
         ],
-        "attributedLeads": 7,
+        "attributedLeads": 8,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            7,
+            8,
             "newLeads",
             null
           ],
@@ -817,10 +829,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795621048073,
-      "to": 1796225848073,
+      "from": 1795622857426,
+      "to": 1796227657426,
       "current": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -851,7 +863,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            6,
+            7,
             0
           ],
           [
@@ -873,17 +885,17 @@
         "byChannel": [
           [
             "Third Party",
-            13,
+            14,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -1034,10 +1046,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793633848073,
-      "to": 1796225848073,
+      "from": 1793635657426,
+      "to": 1796227657426,
       "current": {
-        "totalLeads": 26,
+        "totalLeads": 27,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1068,7 +1080,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            13,
+            14,
             0
           ],
           [
@@ -1090,17 +1102,17 @@
         "byChannel": [
           [
             "Third Party",
-            26,
+            27,
             0
           ]
         ],
-        "attributedLeads": 26,
+        "attributedLeads": 27,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            26,
+            27,
             "newLeads",
             null
           ],
@@ -1224,10 +1236,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788449848073,
-      "to": 1796225848073,
+      "from": 1788451657426,
+      "to": 1796227657426,
       "current": {
-        "totalLeads": 26,
+        "totalLeads": 27,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1258,7 +1270,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            13,
+            14,
             0
           ],
           [
@@ -1280,17 +1292,17 @@
         "byChannel": [
           [
             "Third Party",
-            26,
+            27,
             0
           ]
         ],
-        "attributedLeads": 26,
+        "attributedLeads": 27,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            26,
+            27,
             "newLeads",
             null
           ],
@@ -1415,9 +1427,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796225848073,
+      "to": 1796227657426,
       "current": {
-        "totalLeads": 4,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1447,6 +1459,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Louisville",
+            2,
+            0
+          ],
+          [
             "Google Ads Extension Number",
             2,
             0
@@ -1455,27 +1472,22 @@
             "Website Number Pool",
             1,
             0
-          ],
-          [
-            "Google Business Profile - Louisville",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            4,
+            5,
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            5,
             "newLeads",
             null
           ],
@@ -1790,9 +1802,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796225848073,
+      "to": 1796227657426,
       "current": {
-        "totalLeads": 26,
+        "totalLeads": 27,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1823,7 +1835,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            13,
+            14,
             0
           ],
           [
@@ -1845,17 +1857,17 @@
         "byChannel": [
           [
             "Third Party",
-            26,
+            27,
             0
           ]
         ],
-        "attributedLeads": 26,
+        "attributedLeads": 27,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            26,
+            27,
             "newLeads",
             null
           ],
@@ -2145,7 +2157,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-02T15:37:28.073Z",
+    "checkedAt": "2026-12-02T16:07:37.426Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
