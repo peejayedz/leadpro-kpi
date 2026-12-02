@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:37:31.140Z",
+  "generatedAt": "2026-12-02T23:07:25.670Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1796187600000,
-      "to": 1796218651140,
+      "to": 1796252845670,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -59,11 +59,6 @@
             0
           ],
           [
-            "GHL Calendar – PJ – Test Booking",
-            1,
-            0
-          ],
-          [
             "Unknown",
             1,
             0
@@ -76,11 +71,6 @@
             0
           ],
           [
-            "Unknown source",
-            1,
-            0
-          ],
-          [
             "Third Party",
             1,
             0
@@ -88,11 +78,11 @@
         ],
         "attributedLeads": 2,
         "stageMoved": 0,
-        "attributionPct": 66.7,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            2,
             "newLeads",
             null
           ],
@@ -135,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -166,24 +156,34 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            1,
+            3,
             0
           ]
         ],
         "byChannel": [
+          [
+            "Other referral",
+            1,
+            0
+          ],
+          [
+            "Meta Ads",
+            1,
+            0
+          ],
           [
             "Third Party",
             1,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            3,
             "newLeads",
             null
           ],
@@ -446,9 +446,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796218651140,
+      "to": 1796252845670,
       "current": {
-        "totalLeads": 15,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -488,11 +488,6 @@
             0
           ],
           [
-            "GHL Calendar – PJ – Test Booking",
-            1,
-            0
-          ],
-          [
             "AGM Podcast Calendly",
             1,
             0
@@ -510,23 +505,23 @@
             0
           ],
           [
-            "Unknown source",
-            2,
+            "Other referral",
+            1,
             0
           ],
           [
-            "Other referral",
+            "Unknown source",
             1,
             0
           ]
         ],
         "attributedLeads": 13,
         "stageMoved": 0,
-        "attributionPct": 86.7,
+        "attributionPct": 92.9,
         "funnel": [
           [
             "New leads",
-            15,
+            14,
             "newLeads",
             null
           ],
@@ -569,7 +564,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 4,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -578,7 +573,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -600,7 +595,7 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            3,
+            4,
             0
           ],
           [
@@ -612,7 +607,7 @@
         "byChannel": [
           [
             "Meta Ads",
-            2,
+            3,
             0
           ],
           [
@@ -626,13 +621,13 @@
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            5,
             "newLeads",
             null
           ],
@@ -1024,130 +1019,9 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795613851140,
-      "to": 1796218651140,
+      "from": 1795648045670,
+      "to": 1796252845670,
       "current": {
-        "totalLeads": 24,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 1,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "[DLF] 2027 AI Ready Growth Kit",
-            19,
-            0
-          ],
-          [
-            "Unknown",
-            3,
-            0
-          ],
-          [
-            "GHL Calendar – PJ – Test Booking",
-            1,
-            0
-          ],
-          [
-            "AGM Podcast Calendly",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            12,
-            0
-          ],
-          [
-            "Meta Ads",
-            8,
-            0
-          ],
-          [
-            "Unknown source",
-            2,
-            0
-          ],
-          [
-            "Other referral",
-            2,
-            0
-          ]
-        ],
-        "attributedLeads": 22,
-        "stageMoved": 0,
-        "attributionPct": 91.7,
-        "funnel": [
-          [
-            "New leads",
-            24,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
         "totalLeads": 22,
         "contacted": 0,
         "contactRatePct": 0,
@@ -1179,33 +1053,33 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            12,
+            18,
             0
           ],
           [
             "Unknown",
-            9,
+            3,
             0
           ],
           [
-            "Calendly",
+            "AGM Podcast Calendly",
             1,
             0
           ]
         ],
         "byChannel": [
           [
-            "Meta Ads",
-            10,
-            0
-          ],
-          [
             "Third Party",
-            9,
+            12,
             0
           ],
           [
-            "Social media",
+            "Meta Ads",
+            7,
+            0
+          ],
+          [
+            "Other referral",
             2,
             0
           ],
@@ -1262,16 +1136,132 @@
             "of sent"
           ]
         ]
+      },
+      "previous": {
+        "totalLeads": 21,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 1,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "[DLF] 2027 AI Ready Growth Kit",
+            12,
+            0
+          ],
+          [
+            "Unknown",
+            8,
+            0
+          ],
+          [
+            "Calendly",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Meta Ads",
+            10,
+            0
+          ],
+          [
+            "Third Party",
+            9,
+            0
+          ],
+          [
+            "Social media",
+            1,
+            0
+          ],
+          [
+            "Unknown source",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 20,
+        "stageMoved": 0,
+        "attributionPct": 95.2,
+        "funnel": [
+          [
+            "New leads",
+            21,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
       }
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793626651140,
-      "to": 1796218651140,
+      "from": 1793660845670,
+      "to": 1796252845670,
       "current": {
-        "totalLeads": 130,
+        "totalLeads": 129,
         "contacted": 58,
-        "contactRatePct": 44.6,
+        "contactRatePct": 45,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1369,11 +1359,6 @@
             0
           ],
           [
-            "GHL Calendar – PJ – Test Booking",
-            1,
-            0
-          ],
-          [
             "AGM Podcast Calendly",
             1,
             0
@@ -1462,7 +1447,7 @@
           ],
           [
             "Unknown source",
-            14,
+            13,
             0
           ],
           [
@@ -1483,11 +1468,11 @@
         ],
         "attributedLeads": 116,
         "stageMoved": 59,
-        "attributionPct": 89.2,
+        "attributionPct": 89.9,
         "funnel": [
           [
             "New leads",
-            130,
+            129,
             "newLeads",
             null
           ],
@@ -1623,12 +1608,12 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788442651140,
-      "to": 1796218651140,
+      "from": 1788476845670,
+      "to": 1796252845670,
       "current": {
-        "totalLeads": 134,
+        "totalLeads": 133,
         "contacted": 58,
-        "contactRatePct": 43.3,
+        "contactRatePct": 43.6,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1726,11 +1711,6 @@
             0
           ],
           [
-            "GHL Calendar – PJ – Test Booking",
-            1,
-            0
-          ],
-          [
             "AGM Podcast Calendly",
             1,
             0
@@ -1819,7 +1799,7 @@
           ],
           [
             "Unknown source",
-            18,
+            17,
             0
           ],
           [
@@ -1840,11 +1820,11 @@
         ],
         "attributedLeads": 116,
         "stageMoved": 59,
-        "attributionPct": 86.6,
+        "attributionPct": 87.2,
         "funnel": [
           [
             "New leads",
-            134,
+            133,
             "newLeads",
             null
           ],
@@ -1896,7 +1876,7 @@
         "within5Pct": 0,
         "missedCalls": 13,
         "missedNotReturned": 13,
-        "notInPipeline": 14,
+        "notInPipeline": 13,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1986,9 +1966,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796218651140,
+      "to": 1796252845670,
       "current": {
-        "totalLeads": 8,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2026,11 +2006,6 @@
             "Unknown",
             3,
             0
-          ],
-          [
-            "GHL Calendar – PJ – Test Booking",
-            1,
-            0
           ]
         ],
         "byChannel": [
@@ -2045,11 +2020,6 @@
             0
           ],
           [
-            "Unknown source",
-            1,
-            0
-          ],
-          [
             "Other referral",
             1,
             0
@@ -2057,11 +2027,11 @@
         ],
         "attributedLeads": 7,
         "stageMoved": 0,
-        "attributionPct": 87.5,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            7,
             "newLeads",
             null
           ],
@@ -2538,11 +2508,11 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796218651140,
+      "to": 1796252845670,
       "current": {
-        "totalLeads": 134,
+        "totalLeads": 133,
         "contacted": 58,
-        "contactRatePct": 43.3,
+        "contactRatePct": 43.6,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -2640,11 +2610,6 @@
             0
           ],
           [
-            "GHL Calendar – PJ – Test Booking",
-            1,
-            0
-          ],
-          [
             "AGM Podcast Calendly",
             1,
             0
@@ -2733,7 +2698,7 @@
           ],
           [
             "Unknown source",
-            18,
+            17,
             0
           ],
           [
@@ -2754,11 +2719,11 @@
         ],
         "attributedLeads": 116,
         "stageMoved": 59,
-        "attributionPct": 86.6,
+        "attributionPct": 87.2,
         "funnel": [
           [
             "New leads",
-            134,
+            133,
             "newLeads",
             null
           ],
@@ -3082,11 +3047,11 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-02T13:37:31.140Z",
+    "checkedAt": "2026-12-02T23:07:25.670Z",
     "counts": {
       "Call": 64,
       "SMS": 1,
-      "Email": 57,
+      "Email": 58,
       "FB": null,
       "IG": null,
       "GMB": null,
