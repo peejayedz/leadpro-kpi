@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:37:25.126Z",
+  "generatedAt": "2026-12-04T13:07:26.231Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796360400000,
-      "to": 1796387845126,
+      "to": 1796389646231,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -120,7 +120,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -151,24 +151,29 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ],
           [
             "Meta Ads",
             1,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -431,7 +436,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796387845126,
+      "to": 1796389646231,
       "current": {
         "totalLeads": 26,
         "contacted": 3,
@@ -1014,8 +1019,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795783045126,
-      "to": 1796387845126,
+      "from": 1795784846231,
+      "to": 1796389646231,
       "current": {
         "totalLeads": 32,
         "contacted": 3,
@@ -1143,7 +1148,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 13,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1174,7 +1179,7 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            10,
+            9,
             0
           ],
           [
@@ -1186,7 +1191,7 @@
         "byChannel": [
           [
             "Meta Ads",
-            7,
+            6,
             0
           ],
           [
@@ -1200,13 +1205,13 @@
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 12,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            12,
             "newLeads",
             null
           ],
@@ -1251,8 +1256,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793795845126,
-      "to": 1796387845126,
+      "from": 1793797646231,
+      "to": 1796389646231,
       "current": {
         "totalLeads": 140,
         "contacted": 23,
@@ -1603,8 +1608,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788611845126,
-      "to": 1796387845126,
+      "from": 1788613646231,
+      "to": 1796389646231,
       "current": {
         "totalLeads": 145,
         "contacted": 23,
@@ -1961,7 +1966,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796387845126,
+      "to": 1796389646231,
       "current": {
         "totalLeads": 19,
         "contacted": 3,
@@ -2530,7 +2535,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796387845126,
+      "to": 1796389646231,
       "current": {
         "totalLeads": 145,
         "contacted": 23,
@@ -3069,7 +3074,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-04T12:37:25.126Z",
+    "checkedAt": "2026-12-04T13:07:26.231Z",
     "counts": {
       "Call": 64,
       "SMS": 1,
