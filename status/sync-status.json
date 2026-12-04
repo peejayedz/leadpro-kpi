@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T12:14:19.801Z",
+  "updatedAt": "2026-12-04T12:27:19.475Z",
   "lastRun": {
-    "at": "2026-12-04T12:14:19.801Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/47331261995",
+    "at": "2026-12-04T12:27:19.475Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/47334283547",
     "event": "workflow_dispatch",
-    "chained": true
+    "chained": false
   },
   "syncChain": {
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-04T12:14:19.801Z",
+  "lastAnySuccessAt": "2026-12-04T12:27:19.475Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
@@ -263,6 +263,41 @@
       "lastAttemptAt": "2026-12-04T12:14:19.801Z",
       "lastSuccessAt": "2026-12-04T12:14:19.801Z",
       "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/47331261995",
+      "failStreak": 0,
+      "notInPipeline": {
+        "last30": {
+          "form": 0,
+          "survey": 0,
+          "chat": 0,
+          "booking": 0,
+          "call": 0,
+          "sms": 0,
+          "email": 0,
+          "other": 0,
+          "bulk": 0,
+          "notLeadType": 0,
+          "noInboundSignal": 0
+        },
+        "last90": {
+          "form": 0,
+          "survey": 0,
+          "chat": 0,
+          "booking": 0,
+          "call": 0,
+          "sms": 0,
+          "email": 0,
+          "other": 0,
+          "bulk": 0,
+          "notLeadType": 0,
+          "noInboundSignal": 0
+        }
+      }
+    },
+    "the-law-office-of-polly-tatum": {
+      "status": "ok",
+      "lastAttemptAt": "2026-12-04T12:27:19.475Z",
+      "lastSuccessAt": "2026-12-04T12:27:19.475Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/47334283547",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
