@@ -1,0 +1,99 @@
+{
+  "locationName": "The Law Office of Polly Tatum",
+  "practiceArea": "Estate Planning",
+  "locationId": "QdmaZTefnu0toTWIPnR5",
+  "title": "",
+  "showUnlockButton": false,
+  "brand": "LeadPro",
+  "brandFooter": "LeadPro",
+  "timezone": "America/New_York",
+  "ghlAppBase": "https://app.lawfirmmarketingpros.com",
+  "lookbackDays": 400,
+  "minSample": 5,
+  "_pipelinesNote": "Pipeline names to include. Empty = every pipeline. firms/<slug>/discovery.json lists every pipeline and stage name.",
+  "pipelines": [
+    "Lead Stages"
+  ],
+  "_stagesNote": "Stage names for each funnel step; must match GHL exactly (case does not matter). A later step counts as every earlier step, so list only the stages that first prove each step. Filled in by the admin page's mapping panel.",
+  "stages": {
+    "contacted": [
+      "56307e2a-a117-433b-af50-f4d6b1c47f38"
+    ],
+    "qualified": [
+      "c04ead01-6d72-460d-b0bd-26937ff0764f"
+    ],
+    "consultBooked": [
+      "b3dd5aab-b44c-48e0-83b3-8c309b5b11d3"
+    ],
+    "consultHeld": [
+      "dfe8bb56-453d-4f59-b390-49297aca67f6",
+      "dded10d5-870e-474d-96cb-a2d52e2e7bb6",
+      "90adbec5-a28e-481e-871a-314dc56ffc18",
+      "4647e86d-5b3a-4faf-a4f1-709bb6d4ceda"
+    ],
+    "agreementSent": [
+      "dfe8bb56-453d-4f59-b390-49297aca67f6"
+    ],
+    "signed": [
+      "d543b5b6-6e6a-4c42-aa78-4012466f4b42"
+    ],
+    "noShow": [
+      "229a97fb-bb0f-41f3-9375-bad1359ca61e"
+    ]
+  },
+  "tags": {
+    "contacted": [
+      "contacted"
+    ],
+    "consultBooked": [],
+    "consultHeld": [
+      "showed"
+    ],
+    "noShow": [
+      "no show",
+      "no-show",
+      "noshow"
+    ],
+    "agreementSent": [
+      "agreement sent",
+      "proposal sent",
+      "contract sent"
+    ],
+    "signed": []
+  },
+  "_turnedAwayNote": "Why leads were turned away: a tag starting with tagPrefix (e.g. 'turned away: wrong practice area'), else the GHL lost reason, else the stage name if it's listed in stages.",
+  "turnedAway": {
+    "tagPrefix": "turned away:",
+    "stages": [
+      "dded10d5-870e-474d-96cb-a2d52e2e7bb6",
+      "90adbec5-a28e-481e-871a-314dc56ffc18",
+      "ef169316-45ff-42c0-ac35-789393e563ad"
+    ],
+    "reasonLabels": {
+      "dded10d5-870e-474d-96cb-a2d52e2e7bb6": "Not a fit after consultation",
+      "90adbec5-a28e-481e-871a-314dc56ffc18": "Referred to another firm",
+      "ef169316-45ff-42c0-ac35-789393e563ad": "Referred out, accepted"
+    }
+  },
+  "_bookingNote": "A consult = an appointment on a calendar whose name contains one of these words. Empty list = every calendar counts.",
+  "booking": {
+    "calendarKeywords": []
+  },
+  "_adSpendNote": "Monthly ad spend in dollars, by YYYY-MM. Spread evenly over the month's days for any date range. Used for cost per signed case.",
+  "adSpend": {
+    "monthly": {},
+    "defaultMonthly": null
+  },
+  "fields": {
+    "speedToLead": "Speed to Lead (min)",
+    "firstContacted": "First Contacted Date",
+    "contactMethod": "Contact Method"
+  },
+  "stageMatch": "id",
+  "pipelineIds": [
+    {
+      "id": "jcJMPYR5m0HBOed6gEEk",
+      "name": "Lead Stages"
+    }
+  ]
+}

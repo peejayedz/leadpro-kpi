@@ -1,0 +1,122 @@
+{
+  "generatedAt": "2026-12-04T12:26:13.536Z",
+  "slug": "the-law-office-of-polly-tatum",
+  "locationId": "QdmaZTefnu0toTWIPnR5",
+  "locationName": "The Law Office of Polly Tatum",
+  "scopes": {
+    "checkedAt": "2026-12-04T12:26:10.798Z",
+    "ok": [
+      "opportunities.readonly",
+      "contacts.readonly",
+      "users.readonly",
+      "locations.readonly",
+      "locations/customFields.readonly",
+      "calendars.readonly",
+      "conversations.readonly",
+      "conversations/message.readonly"
+    ],
+    "missing": [],
+    "unchecked": [
+      "calendars/events.readonly"
+    ],
+    "tokenRejected": false
+  },
+  "pipelines": [
+    {
+      "id": "jcJMPYR5m0HBOed6gEEk",
+      "name": "Lead Stages",
+      "stages": [
+        {
+          "id": "820f2965-c367-49f9-aa2c-d693bd5d9f06",
+          "name": "Stage 1: Web Lead",
+          "position": 0
+        },
+        {
+          "id": "e2b4b91e-3a2e-4cb4-8c68-4667403ba5ad",
+          "name": "Stage 2: Phone lead",
+          "position": 1
+        },
+        {
+          "id": "56307e2a-a117-433b-af50-f4d6b1c47f38",
+          "name": "Stage 3: Lead Contacted?",
+          "position": 2
+        },
+        {
+          "id": "c04ead01-6d72-460d-b0bd-26937ff0764f",
+          "name": "Stage 4: Lead Qualified?",
+          "position": 3
+        },
+        {
+          "id": "b3dd5aab-b44c-48e0-83b3-8c309b5b11d3",
+          "name": "Stage 5: Booked Consultation",
+          "position": 4
+        },
+        {
+          "id": "dfe8bb56-453d-4f59-b390-49297aca67f6",
+          "name": "Stage 6: Consultation Showed - Agreement Sent",
+          "position": 5
+        },
+        {
+          "id": "dded10d5-870e-474d-96cb-a2d52e2e7bb6",
+          "name": "Stage 7: Consultation Showed - Lead Rejected",
+          "position": 6
+        },
+        {
+          "id": "90adbec5-a28e-481e-871a-314dc56ffc18",
+          "name": "Stage 8: Consultation Showed - Lead Referred",
+          "position": 7
+        },
+        {
+          "id": "4647e86d-5b3a-4faf-a4f1-709bb6d4ceda",
+          "name": "Stage 9: Consultation Showed - Lead Thinking",
+          "position": 8
+        },
+        {
+          "id": "229a97fb-bb0f-41f3-9375-bad1359ca61e",
+          "name": "Stage 10: Consultation No Show",
+          "position": 9
+        },
+        {
+          "id": "d543b5b6-6e6a-4c42-aa78-4012466f4b42",
+          "name": "Stage 11: Agreement Signed",
+          "position": 10
+        },
+        {
+          "id": "ef169316-45ff-42c0-ac35-789393e563ad",
+          "name": "Stage 12: Referred Lead Accepted?",
+          "position": 11
+        }
+      ]
+    }
+  ],
+  "calendars": [],
+  "customFields": {
+    "contact": [
+      {
+        "id": "RGAUNsPzhHdBN8cmBufp",
+        "name": "Receiving Medical Treatment",
+        "fieldKey": "contact.receiving_medical_treatment",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "ZLUxtRYjYzNL7JPc7Xs3",
+        "name": "Incident Type",
+        "fieldKey": "contact.incident_type",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "by9sjqNJYAE2pMX1O8kI",
+        "name": "Accident Date",
+        "fieldKey": "contact.accident_date",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "z0ppDVZWsVcBbX9HTbQG",
+        "name": "PI Intake Stage",
+        "fieldKey": "contact.pi_intake_stage",
+        "dataType": "TEXT"
+      }
+    ],
+    "opportunity": []
+  }
+}
