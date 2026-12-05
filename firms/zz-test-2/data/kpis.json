@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:37:21.132Z",
+  "generatedAt": "2026-12-05T05:07:25.250Z",
   "location": "ZZ TEST 2",
   "targets": {
     "leadToSignedPct": 8,
@@ -21,8 +21,8 @@
   "periods": {
     "today": {
       "label": "Today",
-      "from": 1796360400000,
-      "to": 1796445441132,
+      "from": 1796446800000,
+      "to": 1796447245250,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -184,8 +184,8 @@
     },
     "yesterday": {
       "label": "Yesterday",
-      "from": 1796274000000,
-      "to": 1796360400000,
+      "from": 1796360400000,
+      "to": 1796446800000,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -348,7 +348,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796445441132,
+      "to": 1796447245250,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -673,8 +673,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795840641132,
-      "to": 1796445441132,
+      "from": 1795842445250,
+      "to": 1796447245250,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -836,8 +836,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793853441132,
-      "to": 1796445441132,
+      "from": 1793855245250,
+      "to": 1796447245250,
       "current": {
         "totalLeads": 3,
         "contacted": 2,
@@ -1011,8 +1011,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788669441132,
-      "to": 1796445441132,
+      "from": 1788671245250,
+      "to": 1796447245250,
       "current": {
         "totalLeads": 3,
         "contacted": 2,
@@ -1187,7 +1187,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796445441132,
+      "to": 1796447245250,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -1525,7 +1525,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796445441132,
+      "to": 1796447245250,
       "current": {
         "totalLeads": 3,
         "contacted": 2,
@@ -1877,7 +1877,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-05T04:37:21.132Z",
+    "checkedAt": "2026-12-05T05:07:25.250Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

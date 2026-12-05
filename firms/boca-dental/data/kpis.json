@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:37:46.229Z",
+  "generatedAt": "2026-12-05T05:07:40.659Z",
   "location": "Boca Dental",
   "targets": {
     "leadToSignedPct": 8,
@@ -33,8 +33,45 @@
   "periods": {
     "today": {
       "label": "Today",
+      "from": 1796446800000,
+      "to": 1796447260659,
+      "current": {
+        "totalLeads": 0,
+        "enquiries": 0,
+        "contacted": 0,
+        "booked": 0,
+        "attended": 0,
+        "yes": 0,
+        "done": 0,
+        "lost": 0,
+        "value": 0,
+        "showRatePct": null,
+        "noShows": null,
+        "noShowPct": null,
+        "yesPct": null,
+        "stageMoved": 0
+      },
+      "previous": {
+        "totalLeads": 0,
+        "enquiries": 0,
+        "contacted": 0,
+        "booked": 0,
+        "attended": 0,
+        "yes": 0,
+        "done": 0,
+        "lost": 0,
+        "value": 0,
+        "showRatePct": null,
+        "noShows": null,
+        "noShowPct": null,
+        "yesPct": null,
+        "stageMoved": 0
+      }
+    },
+    "yesterday": {
+      "label": "Yesterday",
       "from": 1796360400000,
-      "to": 1796445466229,
+      "to": 1796446800000,
       "current": {
         "totalLeads": 10,
         "enquiries": 10,
@@ -68,47 +105,10 @@
         "stageMoved": 0
       }
     },
-    "yesterday": {
-      "label": "Yesterday",
-      "from": 1796274000000,
-      "to": 1796360400000,
-      "current": {
-        "totalLeads": 21,
-        "enquiries": 21,
-        "contacted": 0,
-        "booked": 0,
-        "attended": 0,
-        "yes": 0,
-        "done": 0,
-        "lost": 0,
-        "value": 0,
-        "showRatePct": null,
-        "noShows": null,
-        "noShowPct": null,
-        "yesPct": 0,
-        "stageMoved": 0
-      },
-      "previous": {
-        "totalLeads": 17,
-        "enquiries": 17,
-        "contacted": 0,
-        "booked": 0,
-        "attended": 0,
-        "yes": 0,
-        "done": 0,
-        "lost": 0,
-        "value": 0,
-        "showRatePct": null,
-        "noShows": null,
-        "noShowPct": null,
-        "yesPct": 0,
-        "stageMoved": 0
-      }
-    },
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796445466229,
+      "to": 1796447260659,
       "current": {
         "totalLeads": 77,
         "enquiries": 77,
@@ -181,8 +181,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795840666229,
-      "to": 1796445466229,
+      "from": 1795842460659,
+      "to": 1796447260659,
       "current": {
         "totalLeads": 80,
         "enquiries": 80,
@@ -218,8 +218,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793853466229,
-      "to": 1796445466229,
+      "from": 1793855260659,
+      "to": 1796447260659,
       "current": {
         "totalLeads": 253,
         "enquiries": 253,
@@ -255,8 +255,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788669466229,
-      "to": 1796445466229,
+      "from": 1788671260659,
+      "to": 1796447260659,
       "current": {
         "totalLeads": 737,
         "enquiries": 737,
@@ -293,7 +293,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796445466229,
+      "to": 1796447260659,
       "current": {
         "totalLeads": 63,
         "enquiries": 63,
@@ -367,7 +367,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796445466229,
+      "to": 1796447260659,
       "current": {
         "totalLeads": 546,
         "enquiries": 546,
@@ -443,7 +443,7 @@
     "graduatedAt": "2026-11-20T14:25:38.635Z"
   },
   "sync": {
-    "checkedAt": "2026-12-05T04:37:46.229Z",
+    "checkedAt": "2026-12-05T05:07:40.659Z",
     "holds": 0,
     "heldSince": null,
     "incomplete": false
