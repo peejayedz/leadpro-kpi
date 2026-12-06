@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:37:31.827Z",
+  "generatedAt": "2026-12-06T16:07:22.980Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1796536800000,
-      "to": 1796571451827,
+      "to": 1796573242980,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Facebook Ads PI Quiz",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -317,9 +329,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796018400000,
-      "to": 1796571451827,
+      "to": 1796573242980,
       "current": {
-        "totalLeads": 53,
+        "totalLeads": 54,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -369,12 +381,12 @@
             0
           ],
           [
-            "Google Ads location extensions phone for GBP",
-            1,
+            "Facebook Ads PI Quiz",
+            2,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Google Ads location extensions phone for GBP",
             1,
             0
           ]
@@ -382,17 +394,17 @@
         "byChannel": [
           [
             "Third Party",
-            53,
+            54,
             0
           ]
         ],
-        "attributedLeads": 53,
+        "attributedLeads": 54,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            53,
+            54,
             "newLeads",
             null
           ],
@@ -737,10 +749,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795966651827,
-      "to": 1796571451827,
+      "from": 1795968442980,
+      "to": 1796573242980,
       "current": {
-        "totalLeads": 53,
+        "totalLeads": 54,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -790,12 +802,12 @@
             0
           ],
           [
-            "Google Ads location extensions phone for GBP",
-            1,
+            "Facebook Ads PI Quiz",
+            2,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
+            "Google Ads location extensions phone for GBP",
             1,
             0
           ]
@@ -803,17 +815,17 @@
         "byChannel": [
           [
             "Third Party",
-            53,
+            54,
             0
           ]
         ],
-        "attributedLeads": 53,
+        "attributedLeads": 54,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            53,
+            54,
             "newLeads",
             null
           ],
@@ -950,10 +962,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793979451827,
-      "to": 1796571451827,
+      "from": 1793981242980,
+      "to": 1796573242980,
       "current": {
-        "totalLeads": 234,
+        "totalLeads": 235,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1009,7 +1021,7 @@
           ],
           [
             "Facebook Ads PI Quiz",
-            4,
+            5,
             0
           ],
           [
@@ -1026,7 +1038,7 @@
         "byChannel": [
           [
             "Third Party",
-            224,
+            225,
             0
           ],
           [
@@ -1050,13 +1062,13 @@
             0
           ]
         ],
-        "attributedLeads": 234,
+        "attributedLeads": 235,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            234,
+            235,
             "newLeads",
             null
           ],
@@ -1168,10 +1180,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788795451827,
-      "to": 1796571451827,
+      "from": 1788797242980,
+      "to": 1796573242980,
       "current": {
-        "totalLeads": 238,
+        "totalLeads": 239,
         "contacted": 1,
         "contactRatePct": 0.4,
         "speedToLeadAvgMin": null,
@@ -1227,7 +1239,7 @@
           ],
           [
             "Facebook Ads PI Quiz",
-            4,
+            5,
             0
           ],
           [
@@ -1244,7 +1256,7 @@
         "byChannel": [
           [
             "Third Party",
-            224,
+            225,
             0
           ],
           [
@@ -1268,13 +1280,13 @@
             0
           ]
         ],
-        "attributedLeads": 238,
+        "attributedLeads": 239,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            238,
+            239,
             "newLeads",
             null
           ],
@@ -1397,9 +1409,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796571451827,
+      "to": 1796573242980,
       "current": {
-        "totalLeads": 42,
+        "totalLeads": 43,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1444,6 +1456,11 @@
             0
           ],
           [
+            "Facebook Ads PI Quiz",
+            2,
+            0
+          ],
+          [
             "Google Ads Assets - PMAX Houston",
             2,
             0
@@ -1452,27 +1469,22 @@
             "Google Ads location extensions phone for GBP",
             1,
             0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            42,
+            43,
             0
           ]
         ],
-        "attributedLeads": 42,
+        "attributedLeads": 43,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            42,
+            43,
             "newLeads",
             null
           ],
@@ -1791,9 +1803,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796571451827,
+      "to": 1796573242980,
       "current": {
-        "totalLeads": 235,
+        "totalLeads": 236,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1849,7 +1861,7 @@
           ],
           [
             "Facebook Ads PI Quiz",
-            4,
+            5,
             0
           ],
           [
@@ -1866,7 +1878,7 @@
         "byChannel": [
           [
             "Third Party",
-            224,
+            225,
             0
           ],
           [
@@ -1890,13 +1902,13 @@
             0
           ]
         ],
-        "attributedLeads": 235,
+        "attributedLeads": 236,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            235,
+            236,
             "newLeads",
             null
           ],
@@ -2211,7 +2223,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-06T15:37:31.827Z",
+    "checkedAt": "2026-12-06T16:07:22.980Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

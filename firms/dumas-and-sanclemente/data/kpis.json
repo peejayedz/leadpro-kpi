@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:37:47.548Z",
+  "generatedAt": "2026-12-06T16:07:41.505Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796533200000,
-      "to": 1796571467548,
+      "to": 1796573261505,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -389,7 +389,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796014800000,
-      "to": 1796571467548,
+      "to": 1796573261505,
       "current": {
         "totalLeads": 14,
         "contacted": 0,
@@ -827,8 +827,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1795966667548,
-      "to": 1796571467548,
+      "from": 1795968461505,
+      "to": 1796573261505,
       "current": {
         "totalLeads": 14,
         "contacted": 0,
@@ -1049,10 +1049,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1793979467548,
-      "to": 1796571467548,
+      "from": 1793981261505,
+      "to": 1796573261505,
       "current": {
-        "totalLeads": 42,
+        "totalLeads": 41,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1088,7 +1088,7 @@
           ],
           [
             "Google Business Profile - Lutz",
-            13,
+            12,
             0
           ],
           [
@@ -1110,17 +1110,17 @@
         "byChannel": [
           [
             "Third Party",
-            42,
+            41,
             0
           ]
         ],
-        "attributedLeads": 42,
+        "attributedLeads": 41,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            42,
+            41,
             "newLeads",
             null
           ],
@@ -1163,7 +1163,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 43,
+        "totalLeads": 44,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1194,7 +1194,7 @@
         "bySource": [
           [
             "Google Business Profile - Lutz",
-            26,
+            27,
             0
           ],
           [
@@ -1221,17 +1221,17 @@
         "byChannel": [
           [
             "Third Party",
-            43,
+            44,
             0
           ]
         ],
-        "attributedLeads": 43,
+        "attributedLeads": 44,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            43,
+            44,
             "newLeads",
             null
           ],
@@ -1276,8 +1276,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788795467548,
-      "to": 1796571467548,
+      "from": 1788797261505,
+      "to": 1796573261505,
       "current": {
         "totalLeads": 92,
         "contacted": 0,
@@ -1482,7 +1482,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796571467548,
+      "to": 1796573261505,
       "current": {
         "totalLeads": 11,
         "contacted": 0,
@@ -1595,7 +1595,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 8,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1625,12 +1625,12 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "Google Business Profile - Fort Lauderdale",
-            4,
+            "Google Business Profile - Lutz",
+            5,
             0
           ],
           [
-            "Google Business Profile - Lutz",
+            "Google Business Profile - Fort Lauderdale",
             4,
             0
           ]
@@ -1638,17 +1638,17 @@
         "byChannel": [
           [
             "Third Party",
-            8,
+            9,
             0
           ]
         ],
-        "attributedLeads": 8,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            9,
             "newLeads",
             null
           ],
@@ -1921,7 +1921,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796571467548,
+      "to": 1796573261505,
       "current": {
         "totalLeads": 90,
         "contacted": 0,
@@ -2308,7 +2308,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-06T15:37:47.548Z",
+    "checkedAt": "2026-12-06T16:07:41.505Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
