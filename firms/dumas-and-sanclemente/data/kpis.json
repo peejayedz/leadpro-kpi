@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:37:45.238Z",
+  "generatedAt": "2026-12-08T19:07:45.202Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796706000000,
-      "to": 1796755065238,
+      "to": 1796756865202,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -394,7 +394,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1796755065238,
+      "to": 1796756865202,
       "current": {
         "totalLeads": 4,
         "contacted": 0,
@@ -822,8 +822,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796150265238,
-      "to": 1796755065238,
+      "from": 1796152065202,
+      "to": 1796756865202,
       "current": {
         "totalLeads": 14,
         "contacted": 0,
@@ -1044,8 +1044,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794163065238,
-      "to": 1796755065238,
+      "from": 1794164865202,
+      "to": 1796756865202,
       "current": {
         "totalLeads": 44,
         "contacted": 0,
@@ -1158,7 +1158,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 38,
+        "totalLeads": 37,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1211,27 +1211,22 @@
             "Google Ads location extensions phone for GBP - Lutz",
             1,
             0
-          ],
-          [
-            "Local Service Ads - Fort Lauderdale",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            38,
+            37,
             0
           ]
         ],
-        "attributedLeads": 38,
+        "attributedLeads": 37,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            38,
+            37,
             "newLeads",
             null
           ],
@@ -1276,8 +1271,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788979065238,
-      "to": 1796755065238,
+      "from": 1788980865202,
+      "to": 1796756865202,
       "current": {
         "totalLeads": 96,
         "contacted": 0,
@@ -1482,7 +1477,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796755065238,
+      "to": 1796756865202,
       "current": {
         "totalLeads": 15,
         "contacted": 0,
@@ -1926,7 +1921,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796755065238,
+      "to": 1796756865202,
       "current": {
         "totalLeads": 94,
         "contacted": 0,
@@ -2313,7 +2308,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-08T18:37:45.238Z",
+    "checkedAt": "2026-12-08T19:07:45.202Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
