@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:37:25.335Z",
+  "generatedAt": "2026-12-08T13:07:26.112Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796706000000,
-      "to": 1796733445335,
+      "to": 1796735246112,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -33,7 +33,7 @@
         "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -134,24 +134,24 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Meta Ads",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -409,7 +409,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1796733445335,
+      "to": 1796735246112,
       "current": {
         "totalLeads": 11,
         "contacted": 0,
@@ -420,7 +420,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -877,8 +877,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796128645335,
-      "to": 1796733445335,
+      "from": 1796130446112,
+      "to": 1796735246112,
       "current": {
         "totalLeads": 41,
         "contacted": 3,
@@ -889,7 +889,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 3,
+        "notInPipeline": 4,
         "qualified": 1,
         "qualifiedPct": 33.3,
         "turnedAway": 0,
@@ -1134,8 +1134,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794141445335,
-      "to": 1796733445335,
+      "from": 1794143246112,
+      "to": 1796735246112,
       "current": {
         "totalLeads": 162,
         "contacted": 18,
@@ -1146,7 +1146,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 6,
+        "notInPipeline": 7,
         "qualified": 14,
         "qualifiedPct": 77.8,
         "turnedAway": 3,
@@ -1496,8 +1496,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788957445335,
-      "to": 1796733445335,
+      "from": 1788959246112,
+      "to": 1796735246112,
       "current": {
         "totalLeads": 168,
         "contacted": 18,
@@ -1508,7 +1508,7 @@
         "within5Pct": 0,
         "missedCalls": 4,
         "missedNotReturned": 4,
-        "notInPipeline": 17,
+        "notInPipeline": 18,
         "qualified": 14,
         "qualifiedPct": 77.8,
         "turnedAway": 3,
@@ -1864,7 +1864,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796733445335,
+      "to": 1796735246112,
       "current": {
         "totalLeads": 42,
         "contacted": 3,
@@ -1875,7 +1875,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 3,
+        "notInPipeline": 4,
         "qualified": 1,
         "qualifiedPct": 33.3,
         "turnedAway": 0,
@@ -2443,7 +2443,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796733445335,
+      "to": 1796735246112,
       "current": {
         "totalLeads": 168,
         "contacted": 18,
@@ -2454,7 +2454,7 @@
         "within5Pct": 0,
         "missedCalls": 1,
         "missedNotReturned": 1,
-        "notInPipeline": 8,
+        "notInPipeline": 9,
         "qualified": 14,
         "qualifiedPct": 77.8,
         "turnedAway": 3,
@@ -2992,7 +2992,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-08T12:37:25.335Z",
+    "checkedAt": "2026-12-08T13:07:26.112Z",
     "counts": {
       "Call": 64,
       "SMS": 1,
