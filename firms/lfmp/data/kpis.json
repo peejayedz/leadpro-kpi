@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:07:26.112Z",
+  "generatedAt": "2026-12-08T13:37:23.247Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,18 +22,18 @@
     "today": {
       "label": "Today",
       "from": 1796706000000,
-      "to": 1796735246112,
+      "to": 1796737043247,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 1,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "[WILBB] 2027 AI Ready Growth Kit",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Other referral",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -409,9 +421,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1796735246112,
+      "to": 1796737043247,
       "current": {
-        "totalLeads": 11,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -420,7 +432,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 1,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -447,14 +459,14 @@
           ],
           [
             "[WILBB] 2027 AI Ready Growth Kit",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Other referral",
-            6,
+            7,
             0
           ],
           [
@@ -473,13 +485,13 @@
             0
           ]
         ],
-        "attributedLeads": 10,
+        "attributedLeads": 11,
         "stageMoved": 0,
-        "attributionPct": 90.9,
+        "attributionPct": 91.7,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
@@ -877,19 +889,19 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796130446112,
-      "to": 1796735246112,
+      "from": 1796132243247,
+      "to": 1796737043247,
       "current": {
-        "totalLeads": 41,
+        "totalLeads": 42,
         "contacted": 3,
-        "contactRatePct": 7.3,
+        "contactRatePct": 7.1,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 4,
+        "notInPipeline": 3,
         "qualified": 1,
         "qualifiedPct": 33.3,
         "turnedAway": 0,
@@ -915,6 +927,11 @@
             0
           ],
           [
+            "[WILBB] 2027 AI Ready Growth Kit",
+            3,
+            0
+          ],
+          [
             "Referral",
             3,
             0
@@ -922,11 +939,6 @@
           [
             "Unknown",
             3,
-            0
-          ],
-          [
-            "[WILBB] 2027 AI Ready Growth Kit",
-            2,
             0
           ]
         ],
@@ -937,13 +949,13 @@
             0
           ],
           [
-            "Meta Ads",
+            "Other referral",
             11,
             0
           ],
           [
-            "Other referral",
-            10,
+            "Meta Ads",
+            11,
             0
           ],
           [
@@ -962,13 +974,13 @@
             0
           ]
         ],
-        "attributedLeads": 39,
+        "attributedLeads": 40,
         "stageMoved": 3,
-        "attributionPct": 95.1,
+        "attributionPct": 95.2,
         "funnel": [
           [
             "New leads",
-            41,
+            42,
             "newLeads",
             null
           ],
@@ -1011,7 +1023,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 20,
+        "totalLeads": 19,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1042,7 +1054,7 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            18,
+            17,
             0
           ],
           [
@@ -1064,7 +1076,7 @@
           ],
           [
             "Meta Ads",
-            8,
+            7,
             0
           ],
           [
@@ -1083,13 +1095,13 @@
             0
           ]
         ],
-        "attributedLeads": 19,
+        "attributedLeads": 18,
         "stageMoved": 0,
-        "attributionPct": 95,
+        "attributionPct": 94.7,
         "funnel": [
           [
             "New leads",
-            20,
+            19,
             "newLeads",
             null
           ],
@@ -1134,19 +1146,19 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794143246112,
-      "to": 1796735246112,
+      "from": 1794145043247,
+      "to": 1796737043247,
       "current": {
-        "totalLeads": 162,
+        "totalLeads": 163,
         "contacted": 18,
-        "contactRatePct": 11.1,
+        "contactRatePct": 11,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 7,
+        "notInPipeline": 6,
         "qualified": 14,
         "qualifiedPct": 77.8,
         "turnedAway": 3,
@@ -1208,7 +1220,7 @@
           ],
           [
             "[WILBB] 2027 AI Ready Growth Kit",
-            2,
+            3,
             0
           ],
           [
@@ -1329,13 +1341,13 @@
             0
           ],
           [
-            "Unknown source",
+            "Other referral",
             13,
             0
           ],
           [
-            "Other referral",
-            12,
+            "Unknown source",
+            13,
             0
           ],
           [
@@ -1354,13 +1366,13 @@
             0
           ]
         ],
-        "attributedLeads": 149,
+        "attributedLeads": 150,
         "stageMoved": 21,
         "attributionPct": 92,
         "funnel": [
           [
             "New leads",
-            162,
+            163,
             "newLeads",
             null
           ],
@@ -1496,10 +1508,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788959246112,
-      "to": 1796735246112,
+      "from": 1788961043247,
+      "to": 1796737043247,
       "current": {
-        "totalLeads": 168,
+        "totalLeads": 169,
         "contacted": 18,
         "contactRatePct": 10.7,
         "speedToLeadAvgMin": null,
@@ -1508,7 +1520,7 @@
         "within5Pct": 0,
         "missedCalls": 4,
         "missedNotReturned": 4,
-        "notInPipeline": 18,
+        "notInPipeline": 17,
         "qualified": 14,
         "qualifiedPct": 77.8,
         "turnedAway": 3,
@@ -1575,7 +1587,7 @@
           ],
           [
             "[WILBB] 2027 AI Ready Growth Kit",
-            2,
+            3,
             0
           ],
           [
@@ -1697,7 +1709,7 @@
           ],
           [
             "Other referral",
-            12,
+            13,
             0
           ],
           [
@@ -1716,13 +1728,13 @@
             0
           ]
         ],
-        "attributedLeads": 149,
+        "attributedLeads": 150,
         "stageMoved": 21,
-        "attributionPct": 88.7,
+        "attributionPct": 88.8,
         "funnel": [
           [
             "New leads",
-            168,
+            169,
             "newLeads",
             null
           ],
@@ -1864,18 +1876,18 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796735246112,
+      "to": 1796737043247,
       "current": {
-        "totalLeads": 42,
+        "totalLeads": 43,
         "contacted": 3,
-        "contactRatePct": 7.1,
+        "contactRatePct": 7,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 4,
+        "notInPipeline": 3,
         "qualified": 1,
         "qualifiedPct": 33.3,
         "turnedAway": 0,
@@ -1901,6 +1913,11 @@
             0
           ],
           [
+            "[WILBB] 2027 AI Ready Growth Kit",
+            3,
+            0
+          ],
+          [
             "Referral",
             3,
             0
@@ -1908,11 +1925,6 @@
           [
             "Unknown",
             3,
-            0
-          ],
-          [
-            "[WILBB] 2027 AI Ready Growth Kit",
-            2,
             0
           ]
         ],
@@ -1923,13 +1935,13 @@
             0
           ],
           [
-            "Meta Ads",
+            "Other referral",
             11,
             0
           ],
           [
-            "Other referral",
-            10,
+            "Meta Ads",
+            11,
             0
           ],
           [
@@ -1948,13 +1960,13 @@
             0
           ]
         ],
-        "attributedLeads": 40,
+        "attributedLeads": 41,
         "stageMoved": 3,
-        "attributionPct": 95.2,
+        "attributionPct": 95.3,
         "funnel": [
           [
             "New leads",
-            42,
+            43,
             "newLeads",
             null
           ],
@@ -2443,9 +2455,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796735246112,
+      "to": 1796737043247,
       "current": {
-        "totalLeads": 168,
+        "totalLeads": 169,
         "contacted": 18,
         "contactRatePct": 10.7,
         "speedToLeadAvgMin": null,
@@ -2454,7 +2466,7 @@
         "within5Pct": 0,
         "missedCalls": 1,
         "missedNotReturned": 1,
-        "notInPipeline": 9,
+        "notInPipeline": 8,
         "qualified": 14,
         "qualifiedPct": 77.8,
         "turnedAway": 3,
@@ -2521,7 +2533,7 @@
           ],
           [
             "[WILBB] 2027 AI Ready Growth Kit",
-            2,
+            3,
             0
           ],
           [
@@ -2643,7 +2655,7 @@
           ],
           [
             "Other referral",
-            12,
+            13,
             0
           ],
           [
@@ -2662,13 +2674,13 @@
             0
           ]
         ],
-        "attributedLeads": 149,
+        "attributedLeads": 150,
         "stageMoved": 21,
-        "attributionPct": 88.7,
+        "attributionPct": 88.8,
         "funnel": [
           [
             "New leads",
-            168,
+            169,
             "newLeads",
             null
           ],
@@ -2992,7 +3004,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-08T13:07:26.112Z",
+    "checkedAt": "2026-12-08T13:37:23.247Z",
     "counts": {
       "Call": 64,
       "SMS": 1,
