@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:37:23.614Z",
+  "generatedAt": "2026-12-08T22:07:29.434Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1796706000000,
-      "to": 1796765843614,
+      "to": 1796767649434,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Unknown",
+            1,
+            0
+          ],
+          [
             "[WILBB] 2027 AI Ready Growth Kit",
             1,
             0
@@ -61,18 +66,23 @@
         ],
         "byChannel": [
           [
+            "CRM UI",
+            1,
+            0
+          ],
+          [
             "Other referral",
             1,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -441,9 +451,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1796765843614,
+      "to": 1796767649434,
       "current": {
-        "totalLeads": 12,
+        "totalLeads": 13,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -481,6 +491,11 @@
             "[WILBB] 2027 AI Ready Growth Kit",
             2,
             0
+          ],
+          [
+            "Unknown",
+            1,
+            0
           ]
         ],
         "byChannel": [
@@ -500,18 +515,23 @@
             0
           ],
           [
+            "CRM UI",
+            1,
+            0
+          ],
+          [
             "Unknown source",
             1,
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 12,
         "stageMoved": 0,
-        "attributionPct": 91.7,
+        "attributionPct": 92.3,
         "funnel": [
           [
             "New leads",
-            12,
+            13,
             "newLeads",
             null
           ],
@@ -554,7 +574,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 8,
+        "totalLeads": 10,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -585,7 +605,7 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            7,
+            9,
             0
           ],
           [
@@ -602,7 +622,12 @@
           ],
           [
             "Meta Ads",
-            2,
+            3,
+            0
+          ],
+          [
+            "Other referral",
+            1,
             0
           ],
           [
@@ -611,13 +636,13 @@
             0
           ]
         ],
-        "attributedLeads": 7,
+        "attributedLeads": 9,
         "stageMoved": 0,
-        "attributionPct": 87.5,
+        "attributionPct": 90,
         "funnel": [
           [
             "New leads",
-            8,
+            10,
             "newLeads",
             null
           ],
@@ -909,12 +934,12 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796161043614,
-      "to": 1796765843614,
+      "from": 1796162849434,
+      "to": 1796767649434,
       "current": {
-        "totalLeads": 42,
+        "totalLeads": 41,
         "contacted": 3,
-        "contactRatePct": 7.1,
+        "contactRatePct": 7.3,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -943,7 +968,12 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            33,
+            31,
+            0
+          ],
+          [
+            "Unknown",
+            4,
             0
           ],
           [
@@ -953,11 +983,6 @@
           ],
           [
             "Referral",
-            3,
-            0
-          ],
-          [
-            "Unknown",
             3,
             0
           ]
@@ -970,12 +995,17 @@
           ],
           [
             "Other referral",
-            11,
+            10,
             0
           ],
           [
             "Meta Ads",
-            11,
+            10,
+            0
+          ],
+          [
+            "CRM UI",
+            3,
             0
           ],
           [
@@ -987,20 +1017,15 @@
             "Google Organic Search",
             2,
             0
-          ],
-          [
-            "CRM UI",
-            2,
-            0
           ]
         ],
-        "attributedLeads": 40,
+        "attributedLeads": 39,
         "stageMoved": 3,
-        "attributionPct": 95.2,
+        "attributionPct": 95.1,
         "funnel": [
           [
             "New leads",
-            42,
+            41,
             "newLeads",
             null
           ],
@@ -1043,7 +1068,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 19,
+        "totalLeads": 21,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1074,7 +1099,7 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            17,
+            19,
             0
           ],
           [
@@ -1096,16 +1121,16 @@
           ],
           [
             "Meta Ads",
-            7,
-            0
-          ],
-          [
-            "Unknown source",
-            1,
+            8,
             0
           ],
           [
             "Other referral",
+            2,
+            0
+          ],
+          [
+            "Unknown source",
             1,
             0
           ],
@@ -1115,13 +1140,13 @@
             0
           ]
         ],
-        "attributedLeads": 18,
+        "attributedLeads": 20,
         "stageMoved": 0,
-        "attributionPct": 94.7,
+        "attributionPct": 95.2,
         "funnel": [
           [
             "New leads",
-            19,
+            21,
             "newLeads",
             null
           ],
@@ -1166,10 +1191,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794173843614,
-      "to": 1796765843614,
+      "from": 1794175649434,
+      "to": 1796767649434,
       "current": {
-        "totalLeads": 163,
+        "totalLeads": 164,
         "contacted": 18,
         "contactRatePct": 11,
         "speedToLeadAvgMin": null,
@@ -1210,7 +1235,7 @@
           ],
           [
             "Unknown",
-            35,
+            36,
             0
           ],
           [
@@ -1347,7 +1372,7 @@
         "byChannel": [
           [
             "CRM UI",
-            52,
+            53,
             0
           ],
           [
@@ -1386,13 +1411,13 @@
             0
           ]
         ],
-        "attributedLeads": 150,
+        "attributedLeads": 151,
         "stageMoved": 21,
-        "attributionPct": 92,
+        "attributionPct": 92.1,
         "funnel": [
           [
             "New leads",
-            163,
+            164,
             "newLeads",
             null
           ],
@@ -1528,12 +1553,12 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788989843614,
-      "to": 1796765843614,
+      "from": 1788991649434,
+      "to": 1796767649434,
       "current": {
-        "totalLeads": 169,
+        "totalLeads": 170,
         "contacted": 18,
-        "contactRatePct": 10.7,
+        "contactRatePct": 10.6,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1572,7 +1597,7 @@
           ],
           [
             "Unknown",
-            35,
+            36,
             0
           ],
           [
@@ -1709,7 +1734,7 @@
         "byChannel": [
           [
             "CRM UI",
-            52,
+            53,
             0
           ],
           [
@@ -1748,13 +1773,13 @@
             0
           ]
         ],
-        "attributedLeads": 150,
+        "attributedLeads": 151,
         "stageMoved": 21,
         "attributionPct": 88.8,
         "funnel": [
           [
             "New leads",
-            169,
+            170,
             "newLeads",
             null
           ],
@@ -1896,11 +1921,11 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796765843614,
+      "to": 1796767649434,
       "current": {
-        "totalLeads": 43,
+        "totalLeads": 44,
         "contacted": 3,
-        "contactRatePct": 7,
+        "contactRatePct": 6.8,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1933,17 +1958,17 @@
             0
           ],
           [
+            "Unknown",
+            4,
+            0
+          ],
+          [
             "[WILBB] 2027 AI Ready Growth Kit",
             3,
             0
           ],
           [
             "Referral",
-            3,
-            0
-          ],
-          [
-            "Unknown",
             3,
             0
           ]
@@ -1965,6 +1990,11 @@
             0
           ],
           [
+            "CRM UI",
+            3,
+            0
+          ],
+          [
             "Unknown source",
             2,
             0
@@ -1973,20 +2003,15 @@
             "Google Organic Search",
             2,
             0
-          ],
-          [
-            "CRM UI",
-            2,
-            0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 42,
         "stageMoved": 3,
-        "attributionPct": 95.3,
+        "attributionPct": 95.5,
         "funnel": [
           [
             "New leads",
-            43,
+            44,
             "newLeads",
             null
           ],
@@ -2475,11 +2500,11 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796765843614,
+      "to": 1796767649434,
       "current": {
-        "totalLeads": 169,
+        "totalLeads": 170,
         "contacted": 18,
-        "contactRatePct": 10.7,
+        "contactRatePct": 10.6,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -2518,7 +2543,7 @@
           ],
           [
             "Unknown",
-            35,
+            36,
             0
           ],
           [
@@ -2655,7 +2680,7 @@
         "byChannel": [
           [
             "CRM UI",
-            52,
+            53,
             0
           ],
           [
@@ -2694,13 +2719,13 @@
             0
           ]
         ],
-        "attributedLeads": 150,
+        "attributedLeads": 151,
         "stageMoved": 21,
         "attributionPct": 88.8,
         "funnel": [
           [
             "New leads",
-            169,
+            170,
             "newLeads",
             null
           ],
@@ -3024,7 +3049,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-08T21:37:23.614Z",
+    "checkedAt": "2026-12-08T22:07:29.434Z",
     "counts": {
       "Call": 64,
       "SMS": 1,
