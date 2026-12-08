@@ -5,6 +5,10 @@ Versions follow semantic versioning: MAJOR for changes that break existing firms
 Every line is tagged **[client]** (shows on the dashboards, and in their "What's new") or **[internal]** (admin page, scripts, workflows).
 Syncs and firm add/edit actions are not listed.
 
+## v1.46.0 — 9 Dec 2026
+- **[internal]** Client Reports page (still Draft for most firms): pale client logos (queue item 19, Fix A; Builder v1.43.0). The Builder now sends the logo's **light-page version** in `reports-config.json` `brand.logo`: the darker copy for a pale logo (e.g. Asghar Law, pale grey + light gold), or the original with `tile: true` when the client chose "Dark tile" (the original on a `#1b2230` box, also on phones). A logo without `tile` shows exactly as before. `brandValue` keeps `tile` only when it is `true`.
+- Tests: `tests/reports/ui.mjs` (brandValue tile rule; the dark tile at 1440 / 390; Boca keeps its white box on desktop and none on phones, as before).
+
 ## v1.45.0 — 25 Nov 2026
 - **[internal]** Client Reports page (still Draft, so not a [client] line yet): a brand row at the very top (queue item 16; preview reports-preview/report-header-logos.html): **LeadPro** mark + "Lead**Pro**" on the left, then the agency logo (LFMP masks from the new `brand/lfmp-logo.css`, or the WPP logo) and the client's own logo on the right; with no client logo the client's name shows as text. Centred on one line at every width (1440, 390, 360), no sideways scroll; shows locked and unlocked, and in print. The agency logo that sat in the header is now only in the row; the old shield mark is gone. The brand comes from `reports-config.json` `brand` { agency, name, logo? } (`reports-core.mjs` `brandValue` / `withBrand`; the logo is a data URL of at most ~320 KB), written by the Builder from the client's record. No GHL change.
 - Tests: `tests/reports/ui.mjs` (the brand row for a WPP client with a logo and an LFMP client without one, locked + unlocked, 1440 / 390 / 360, one line, centred, print).

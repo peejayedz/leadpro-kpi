@@ -74,7 +74,11 @@ const PNG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAUCAYAAAA9djs/A
 // is next to this one; else a tiny made-up PNG
 let BOCA_LOGO = { src: PNG, w: 64, h: 20 };
 try { const r = JSON.parse(await readFile(join(ROOT, '../ghl-subaccount-builder/records/boca-dental-cugbqo.json'), 'utf8')); if (r.logo?.src) BOCA_LOGO = { src: r.logo.src, w: r.logo.w, h: r.logo.h }; } catch {}
-for (const [slug, brand] of [['zz-brand-boca', { agency: 'WPP', name: 'Boca Dental', logo: BOCA_LOGO }], ['zz-brand-mahdavi', { agency: 'LFMP', name: 'The Mahdavi Law Firm' }]]) {
+// v1.46.0 (queue item 19): a pale logo. The Builder sends the light-page version: its darker copy (here: Asghar Law's saved
+// logo stands in), or the original + tile: true when the client chose "Dark tile".
+let PALE_LOGO = { src: PNG, w: 64, h: 20 };
+try { const r = JSON.parse(await readFile(join(ROOT, '../ghl-subaccount-builder/records/asghar-law-jnpk4g.json'), 'utf8')); if (r.logo?.src) PALE_LOGO = { src: r.logo.src, w: r.logo.w, h: r.logo.h }; } catch {}
+for (const [slug, brand] of [['zz-brand-boca', { agency: 'WPP', name: 'Boca Dental', logo: BOCA_LOGO }], ['zz-brand-mahdavi', { agency: 'LFMP', name: 'The Mahdavi Law Firm' }], ['zz-brand-tile', { agency: 'LFMP', name: 'Asghar Law', logo: { ...PALE_LOGO, tile: true } }]]) {
   PASS[slug] = `${slug} made-up pass 8`;
   const cfg = RC.newConfig({ slug, sources: { callrail: SRC.configs.mahdavi('draft').sources.callrail }, brand, by: 'Test', at: '2026-11-25T10:00:00Z' });
   await mkdir(join(tmp, 'firms', slug), { recursive: true });
@@ -332,6 +336,20 @@ try {
     check(await text(page, '#firm') === 'Acme Law', 'Reports-only client: its name from its config (no kpis.json)');
     await shot(page, 'reports-only-client-1440-light');
     await ctx.close(); }
+  // ---- v1.46.0 (queue item 19): "Dark tile" = the original logo on a #1b2230 box; a logo without tile keeps the white box
+  check(RC.brandValue({ agency: 'LFMP', name: 'X', logo: { ...PALE_LOGO, tile: true } }).logo.tile === true && !('tile' in RC.brandValue({ agency: 'LFMP', name: 'X', logo: PALE_LOGO }).logo) && !('tile' in RC.brandValue({ agency: 'LFMP', name: 'X', logo: { ...PALE_LOGO, tile: 'yes' } }).logo), 'brand: tile kept only when true; no tile = as before');
+  for (const [w, h] of [[1440, 900], [390, 844]]) {
+    // phone: the white box is dropped (as since v1.45.0); the dark tile stays (it's what makes a pale logo readable)
+    for (const [slug, bg] of [['zz-brand-tile', 'rgb(27, 34, 48)'], ['zz-brand-boca', w < 760 ? 'rgba(0, 0, 0, 0)' : 'rgb(255, 255, 255)']]) {
+      const { ctx, page, errs } = await open(`/firms/${slug}/reports.html`, { w, h });
+      await page.waitForSelector('#bb .client-img', { timeout: 10000 }); await page.waitForTimeout(300);
+      const got = await page.locator('#bb .client-img').evaluate(e => ({ bg: getComputedStyle(e).backgroundColor, tile: e.classList.contains('tile'), h: Math.round(e.getBoundingClientRect().height) }));
+      check(got.bg === bg && got.tile === (slug === 'zz-brand-tile'), `${w} ${slug}: client logo box ${bg}`, JSON.stringify(got));
+      if (slug === 'zz-brand-tile') await shot(page, `brand-tile-${w}`, false);
+      check(!errs.length, `${w} ${slug}: no page errors`, errs.join(' | '));
+      await ctx.close();
+    }
+  }
   // ---- v1.45.0 (queue item 16): the brand row (LeadPro | agency | client), locked + unlocked, phone, PDF
   for (const [w, h] of [[1440, 900], [390, 844], [360, 780]]) {
     for (const [slug, agency, client, label] of [['zz-brand-boca', 'wpp', 'img', 'LeadPro, Web Promotion Partners and Boca Dental'], ['zz-brand-mahdavi', 'lfmp', 'name', 'LeadPro, Law Firm Marketing Pros and The Mahdavi Law Firm'], ['zz-solo-callrail', 'lfmp', 'name', 'LeadPro, Law Firm Marketing Pros and The Mahdavi Law Firm']]) {

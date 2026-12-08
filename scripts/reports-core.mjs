@@ -85,7 +85,9 @@ export const isReportsOnly = cfg => !!reportsOnlyValue(cfg?.reportsOnly);
 const LOGO_RE = /^data:image\/(png|jpeg|webp|svg\+xml);base64,[A-Za-z0-9+/=]+$/;
 export function brandValue(v) {
   if (!v || typeof v !== 'object') return null;
-  const logo = v.logo && LOGO_RE.test(String(v.logo.src || '')) && String(v.logo.src).length <= 430000 ? { src: String(v.logo.src), w: Math.round(+v.logo.w) || 0, h: Math.round(+v.logo.h) || 0 } : null;
+  // v1.46.0 (Builder v1.43.0, queue item 19): the Builder sends the light-page version of a pale logo; tile: true = the
+  // client chose "Dark tile" (their original logo on a dark box). No tile = exactly as before.
+  const logo = v.logo && LOGO_RE.test(String(v.logo.src || '')) && String(v.logo.src).length <= 430000 ? { src: String(v.logo.src), w: Math.round(+v.logo.w) || 0, h: Math.round(+v.logo.h) || 0, ...(v.logo.tile === true ? { tile: true } : {}) } : null;
   return { agency: v.agency === 'WPP' ? 'WPP' : 'LFMP', name: clip(v.name), ...(logo ? { logo } : {}) };
 }
 export const withBrand = (cfg, brand, at = new Date().toISOString()) => { const b = brandValue(brand); return b ? { ...cfg, brand: b, updatedAt: at } : cfg; };
