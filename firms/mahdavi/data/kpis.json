@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:07:23.143Z",
+  "generatedAt": "2026-12-08T18:37:31.915Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796709600000,
-      "to": 1796753243143,
+      "to": 1796755051915,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -363,7 +363,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796623200000,
-      "to": 1796753243143,
+      "to": 1796755051915,
       "current": {
         "totalLeads": 8,
         "contacted": 0,
@@ -758,8 +758,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796148443143,
-      "to": 1796753243143,
+      "from": 1796150251915,
+      "to": 1796755051915,
       "current": {
         "totalLeads": 46,
         "contacted": 0,
@@ -865,7 +865,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 37,
+        "totalLeads": 36,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -901,7 +901,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            10,
+            9,
             0
           ],
           [
@@ -923,17 +923,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            36,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 36,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            36,
             "newLeads",
             null
           ],
@@ -966,8 +966,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794161243143,
-      "to": 1796753243143,
+      "from": 1794163051915,
+      "to": 1796755051915,
       "current": {
         "totalLeads": 242,
         "contacted": 0,
@@ -1194,12 +1194,12 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1788977243143,
-      "to": 1796753243143,
+      "from": 1788979051915,
+      "to": 1796755051915,
       "current": {
-        "totalLeads": 246,
-        "contacted": 1,
-        "contactRatePct": 0.4,
+        "totalLeads": 245,
+        "contacted": 0,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1208,7 +1208,7 @@
         "missedNotReturned": 0,
         "notInPipeline": 0,
         "qualified": 0,
-        "qualifiedPct": 0,
+        "qualifiedPct": null,
         "turnedAway": 0,
         "turnedAwayReasons": [],
         "consultBooked": 0,
@@ -1243,7 +1243,7 @@
           ],
           [
             "Chat",
-            12,
+            11,
             0
           ],
           [
@@ -1274,12 +1274,12 @@
             0
           ],
           [
-            "Other referral",
-            5,
+            "Google Organic Search",
+            4,
             0
           ],
           [
-            "Google Organic Search",
+            "Other referral",
             4,
             0
           ],
@@ -1294,19 +1294,19 @@
             0
           ]
         ],
-        "attributedLeads": 246,
+        "attributedLeads": 245,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            246,
+            245,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            1,
+            0,
             "contacted",
             "of leads"
           ],
@@ -1331,9 +1331,9 @@
         ]
       },
       "previous": {
-        "totalLeads": 11,
-        "contacted": 0,
-        "contactRatePct": 0,
+        "totalLeads": 12,
+        "contacted": 1,
+        "contactRatePct": 8.3,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1342,7 +1342,7 @@
         "missedNotReturned": 0,
         "notInPipeline": 2,
         "qualified": 0,
-        "qualifiedPct": null,
+        "qualifiedPct": 0,
         "turnedAway": 0,
         "turnedAwayReasons": [],
         "consultBooked": 0,
@@ -1362,14 +1362,14 @@
         "bySource": [
           [
             "Chat",
-            11,
+            12,
             0
           ]
         ],
         "byChannel": [
           [
             "Other referral",
-            5,
+            6,
             0
           ],
           [
@@ -1383,19 +1383,19 @@
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 12,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            0,
+            1,
             "contacted",
             "of leads"
           ],
@@ -1423,7 +1423,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796753243143,
+      "to": 1796755051915,
       "current": {
         "totalLeads": 51,
         "contacted": 0,
@@ -1829,7 +1829,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796753243143,
+      "to": 1796755051915,
       "current": {
         "totalLeads": 244,
         "contacted": 0,
@@ -2249,7 +2249,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-08T18:07:23.143Z",
+    "checkedAt": "2026-12-08T18:37:31.915Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
