@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:37:30.755Z",
+  "generatedAt": "2026-12-09T14:07:23.600Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1796792400000,
-      "to": 1796823450755,
+      "to": 1796825243600,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Website Number Pool",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -365,9 +377,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1796823450755,
+      "to": 1796825243600,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -397,30 +409,30 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "Google Business Profile - Louisville",
+            "Website Number Pool",
             2,
             0
           ],
           [
-            "Website Number Pool",
-            1,
+            "Google Business Profile - Louisville",
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -783,10 +795,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796218650755,
-      "to": 1796823450755,
+      "from": 1796220443600,
+      "to": 1796825243600,
       "current": {
-        "totalLeads": 11,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -822,7 +834,7 @@
           ],
           [
             "Website Number Pool",
-            2,
+            3,
             0
           ],
           [
@@ -834,17 +846,17 @@
         "byChannel": [
           [
             "Third Party",
-            11,
+            12,
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 12,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
@@ -995,10 +1007,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794231450755,
-      "to": 1796823450755,
+      "from": 1794233243600,
+      "to": 1796825243600,
       "current": {
-        "totalLeads": 37,
+        "totalLeads": 38,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1034,7 +1046,7 @@
           ],
           [
             "Website Number Pool",
-            8,
+            9,
             0
           ],
           [
@@ -1051,17 +1063,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            38,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 38,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            38,
             "newLeads",
             null
           ],
@@ -1185,10 +1197,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789047450755,
-      "to": 1796823450755,
+      "from": 1789049243600,
+      "to": 1796825243600,
       "current": {
-        "totalLeads": 37,
+        "totalLeads": 38,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1224,7 +1236,7 @@
           ],
           [
             "Website Number Pool",
-            8,
+            9,
             0
           ],
           [
@@ -1241,17 +1253,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            38,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 38,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            38,
             "newLeads",
             null
           ],
@@ -1376,9 +1388,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796823450755,
+      "to": 1796825243600,
       "current": {
-        "totalLeads": 15,
+        "totalLeads": 16,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1413,30 +1425,30 @@
             0
           ],
           [
-            "Google Ads Extension Number",
+            "Website Number Pool",
             4,
             0
           ],
           [
-            "Website Number Pool",
-            3,
+            "Google Ads Extension Number",
+            4,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            15,
+            16,
             0
           ]
         ],
-        "attributedLeads": 15,
+        "attributedLeads": 16,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            15,
+            16,
             "newLeads",
             null
           ],
@@ -1751,9 +1763,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796823450755,
+      "to": 1796825243600,
       "current": {
-        "totalLeads": 37,
+        "totalLeads": 38,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1789,7 +1801,7 @@
           ],
           [
             "Website Number Pool",
-            8,
+            9,
             0
           ],
           [
@@ -1806,17 +1818,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            38,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 38,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            38,
             "newLeads",
             null
           ],
@@ -2106,7 +2118,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-09T13:37:30.755Z",
+    "checkedAt": "2026-12-09T14:07:23.600Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
