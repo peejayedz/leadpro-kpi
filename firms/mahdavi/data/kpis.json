@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:37:25.617Z",
+  "generatedAt": "2026-12-09T07:05:45.460Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1796796000000,
-      "to": 1796798245617,
+      "to": 1796799945460,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Website Number Pool - Houston",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -339,9 +351,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796623200000,
-      "to": 1796798245617,
+      "to": 1796799945460,
       "current": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -376,12 +388,12 @@
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            1,
+            "Website Number Pool - Houston",
+            2,
             0
           ],
           [
-            "Website Number Pool - Houston",
+            "Facebook Ads PI Quiz",
             1,
             0
           ],
@@ -394,17 +406,17 @@
         "byChannel": [
           [
             "Third Party",
-            13,
+            14,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -744,10 +756,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796193445617,
-      "to": 1796798245617,
+      "from": 1796195145460,
+      "to": 1796799945460,
       "current": {
-        "totalLeads": 43,
+        "totalLeads": 44,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -783,7 +795,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            8,
+            9,
             0
           ],
           [
@@ -810,17 +822,17 @@
         "byChannel": [
           [
             "Third Party",
-            43,
+            44,
             0
           ]
         ],
-        "attributedLeads": 43,
+        "attributedLeads": 44,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            43,
+            44,
             "newLeads",
             null
           ],
@@ -957,10 +969,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794206245617,
-      "to": 1796798245617,
+      "from": 1794207945460,
+      "to": 1796799945460,
       "current": {
-        "totalLeads": 247,
+        "totalLeads": 248,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -996,7 +1008,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            52,
+            53,
             0
           ],
           [
@@ -1033,7 +1045,7 @@
         "byChannel": [
           [
             "Third Party",
-            238,
+            239,
             0
           ],
           [
@@ -1057,13 +1069,13 @@
             0
           ]
         ],
-        "attributedLeads": 247,
+        "attributedLeads": 248,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            247,
+            248,
             "newLeads",
             null
           ],
@@ -1185,10 +1197,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789022245617,
-      "to": 1796798245617,
+      "from": 1789023945460,
+      "to": 1796799945460,
       "current": {
-        "totalLeads": 250,
+        "totalLeads": 251,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1224,7 +1236,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            53,
+            54,
             0
           ],
           [
@@ -1261,7 +1273,7 @@
         "byChannel": [
           [
             "Third Party",
-            238,
+            239,
             0
           ],
           [
@@ -1285,13 +1297,13 @@
             0
           ]
         ],
-        "attributedLeads": 250,
+        "attributedLeads": 251,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            250,
+            251,
             "newLeads",
             null
           ],
@@ -1414,9 +1426,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796798245617,
+      "to": 1796799945460,
       "current": {
-        "totalLeads": 56,
+        "totalLeads": 57,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1452,7 +1464,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            11,
+            12,
             0
           ],
           [
@@ -1479,17 +1491,17 @@
         "byChannel": [
           [
             "Third Party",
-            56,
+            57,
             0
           ]
         ],
-        "attributedLeads": 56,
+        "attributedLeads": 57,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            56,
+            57,
             "newLeads",
             null
           ],
@@ -1820,9 +1832,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796798245617,
+      "to": 1796799945460,
       "current": {
-        "totalLeads": 249,
+        "totalLeads": 250,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1858,7 +1870,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            53,
+            54,
             0
           ],
           [
@@ -1895,7 +1907,7 @@
         "byChannel": [
           [
             "Third Party",
-            238,
+            239,
             0
           ],
           [
@@ -1919,13 +1931,13 @@
             0
           ]
         ],
-        "attributedLeads": 249,
+        "attributedLeads": 250,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            249,
+            250,
             "newLeads",
             null
           ],
@@ -2240,7 +2252,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-09T06:37:25.617Z",
+    "checkedAt": "2026-12-09T07:05:45.460Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
