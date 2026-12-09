@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:07:26.361Z",
+  "generatedAt": "2026-12-09T19:37:27.825Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796796000000,
-      "to": 1796843246361,
+      "to": 1796845047825,
       "current": {
         "totalLeads": 5,
         "contacted": 0,
@@ -118,7 +118,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -149,7 +149,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            1,
+            2,
             0
           ],
           [
@@ -161,17 +161,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -383,7 +383,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796623200000,
-      "to": 1796843246361,
+      "to": 1796845047825,
       "current": {
         "totalLeads": 18,
         "contacted": 0,
@@ -793,8 +793,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796238446361,
-      "to": 1796843246361,
+      "from": 1796240247825,
+      "to": 1796845047825,
       "current": {
         "totalLeads": 43,
         "contacted": 0,
@@ -1001,8 +1001,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794251246361,
-      "to": 1796843246361,
+      "from": 1794253047825,
+      "to": 1796845047825,
       "current": {
         "totalLeads": 252,
         "contacted": 0,
@@ -1229,8 +1229,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789067246361,
-      "to": 1796843246361,
+      "from": 1789069047825,
+      "to": 1796845047825,
       "current": {
         "totalLeads": 255,
         "contacted": 0,
@@ -1458,7 +1458,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796843246361,
+      "to": 1796845047825,
       "current": {
         "totalLeads": 61,
         "contacted": 0,
@@ -1864,7 +1864,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796843246361,
+      "to": 1796845047825,
       "current": {
         "totalLeads": 254,
         "contacted": 0,
@@ -2000,9 +2000,9 @@
         ]
       },
       "previous": {
-        "totalLeads": 7,
-        "contacted": 0,
-        "contactRatePct": 0,
+        "totalLeads": 8,
+        "contacted": 1,
+        "contactRatePct": 12.5,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -2011,7 +2011,7 @@
         "missedNotReturned": 0,
         "notInPipeline": 1,
         "qualified": 0,
-        "qualifiedPct": null,
+        "qualifiedPct": 0,
         "turnedAway": 0,
         "turnedAwayReasons": [],
         "consultBooked": 0,
@@ -2031,14 +2031,14 @@
         "bySource": [
           [
             "Chat",
-            7,
+            8,
             0
           ]
         ],
         "byChannel": [
           [
             "Other referral",
-            4,
+            5,
             0
           ],
           [
@@ -2052,19 +2052,19 @@
             0
           ]
         ],
-        "attributedLeads": 7,
+        "attributedLeads": 8,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            7,
+            8,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            0,
+            1,
             "contacted",
             "of leads"
           ],
@@ -2284,7 +2284,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-09T19:07:26.361Z",
+    "checkedAt": "2026-12-09T19:37:27.825Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
