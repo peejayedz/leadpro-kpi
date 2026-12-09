@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:07:48.147Z",
+  "generatedAt": "2026-12-09T20:37:45.283Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796792400000,
-      "to": 1796846868147,
+      "to": 1796848665283,
       "current": {
         "totalLeads": 4,
         "contacted": 0,
@@ -431,7 +431,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1796846868147,
+      "to": 1796848665283,
       "current": {
         "totalLeads": 9,
         "contacted": 0,
@@ -879,8 +879,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796242068147,
-      "to": 1796846868147,
+      "from": 1796243865283,
+      "to": 1796848665283,
       "current": {
         "totalLeads": 14,
         "contacted": 0,
@@ -1111,8 +1111,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794254868147,
-      "to": 1796846868147,
+      "from": 1794256665283,
+      "to": 1796848665283,
       "current": {
         "totalLeads": 49,
         "contacted": 0,
@@ -1235,7 +1235,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 37,
+        "totalLeads": 36,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1266,7 +1266,7 @@
         "bySource": [
           [
             "Google Business Profile - Lutz",
-            22,
+            21,
             0
           ],
           [
@@ -1293,17 +1293,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            36,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 36,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            36,
             "newLeads",
             null
           ],
@@ -1348,8 +1348,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789070868147,
-      "to": 1796846868147,
+      "from": 1789072665283,
+      "to": 1796848665283,
       "current": {
         "totalLeads": 101,
         "contacted": 0,
@@ -1559,7 +1559,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1796846868147,
+      "to": 1796848665283,
       "current": {
         "totalLeads": 20,
         "contacted": 0,
@@ -2013,7 +2013,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1796846868147,
+      "to": 1796848665283,
       "current": {
         "totalLeads": 99,
         "contacted": 0,
@@ -2405,7 +2405,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-09T20:07:48.147Z",
+    "checkedAt": "2026-12-09T20:37:45.283Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
