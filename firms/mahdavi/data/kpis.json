@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:37:27.593Z",
+  "generatedAt": "2026-12-10T12:07:25.758Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796882400000,
-      "to": 1796902647593,
+      "to": 1796904445758,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -361,7 +361,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796623200000,
-      "to": 1796902647593,
+      "to": 1796904445758,
       "current": {
         "totalLeads": 24,
         "contacted": 0,
@@ -771,8 +771,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796297847593,
-      "to": 1796902647593,
+      "from": 1796299645758,
+      "to": 1796904445758,
       "current": {
         "totalLeads": 43,
         "contacted": 0,
@@ -979,10 +979,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794310647593,
-      "to": 1796902647593,
+      "from": 1794312445758,
+      "to": 1796904445758,
       "current": {
-        "totalLeads": 258,
+        "totalLeads": 251,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1027,11 +1027,6 @@
             0
           ],
           [
-            "Chat",
-            9,
-            0
-          ],
-          [
             "Facebook Ads PI Quiz",
             8,
             0
@@ -1050,6 +1045,11 @@
             "Newsletter",
             2,
             0
+          ],
+          [
+            "Chat",
+            2,
+            0
           ]
         ],
         "byChannel": [
@@ -1060,17 +1060,7 @@
           ],
           [
             "Google Organic Search",
-            4,
-            0
-          ],
-          [
-            "Other referral",
-            2,
-            0
-          ],
-          [
-            "Meta Ads",
-            2,
+            1,
             0
           ],
           [
@@ -1079,13 +1069,13 @@
             0
           ]
         ],
-        "attributedLeads": 258,
+        "attributedLeads": 251,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            258,
+            251,
             "newLeads",
             null
           ],
@@ -1116,7 +1106,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 2,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1146,35 +1136,40 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "Website Number Pool - Houston",
-            1,
+            "Chat",
+            8,
             0
           ],
           [
-            "Chat",
+            "Website Number Pool - Houston",
             1,
             0
           ]
         ],
         "byChannel": [
           [
-            "Meta Ads",
-            1,
+            "Google Organic Search",
+            3,
             0
           ],
           [
             "Other referral",
-            1,
+            3,
+            0
+          ],
+          [
+            "Meta Ads",
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            9,
             "newLeads",
             null
           ],
@@ -1207,8 +1202,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789126647593,
-      "to": 1796902647593,
+      "from": 1789128445758,
+      "to": 1796904445758,
       "current": {
         "totalLeads": 261,
         "contacted": 0,
@@ -1436,7 +1431,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1796902647593,
+      "to": 1796904445758,
       "current": {
         "totalLeads": 67,
         "contacted": 0,
@@ -1542,7 +1537,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 8,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1572,6 +1567,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Chat",
+            7,
+            0
+          ],
+          [
             "Website Number Pool - Houston",
             1,
             0
@@ -1579,18 +1579,28 @@
         ],
         "byChannel": [
           [
+            "Google Organic Search",
+            3,
+            0
+          ],
+          [
             "Meta Ads",
-            1,
+            3,
+            0
+          ],
+          [
+            "Other referral",
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 8,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            8,
             "newLeads",
             null
           ],
@@ -1842,7 +1852,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1796902647593,
+      "to": 1796904445758,
       "current": {
         "totalLeads": 260,
         "contacted": 0,
@@ -2262,7 +2272,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-10T11:37:27.593Z",
+    "checkedAt": "2026-12-10T12:07:25.758Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
