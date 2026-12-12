@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:37:30.174Z",
+  "generatedAt": "2026-12-12T02:07:38.193Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1796968800000,
-      "to": 1797039450174,
+      "to": 1797041258193,
       "current": {
         "totalLeads": 7,
         "contacted": 0,
@@ -418,7 +418,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796623200000,
-      "to": 1797039450174,
+      "to": 1797041258193,
       "current": {
         "totalLeads": 42,
         "contacted": 0,
@@ -838,8 +838,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796434650174,
-      "to": 1797039450174,
+      "from": 1796436458193,
+      "to": 1797041258193,
       "current": {
         "totalLeads": 43,
         "contacted": 0,
@@ -1051,8 +1051,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794447450174,
-      "to": 1797039450174,
+      "from": 1794449258193,
+      "to": 1797041258193,
       "current": {
         "totalLeads": 235,
         "contacted": 0,
@@ -1294,8 +1294,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789263450174,
-      "to": 1797039450174,
+      "from": 1789265258193,
+      "to": 1797041258193,
       "current": {
         "totalLeads": 279,
         "contacted": 0,
@@ -1431,9 +1431,9 @@
         ]
       },
       "previous": {
-        "totalLeads": 12,
+        "totalLeads": 11,
         "contacted": 1,
-        "contactRatePct": 8.3,
+        "contactRatePct": 9.1,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1462,7 +1462,7 @@
         "bySource": [
           [
             "Chat",
-            11,
+            10,
             0
           ],
           [
@@ -1479,7 +1479,7 @@
           ],
           [
             "Google Organic Search",
-            5,
+            4,
             0
           ],
           [
@@ -1488,13 +1488,13 @@
             0
           ]
         ],
-        "attributedLeads": 12,
+        "attributedLeads": 11,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            12,
+            11,
             "newLeads",
             null
           ],
@@ -1528,7 +1528,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1797039450174,
+      "to": 1797041258193,
       "current": {
         "totalLeads": 85,
         "contacted": 0,
@@ -1974,7 +1974,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1797039450174,
+      "to": 1797041258193,
       "current": {
         "totalLeads": 278,
         "contacted": 0,
@@ -2404,7 +2404,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-12T01:37:30.174Z",
+    "checkedAt": "2026-12-12T02:07:38.193Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
