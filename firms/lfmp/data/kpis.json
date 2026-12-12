@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:37:27.469Z",
+  "generatedAt": "2026-12-12T15:07:23.196Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797051600000,
-      "to": 1797086247469,
+      "to": 1797088043196,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -426,7 +426,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1797086247469,
+      "to": 1797088043196,
       "current": {
         "totalLeads": 22,
         "contacted": 0,
@@ -924,8 +924,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796481447469,
-      "to": 1797086247469,
+      "from": 1796483243196,
+      "to": 1797088043196,
       "current": {
         "totalLeads": 29,
         "contacted": 0,
@@ -1181,12 +1181,12 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794494247469,
-      "to": 1797086247469,
+      "from": 1794496043196,
+      "to": 1797088043196,
       "current": {
-        "totalLeads": 165,
+        "totalLeads": 164,
         "contacted": 18,
-        "contactRatePct": 10.9,
+        "contactRatePct": 11,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1225,7 +1225,7 @@
           ],
           [
             "Unknown",
-            31,
+            30,
             0
           ],
           [
@@ -1362,7 +1362,7 @@
         "byChannel": [
           [
             "CRM UI",
-            55,
+            54,
             0
           ],
           [
@@ -1396,13 +1396,13 @@
             0
           ]
         ],
-        "attributedLeads": 151,
+        "attributedLeads": 150,
         "stageMoved": 21,
         "attributionPct": 91.5,
         "funnel": [
           [
             "New leads",
-            165,
+            164,
             "newLeads",
             null
           ],
@@ -1445,7 +1445,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1476,7 +1476,7 @@
         "bySource": [
           [
             "Unknown",
-            6,
+            7,
             0
           ],
           [
@@ -1500,15 +1500,20 @@
             "Unknown source",
             6,
             0
+          ],
+          [
+            "CRM UI",
+            1,
+            0
           ]
         ],
-        "attributedLeads": 7,
+        "attributedLeads": 8,
         "stageMoved": 0,
-        "attributionPct": 53.8,
+        "attributionPct": 57.1,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -1553,8 +1558,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789310247469,
-      "to": 1797086247469,
+      "from": 1789312043196,
+      "to": 1797088043196,
       "current": {
         "totalLeads": 178,
         "contacted": 18,
@@ -1916,7 +1921,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797086247469,
+      "to": 1797088043196,
       "current": {
         "totalLeads": 52,
         "contacted": 3,
@@ -2049,7 +2054,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 9,
+        "totalLeads": 10,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2080,7 +2085,7 @@
         "bySource": [
           [
             "Unknown",
-            6,
+            7,
             0
           ],
           [
@@ -2104,15 +2109,20 @@
             "Unknown source",
             2,
             0
+          ],
+          [
+            "CRM UI",
+            1,
+            0
           ]
         ],
-        "attributedLeads": 7,
+        "attributedLeads": 8,
         "stageMoved": 0,
-        "attributionPct": 77.8,
+        "attributionPct": 80,
         "funnel": [
           [
             "New leads",
-            9,
+            10,
             "newLeads",
             null
           ],
@@ -2510,7 +2520,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797086247469,
+      "to": 1797088043196,
       "current": {
         "totalLeads": 178,
         "contacted": 18,
@@ -3054,7 +3064,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-12T14:37:27.469Z",
+    "checkedAt": "2026-12-12T15:07:23.196Z",
     "counts": {
       "Call": 64,
       "SMS": 1,
