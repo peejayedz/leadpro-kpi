@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:16:23.024Z",
+  "updatedAt": "2026-12-13T14:44:31.394Z",
   "open": {
     "boca-dental:unmapped": {
       "kind": "unmapped",
@@ -65,6 +65,14 @@
       "title": "Token keeper can't save to GitHub",
       "firstSeen": "2026-12-13T12:07:19.836Z",
       "sentAt": "2026-12-13T12:16:23.024Z"
+    },
+    "system:keeper-stale": {
+      "kind": "keeper-stale",
+      "slug": null,
+      "name": "All firms",
+      "title": "Token keeper hasn't run in 3 hours",
+      "firstSeen": "2026-12-13T14:37:14.005Z",
+      "sentAt": "2026-12-13T14:44:31.394Z"
     }
   }
 }
