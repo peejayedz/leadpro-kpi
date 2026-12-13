@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:37:39.792Z",
+  "generatedAt": "2026-12-13T16:07:45.768Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797138000000,
-      "to": 1797176259792,
+      "to": 1797178065768,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "PMAX- Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Lutz",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -411,9 +416,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1796619600000,
-      "to": 1797176259792,
+      "to": 1797178065768,
       "current": {
-        "totalLeads": 26,
+        "totalLeads": 27,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -454,7 +459,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            3,
+            4,
             0
           ],
           [
@@ -481,17 +486,17 @@
         "byChannel": [
           [
             "Third Party",
-            26,
+            27,
             0
           ]
         ],
-        "attributedLeads": 26,
+        "attributedLeads": 27,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            26,
+            27,
             "newLeads",
             null
           ],
@@ -869,10 +874,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796571459792,
-      "to": 1797176259792,
+      "from": 1796573265768,
+      "to": 1797178065768,
       "current": {
-        "totalLeads": 26,
+        "totalLeads": 27,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -913,7 +918,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            3,
+            4,
             0
           ],
           [
@@ -940,17 +945,17 @@
         "byChannel": [
           [
             "Third Party",
-            26,
+            27,
             0
           ]
         ],
-        "attributedLeads": 26,
+        "attributedLeads": 27,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            26,
+            27,
             "newLeads",
             null
           ],
@@ -1106,10 +1111,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794584259792,
-      "to": 1797176259792,
+      "from": 1794586065768,
+      "to": 1797178065768,
       "current": {
-        "totalLeads": 63,
+        "totalLeads": 64,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1155,7 +1160,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            6,
+            7,
             0
           ],
           [
@@ -1177,17 +1182,17 @@
         "byChannel": [
           [
             "Third Party",
-            63,
+            64,
             0
           ]
         ],
-        "attributedLeads": 63,
+        "attributedLeads": 64,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            63,
+            64,
             "newLeads",
             null
           ],
@@ -1343,10 +1348,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789400259792,
-      "to": 1797176259792,
+      "from": 1789402065768,
+      "to": 1797178065768,
       "current": {
-        "totalLeads": 118,
+        "totalLeads": 119,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1392,7 +1397,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            6,
+            7,
             0
           ],
           [
@@ -1419,17 +1424,17 @@
         "byChannel": [
           [
             "Third Party",
-            118,
+            119,
             0
           ]
         ],
-        "attributedLeads": 118,
+        "attributedLeads": 119,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            118,
+            119,
             "newLeads",
             null
           ],
@@ -1554,9 +1559,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797176259792,
+      "to": 1797178065768,
       "current": {
-        "totalLeads": 37,
+        "totalLeads": 38,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1597,7 +1602,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            4,
+            5,
             0
           ],
           [
@@ -1624,17 +1629,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            38,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 38,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            38,
             "newLeads",
             null
           ],
@@ -2013,9 +2018,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797176259792,
+      "to": 1797178065768,
       "current": {
-        "totalLeads": 116,
+        "totalLeads": 117,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2061,7 +2066,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            6,
+            7,
             0
           ],
           [
@@ -2088,17 +2093,17 @@
         "byChannel": [
           [
             "Third Party",
-            116,
+            117,
             0
           ]
         ],
-        "attributedLeads": 116,
+        "attributedLeads": 117,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            116,
+            117,
             "newLeads",
             null
           ],
@@ -2405,7 +2410,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-13T15:37:39.792Z",
+    "checkedAt": "2026-12-13T16:07:45.768Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
