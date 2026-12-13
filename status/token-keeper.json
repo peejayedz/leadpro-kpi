@@ -1,14 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:37:14.005Z",
-  "lastRunAt": "2026-12-13T11:37:14.005Z",
+  "updatedAt": "2026-12-13T12:07:19.836Z",
+  "lastRunAt": "2026-12-13T12:07:19.836Z",
   "lastOkAt": "2026-12-13T11:37:14.005Z",
-  "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49104737546",
+  "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49107518469",
   "lastRefreshAt": "2026-12-12T18:07:15.088Z",
   "agencyExpiresAt": "2026-12-13T18:07:14.088Z",
   "appInstalls": 27,
   "installToFutureLocations": true,
-  "problem": null,
+  "problem": {
+    "category": "github",
+    "detail": "no-secrets-token",
+    "since": "2026-12-13T12:07:19.836Z"
+  },
   "firms": {
     "zz-test-2": {
       "lastMintAt": "2026-12-12T22:07:12.776Z",
