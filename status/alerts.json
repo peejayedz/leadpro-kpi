@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T23:17:15.557Z",
+  "updatedAt": "2026-12-13T12:16:23.024Z",
   "open": {
     "boca-dental:unmapped": {
       "kind": "unmapped",
@@ -57,6 +57,14 @@
       "title": "Couldn't refresh this firm's app token",
       "firstSeen": "2026-12-12T23:07:17.239Z",
       "sentAt": "2026-12-12T23:17:15.557Z"
+    },
+    "system:keeper-failed": {
+      "kind": "keeper-failed",
+      "slug": null,
+      "name": "All firms",
+      "title": "Token keeper can't save to GitHub",
+      "firstSeen": "2026-12-13T12:07:19.836Z",
+      "sentAt": "2026-12-13T12:16:23.024Z"
     }
   }
 }
