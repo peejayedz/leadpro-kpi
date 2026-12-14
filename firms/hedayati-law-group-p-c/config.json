@@ -20,15 +20,12 @@
       "Stage 3: Lead Contacted?"
     ],
     "qualified": [
-      "Hot Lead",
       "Stage 4: Lead Qualified?"
     ],
     "consultBooked": [
-      "New Booking",
       "Stage 5: Booked Consultation"
     ],
     "consultHeld": [
-      "Visit Attended",
       "Stage 6: Consultation Showed - Agreement Sent",
       "Stage 7: Consultation Showed - Lead Rejected",
       "Stage 8: Consultation Showed - Lead Referred",
@@ -38,8 +35,6 @@
       "Stage 6: Consultation Showed - Agreement Sent"
     ],
     "signed": [
-      "Sale",
-      "Left a Review",
       "Stage 11: Agreement Signed"
     ],
     "noShow": [
@@ -103,5 +98,5 @@
       "name": "Lead Stages"
     }
   ],
-  "mappingSavedAt": "2026-12-14T20:10:05.977Z"
+  "mappingSavedAt": "2026-12-14T21:01:54.769Z"
 }
