@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:37:28.089Z",
+  "generatedAt": "2026-12-14T17:07:26.362Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797224400000,
-      "to": 1797266248089,
+      "to": 1797268046362,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -396,7 +396,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797266248089,
+      "to": 1797268046362,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -489,13 +489,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -514,18 +514,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Google Business Profile - Louisville",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -787,10 +799,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796661448089,
-      "to": 1797266248089,
+      "from": 1796663246362,
+      "to": 1797268046362,
       "current": {
-        "totalLeads": 15,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -821,7 +833,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            8,
+            7,
             0
           ],
           [
@@ -843,17 +855,17 @@
         "byChannel": [
           [
             "Third Party",
-            15,
+            14,
             0
           ]
         ],
-        "attributedLeads": 15,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            15,
+            14,
             "newLeads",
             null
           ],
@@ -896,7 +908,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -927,7 +939,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            7,
+            8,
             0
           ],
           [
@@ -944,17 +956,17 @@
         "byChannel": [
           [
             "Third Party",
-            13,
+            14,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -999,8 +1011,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794674248089,
-      "to": 1797266248089,
+      "from": 1794676046362,
+      "to": 1797268046362,
       "current": {
         "totalLeads": 49,
         "contacted": 0,
@@ -1043,12 +1055,17 @@
           ],
           [
             "Google Ads Extension Number",
-            8,
+            7,
             0
           ],
           [
             "Unknown",
             6,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
             0
           ]
         ],
@@ -1189,8 +1206,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789490248089,
-      "to": 1797266248089,
+      "from": 1789492046362,
+      "to": 1797268046362,
       "current": {
         "totalLeads": 49,
         "contacted": 0,
@@ -1233,12 +1250,17 @@
           ],
           [
             "Google Ads Extension Number",
-            8,
+            7,
             0
           ],
           [
             "Unknown",
             6,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
             0
           ]
         ],
@@ -1380,7 +1402,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797266248089,
+      "to": 1797268046362,
       "current": {
         "totalLeads": 27,
         "contacted": 0,
@@ -1617,7 +1639,7 @@
             0
           ],
           [
-            "Google Ads Extension Number",
+            "Google Ads location extensions phone for GBP",
             1,
             0
           ]
@@ -1760,7 +1782,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797266248089,
+      "to": 1797268046362,
       "current": {
         "totalLeads": 49,
         "contacted": 0,
@@ -1803,12 +1825,17 @@
           ],
           [
             "Google Ads Extension Number",
-            8,
+            7,
             0
           ],
           [
             "Unknown",
             6,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
             0
           ]
         ],
@@ -2115,7 +2142,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-14T16:37:28.089Z",
+    "checkedAt": "2026-12-14T17:07:26.362Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
