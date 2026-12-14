@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:42:52.004Z",
+  "updatedAt": "2026-12-14T20:58:46.191Z",
   "lastRun": {
-    "at": "2026-12-14T20:42:52.004Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318",
+    "at": "2026-12-14T20:58:46.191Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49391099418",
     "event": "workflow_dispatch",
-    "chained": true
+    "chained": false
   },
   "syncChain": {
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-14T20:42:52.004Z",
+  "lastAnySuccessAt": "2026-12-14T20:58:46.191Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
@@ -85,9 +85,9 @@
     },
     "hedayati-law-group-p-c": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-14T20:42:52.004Z",
-      "lastSuccessAt": "2026-12-14T20:42:52.004Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318",
+      "lastAttemptAt": "2026-12-14T20:58:46.191Z",
+      "lastSuccessAt": "2026-12-14T20:58:46.191Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49391099418",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -378,18 +378,6 @@
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318"
     },
     {
-      "id": "hedayati-law-group-p-c:unmapped",
-      "slug": "hedayati-law-group-p-c",
-      "kind": "unmapped",
-      "stages": 5,
-      "pipelinesNew": 0,
-      "pipelinesGone": 0,
-      "firstSeen": "2026-12-14T20:18:26.332Z",
-      "lastSeen": "2026-12-14T20:42:52.004Z",
-      "count": 2,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318"
-    },
-    {
       "id": "boca-dental:unmapped",
       "slug": "boca-dental",
       "kind": "unmapped",
@@ -400,6 +388,18 @@
       "lastSeen": "2026-12-14T20:42:52.004Z",
       "count": 5,
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318"
+    },
+    {
+      "id": "hedayati-law-group-p-c:unmapped",
+      "slug": "hedayati-law-group-p-c",
+      "kind": "unmapped",
+      "stages": 5,
+      "pipelinesNew": 0,
+      "pipelinesGone": 0,
+      "firstSeen": "2026-12-14T20:18:26.332Z",
+      "lastSeen": "2026-12-14T20:58:46.191Z",
+      "count": 3,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49391099418"
     }
   ],
   "resolved": [
