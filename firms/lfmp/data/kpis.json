@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:37:27.370Z",
+  "generatedAt": "2026-12-14T21:07:24.076Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797224400000,
-      "to": 1797280647370,
+      "to": 1797282444076,
       "current": {
         "totalLeads": 5,
         "contacted": 0,
@@ -411,7 +411,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797280647370,
+      "to": 1797282444076,
       "current": {
         "totalLeads": 5,
         "contacted": 0,
@@ -864,8 +864,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796675847370,
-      "to": 1797280647370,
+      "from": 1796677644076,
+      "to": 1797282444076,
       "current": {
         "totalLeads": 32,
         "contacted": 0,
@@ -1116,8 +1116,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794688647370,
-      "to": 1797280647370,
+      "from": 1794690444076,
+      "to": 1797282444076,
       "current": {
         "totalLeads": 163,
         "contacted": 13,
@@ -1508,8 +1508,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789504647370,
-      "to": 1797280647370,
+      "from": 1789506444076,
+      "to": 1797282444076,
       "current": {
         "totalLeads": 191,
         "contacted": 18,
@@ -1871,7 +1871,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797280647370,
+      "to": 1797282444076,
       "current": {
         "totalLeads": 65,
         "contacted": 3,
@@ -2500,7 +2500,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797280647370,
+      "to": 1797282444076,
       "current": {
         "totalLeads": 191,
         "contacted": 18,
@@ -3044,7 +3044,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-14T20:37:27.370Z",
+    "checkedAt": "2026-12-14T21:07:24.076Z",
     "counts": {
       "Call": 63,
       "SMS": 1,
@@ -3070,11 +3070,6 @@
     "incomplete": false,
     "incompleteSince": null,
     "baseline": null,
-    "reason": null,
-    "drift": {
-      "stages": 1,
-      "pipelinesNew": 0,
-      "pipelinesGone": 0
-    }
+    "reason": null
   }
 }
