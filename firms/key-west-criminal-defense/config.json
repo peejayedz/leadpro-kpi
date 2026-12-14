@@ -1,0 +1,99 @@
+{
+  "locationName": "Key West Criminal Defense",
+  "practiceArea": "Criminal Defense",
+  "locationId": "NrT0Snd915TaOTnoErHf",
+  "title": "",
+  "showUnlockButton": false,
+  "brand": "LeadPro",
+  "brandFooter": "LeadPro",
+  "timezone": "America/New_York",
+  "ghlAppBase": "https://app.lawfirmmarketingpros.com",
+  "lookbackDays": 400,
+  "minSample": 5,
+  "_pipelinesNote": "Pipeline names to include. Empty = every pipeline. firms/<slug>/discovery.json lists every pipeline and stage name.",
+  "pipelines": [
+    "Lead Stages"
+  ],
+  "_stagesNote": "Stage names for each funnel step; must match GHL exactly (case does not matter). A later step counts as every earlier step, so list only the stages that first prove each step. Filled in by the admin page's mapping panel.",
+  "stages": {
+    "contacted": [
+      "36bfbbe6-0d75-44c8-ab93-b95e705866c9"
+    ],
+    "qualified": [
+      "da1a1f52-092a-4a38-8d6a-1fc7ed6fda26"
+    ],
+    "consultBooked": [
+      "3cf3d87d-b73a-47d7-98f9-f599244ecc96"
+    ],
+    "consultHeld": [
+      "5a947653-8850-4728-8e82-2e5593b134fb",
+      "5cf71950-cf1c-471a-a162-72ad89d6825e",
+      "72ab9f4c-b3d3-4ae8-abc3-c6b1c20936be",
+      "79274fcf-78d6-4fbb-877a-dd9487ba578a"
+    ],
+    "agreementSent": [
+      "5a947653-8850-4728-8e82-2e5593b134fb"
+    ],
+    "signed": [
+      "55123804-6dea-43e0-9fb4-b93a7ed30cf7"
+    ],
+    "noShow": [
+      "ffcf52be-c70a-4778-bf0d-ff52adcdf6f6"
+    ]
+  },
+  "tags": {
+    "contacted": [
+      "contacted"
+    ],
+    "consultBooked": [],
+    "consultHeld": [
+      "showed"
+    ],
+    "noShow": [
+      "no show",
+      "no-show",
+      "noshow"
+    ],
+    "agreementSent": [
+      "agreement sent",
+      "proposal sent",
+      "contract sent"
+    ],
+    "signed": []
+  },
+  "_turnedAwayNote": "Why leads were turned away: a tag starting with tagPrefix (e.g. 'turned away: wrong practice area'), else the GHL lost reason, else the stage name if it's listed in stages.",
+  "turnedAway": {
+    "tagPrefix": "turned away:",
+    "stages": [
+      "5cf71950-cf1c-471a-a162-72ad89d6825e",
+      "72ab9f4c-b3d3-4ae8-abc3-c6b1c20936be",
+      "ec26a9c6-e969-4ffe-893a-b5ba5e909e66"
+    ],
+    "reasonLabels": {
+      "5cf71950-cf1c-471a-a162-72ad89d6825e": "Not a fit after consultation",
+      "72ab9f4c-b3d3-4ae8-abc3-c6b1c20936be": "Referred to another firm",
+      "ec26a9c6-e969-4ffe-893a-b5ba5e909e66": "Referred out, accepted"
+    }
+  },
+  "_bookingNote": "A consult = an appointment on a calendar whose name contains one of these words. Empty list = every calendar counts.",
+  "booking": {
+    "calendarKeywords": []
+  },
+  "_adSpendNote": "Monthly ad spend in dollars, by YYYY-MM. Spread evenly over the month's days for any date range. Used for cost per signed case.",
+  "adSpend": {
+    "monthly": {},
+    "defaultMonthly": null
+  },
+  "fields": {
+    "speedToLead": "Speed to Lead (min)",
+    "firstContacted": "First Contacted Date",
+    "contactMethod": "Contact Method"
+  },
+  "stageMatch": "id",
+  "pipelineIds": [
+    {
+      "id": "WeEOztQU2iGcsA92r5UM",
+      "name": "Lead Stages"
+    }
+  ]
+}

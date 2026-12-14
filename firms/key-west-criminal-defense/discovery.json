@@ -1,0 +1,122 @@
+{
+  "generatedAt": "2026-12-14T23:49:36.664Z",
+  "slug": "key-west-criminal-defense",
+  "locationId": "NrT0Snd915TaOTnoErHf",
+  "locationName": "Key West Criminal Defense",
+  "scopes": {
+    "checkedAt": "2026-12-14T23:49:35.845Z",
+    "ok": [
+      "opportunities.readonly",
+      "contacts.readonly",
+      "users.readonly",
+      "locations.readonly",
+      "locations/customFields.readonly",
+      "calendars.readonly",
+      "conversations.readonly",
+      "conversations/message.readonly"
+    ],
+    "missing": [],
+    "unchecked": [
+      "calendars/events.readonly"
+    ],
+    "tokenRejected": false
+  },
+  "pipelines": [
+    {
+      "id": "WeEOztQU2iGcsA92r5UM",
+      "name": "Lead Stages",
+      "stages": [
+        {
+          "id": "aa5565a0-0373-4948-9d74-7691e580bf7a",
+          "name": "Stage 1: Web Lead",
+          "position": 0
+        },
+        {
+          "id": "e1300736-09c0-4cd4-b660-a2856b053f29",
+          "name": "Stage 2: Phone lead",
+          "position": 1
+        },
+        {
+          "id": "36bfbbe6-0d75-44c8-ab93-b95e705866c9",
+          "name": "Stage 3: Lead Contacted?",
+          "position": 2
+        },
+        {
+          "id": "da1a1f52-092a-4a38-8d6a-1fc7ed6fda26",
+          "name": "Stage 4: Lead Qualified?",
+          "position": 3
+        },
+        {
+          "id": "3cf3d87d-b73a-47d7-98f9-f599244ecc96",
+          "name": "Stage 5: Booked Consultation",
+          "position": 4
+        },
+        {
+          "id": "5a947653-8850-4728-8e82-2e5593b134fb",
+          "name": "Stage 6: Consultation Showed - Agreement Sent",
+          "position": 5
+        },
+        {
+          "id": "5cf71950-cf1c-471a-a162-72ad89d6825e",
+          "name": "Stage 7: Consultation Showed - Lead Rejected",
+          "position": 6
+        },
+        {
+          "id": "72ab9f4c-b3d3-4ae8-abc3-c6b1c20936be",
+          "name": "Stage 8: Consultation Showed - Lead Referred",
+          "position": 7
+        },
+        {
+          "id": "79274fcf-78d6-4fbb-877a-dd9487ba578a",
+          "name": "Stage 9: Consultation Showed - Lead Thinking",
+          "position": 8
+        },
+        {
+          "id": "ffcf52be-c70a-4778-bf0d-ff52adcdf6f6",
+          "name": "Stage 10: Consultation No Show",
+          "position": 9
+        },
+        {
+          "id": "55123804-6dea-43e0-9fb4-b93a7ed30cf7",
+          "name": "Stage 11: Agreement Signed",
+          "position": 10
+        },
+        {
+          "id": "ec26a9c6-e969-4ffe-893a-b5ba5e909e66",
+          "name": "Stage 12: Referred Lead Accepted?",
+          "position": 11
+        }
+      ]
+    }
+  ],
+  "calendars": [],
+  "customFields": {
+    "contact": [
+      {
+        "id": "AMWi2fQsAH9hl6PMOFk9",
+        "name": "Receiving Medical Treatment",
+        "fieldKey": "contact.receiving_medical_treatment",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "DWtsRT1Vvgjwt2qCHlJY",
+        "name": "Incident Type",
+        "fieldKey": "contact.incident_type",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "HWtN6INE3N1K2ByyUPBR",
+        "name": "PI Intake Stage",
+        "fieldKey": "contact.pi_intake_stage",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "Ihzr4dVsVtFP4mcHY20B",
+        "name": "Accident Date",
+        "fieldKey": "contact.accident_date",
+        "dataType": "TEXT"
+      }
+    ],
+    "opportunity": []
+  }
+}
