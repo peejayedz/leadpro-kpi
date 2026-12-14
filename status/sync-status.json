@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T21:02:51.599Z",
+  "updatedAt": "2026-12-14T21:04:15.930Z",
   "lastRun": {
-    "at": "2026-12-14T21:02:51.599Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49391911205",
+    "at": "2026-12-14T21:04:15.930Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49392222570",
     "event": "workflow_dispatch",
     "chained": false
   },
@@ -11,7 +11,7 @@
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-14T21:02:51.599Z",
+  "lastAnySuccessAt": "2026-12-14T21:04:15.930Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
@@ -190,9 +190,9 @@
     },
     "boca-dental": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-14T20:42:52.004Z",
-      "lastSuccessAt": "2026-12-14T20:42:52.004Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318",
+      "lastAttemptAt": "2026-12-14T21:04:15.930Z",
+      "lastSuccessAt": "2026-12-14T21:04:15.930Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49392222570",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -376,7 +376,9 @@
       "lastSeen": "2026-12-14T20:42:52.004Z",
       "count": 5,
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318"
-    },
+    }
+  ],
+  "resolved": [
     {
       "id": "boca-dental:unmapped",
       "slug": "boca-dental",
@@ -387,10 +389,10 @@
       "firstSeen": "2026-12-14T19:01:48.584Z",
       "lastSeen": "2026-12-14T20:42:52.004Z",
       "count": 5,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318"
-    }
-  ],
-  "resolved": [
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49386926318",
+      "resolvedAt": "2026-12-14T21:04:15.930Z",
+      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49392222570"
+    },
     {
       "id": "hedayati-law-group-p-c:unmapped",
       "slug": "hedayati-law-group-p-c",
@@ -1002,19 +1004,6 @@
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/47000558659",
       "resolvedAt": "2026-12-03T00:45:17.555Z",
       "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/47004733617"
-    },
-    {
-      "id": "lfmp:failed",
-      "slug": "lfmp",
-      "kind": "failed",
-      "category": "unknown",
-      "detail": "no-result",
-      "firstSeen": "2026-12-02T14:22:54.874Z",
-      "lastSeen": "2026-12-02T22:52:46.362Z",
-      "count": 17,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/46986756476",
-      "resolvedAt": "2026-12-02T23:20:10.646Z",
-      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/46991576868"
     }
   ]
 }
