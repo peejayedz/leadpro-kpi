@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-12-14T18:14:16.921Z",
+  "slug": "hammond-law-group-pc",
+  "locationId": "K4sdGVCJWyf1nVXzfUrI",
+  "locationName": "Hammond Law Group PC",
+  "scopes": {
+    "checkedAt": "2026-12-14T18:14:15.788Z",
+    "ok": [
+      "opportunities.readonly",
+      "contacts.readonly",
+      "users.readonly",
+      "locations.readonly",
+      "locations/customFields.readonly",
+      "calendars.readonly",
+      "calendars/events.readonly",
+      "conversations.readonly",
+      "conversations/message.readonly"
+    ],
+    "missing": [],
+    "unchecked": [],
+    "tokenRejected": false
+  },
+  "pipelines": [
+    {
+      "id": "smiHpks6HBgc8WSRo0Qi",
+      "name": "Lead Stages",
+      "stages": [
+        {
+          "id": "02ed789b-54c0-446c-9842-6e4c7bcb0466",
+          "name": "Stage 1: Web Lead",
+          "position": 0
+        },
+        {
+          "id": "a305c7ad-11fb-428d-84f2-9a4ae8172d3e",
+          "name": "Stage 2: Phone lead",
+          "position": 1
+        },
+        {
+          "id": "4c16f32a-3db0-4684-9cef-4fadde32429c",
+          "name": "Stage 3: Lead Contacted?",
+          "position": 2
+        },
+        {
+          "id": "9a3756d6-0a7d-471a-a1e1-5343e3a559bf",
+          "name": "Stage 4: Lead Qualified?",
+          "position": 3
+        },
+        {
+          "id": "e6055c7e-e3a9-40e8-a1f8-7ec79095cc73",
+          "name": "Stage 5: Booked Consultation",
+          "position": 4
+        },
+        {
+          "id": "072bf102-4a1f-457c-994d-f7ba04ec2775",
+          "name": "Stage 6: Consultation Showed - Agreement Sent",
+          "position": 5
+        },
+        {
+          "id": "1fafb9b2-166b-494a-bb87-2385e3351887",
+          "name": "Stage 7: Consultation Showed - Lead Rejected",
+          "position": 6
+        },
+        {
+          "id": "0540bcf3-50d7-461f-b963-35c153d6ee8b",
+          "name": "Stage 8: Consultation Showed - Lead Referred",
+          "position": 7
+        },
+        {
+          "id": "9f5affbb-d818-4a1f-9db9-61543f1e6735",
+          "name": "Stage 9: Consultation Showed - Lead Thinking",
+          "position": 8
+        },
+        {
+          "id": "729b51f9-382f-43ff-a172-f5af91b44a2d",
+          "name": "Stage 10: Consultation No Show",
+          "position": 9
+        },
+        {
+          "id": "72101b71-d16b-4ea4-aca5-b714f578c42d",
+          "name": "Stage 11: Agreement Signed",
+          "position": 10
+        },
+        {
+          "id": "397d9655-877c-4a33-b374-7b9480b332a8",
+          "name": "Stage 12: Referred Lead Accepted?",
+          "position": 11
+        }
+      ]
+    }
+  ],
+  "calendars": [],
+  "customFields": {
+    "contact": [
+      {
+        "id": "Utbvc8ZxC7YqSEzHNA6t",
+        "name": "PI Intake Stage",
+        "fieldKey": "contact.pi_intake_stage",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "Yz4siPf1RpUeHxGkF2b6",
+        "name": "Accident Date",
+        "fieldKey": "contact.accident_date",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "iDcynDMsimtrJeSRAzn4",
+        "name": "Receiving Medical Treatment",
+        "fieldKey": "contact.receiving_medical_treatment",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "yl2kLJ5LBNHbsM5XrUH0",
+        "name": "Incident Type",
+        "fieldKey": "contact.incident_type",
+        "dataType": "TEXT"
+      }
+    ],
+    "opportunity": []
+  }
+}
