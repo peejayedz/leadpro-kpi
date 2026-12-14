@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:17:22.919Z",
+  "updatedAt": "2026-12-14T20:18:26.332Z",
   "lastRun": {
-    "at": "2026-12-14T20:17:22.919Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49380797822",
+    "at": "2026-12-14T20:18:26.332Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49381441333",
     "event": "workflow_dispatch",
-    "chained": true
+    "chained": false
   },
   "syncChain": {
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-14T20:17:22.919Z",
+  "lastAnySuccessAt": "2026-12-14T20:18:26.332Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
@@ -84,11 +84,11 @@
       }
     },
     "hedayati-law-group-p-c": {
-      "status": "failed",
-      "lastAttemptAt": "2026-12-14T20:17:22.919Z",
-      "lastSuccessAt": "2026-12-14T19:45:20.874Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49380797822",
-      "failStreak": 1,
+      "status": "ok",
+      "lastAttemptAt": "2026-12-14T20:18:26.332Z",
+      "lastSuccessAt": "2026-12-14T20:18:26.332Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49381441333",
+      "failStreak": 0,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -378,18 +378,6 @@
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49380797822"
     },
     {
-      "id": "hedayati-law-group-p-c:failed",
-      "slug": "hedayati-law-group-p-c",
-      "kind": "failed",
-      "category": "pipeline",
-      "detail": "not-found",
-      "missing": 1,
-      "firstSeen": "2026-12-14T20:17:22.919Z",
-      "lastSeen": "2026-12-14T20:17:22.919Z",
-      "count": 1,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49380797822"
-    },
-    {
       "id": "boca-dental:unmapped",
       "slug": "boca-dental",
       "kind": "unmapped",
@@ -400,9 +388,35 @@
       "lastSeen": "2026-12-14T20:17:22.919Z",
       "count": 4,
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49380797822"
+    },
+    {
+      "id": "hedayati-law-group-p-c:unmapped",
+      "slug": "hedayati-law-group-p-c",
+      "kind": "unmapped",
+      "stages": 5,
+      "pipelinesNew": 0,
+      "pipelinesGone": 0,
+      "firstSeen": "2026-12-14T20:18:26.332Z",
+      "lastSeen": "2026-12-14T20:18:26.332Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49381441333"
     }
   ],
   "resolved": [
+    {
+      "id": "hedayati-law-group-p-c:failed",
+      "slug": "hedayati-law-group-p-c",
+      "kind": "failed",
+      "category": "pipeline",
+      "detail": "not-found",
+      "missing": 1,
+      "firstSeen": "2026-12-14T20:17:22.919Z",
+      "lastSeen": "2026-12-14T20:17:22.919Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49380797822",
+      "resolvedAt": "2026-12-14T20:18:26.332Z",
+      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49381441333"
+    },
     {
       "id": "the-law-office-of-polly-tatum:failed",
       "slug": "the-law-office-of-polly-tatum",
@@ -1004,17 +1018,6 @@
       "id": "system:no-sync",
       "slug": null,
       "kind": "no-sync",
-      "firstSeen": "2026-12-02T21:07:55.612Z",
-      "lastSeen": "2026-12-02T21:22:48.026Z",
-      "count": 1,
-      "runUrl": null,
-      "resolvedAt": "2026-12-02T21:22:48.026Z",
-      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/46970798604"
-    },
-    {
-      "id": "asghar-law:stale",
-      "slug": "asghar-law",
-      "kind": "stale",
       "firstSeen": "2026-12-02T21:07:55.612Z",
       "lastSeen": "2026-12-02T21:22:48.026Z",
       "count": 1,
