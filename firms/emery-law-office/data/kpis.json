@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:07:26.362Z",
+  "generatedAt": "2026-12-14T17:37:29.900Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797224400000,
-      "to": 1797268046362,
+      "to": 1797269849900,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Louisville",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -396,9 +401,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797268046362,
+      "to": 1797269849900,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -428,6 +433,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Louisville",
             1,
             0
@@ -436,17 +446,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -799,10 +809,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796663246362,
-      "to": 1797268046362,
+      "from": 1796665049900,
+      "to": 1797269849900,
       "current": {
-        "totalLeads": 14,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -850,22 +860,27 @@
             "Website Number Pool",
             2,
             0
+          ],
+          [
+            "(direct)",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            14,
+            15,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            15,
             "newLeads",
             null
           ],
@@ -1011,10 +1026,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794676046362,
-      "to": 1797268046362,
+      "from": 1794677849900,
+      "to": 1797269849900,
       "current": {
-        "totalLeads": 49,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1064,6 +1079,11 @@
             0
           ],
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Ads location extensions phone for GBP",
             1,
             0
@@ -1072,17 +1092,17 @@
         "byChannel": [
           [
             "Third Party",
-            49,
+            50,
             0
           ]
         ],
-        "attributedLeads": 49,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            49,
+            50,
             "newLeads",
             null
           ],
@@ -1206,10 +1226,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789492046362,
-      "to": 1797268046362,
+      "from": 1789493849900,
+      "to": 1797269849900,
       "current": {
-        "totalLeads": 49,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1259,6 +1279,11 @@
             0
           ],
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Ads location extensions phone for GBP",
             1,
             0
@@ -1267,17 +1292,17 @@
         "byChannel": [
           [
             "Third Party",
-            49,
+            50,
             0
           ]
         ],
-        "attributedLeads": 49,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            49,
+            50,
             "newLeads",
             null
           ],
@@ -1402,9 +1427,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797268046362,
+      "to": 1797269849900,
       "current": {
-        "totalLeads": 27,
+        "totalLeads": 28,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1452,22 +1477,27 @@
             "Unknown",
             2,
             0
+          ],
+          [
+            "(direct)",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            27,
+            28,
             0
           ]
         ],
-        "attributedLeads": 27,
+        "attributedLeads": 28,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            27,
+            28,
             "newLeads",
             null
           ],
@@ -1782,9 +1812,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797268046362,
+      "to": 1797269849900,
       "current": {
-        "totalLeads": 49,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1834,6 +1864,11 @@
             0
           ],
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Ads location extensions phone for GBP",
             1,
             0
@@ -1842,17 +1877,17 @@
         "byChannel": [
           [
             "Third Party",
-            49,
+            50,
             0
           ]
         ],
-        "attributedLeads": 49,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            49,
+            50,
             "newLeads",
             null
           ],
@@ -2142,7 +2177,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-14T17:07:26.362Z",
+    "checkedAt": "2026-12-14T17:37:29.900Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
