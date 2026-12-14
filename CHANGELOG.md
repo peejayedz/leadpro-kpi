@@ -5,6 +5,12 @@ Versions follow semantic versioning: MAJOR for changes that break existing firms
 Every line is tagged **[client]** (shows on the dashboards, and in their "What's new") or **[internal]** (admin page, scripts, workflows).
 Syncs and firm add/edit actions are not listed.
 
+## v1.47.0 — 15 Dec 2026
+- **[internal]** Offboard a client, keeping its data (Builder v1.46.0, queue item 22). New `scripts/offboard.mjs`, started only by the Builder's Offboard / Restore (PJ only) through `menu-link.yml` kinds `offboard-kpi`, `offboard-reports`, `offboard-links`, `restore-kpi`, `restore-reports`. Offboard sets flags only: `offboarded` on the firm's `firms/index.json` entry and `"offboarded": true` in `data/kpis.json`; `reports-config.json` `offboarded { at, prevStatus }`. KPI history and report numbers stay. `offboard-links` removes exactly the firm's own "KPI Dashboard" / "Reports" menu links (the same guarded reversals Remove uses). Restore takes the flags off; if a link was removed meanwhile the firm comes back as a Draft. Result per kind in `status/offboard-<slug>.json`. There is no delete kind.
+- **[internal]** An offboarded firm isn't synced (`plan-matrix.mjs`, `sync.mjs`, `sync-all.mjs`), isn't built by Reports (`pullable`), and raises no bell issues (`sync-status.mjs`).
+- **[internal]** The dashboard and the Reports page of an offboarded firm show a neutral "This page is no longer available" (light / dark). Every other firm's page is unchanged.
+- Tests: new `tests/offboard/run.mjs`.
+
 ## v1.46.1 — 15 Dec 2026
 - **[internal]** Hedayati Law Group moved onto the LFMP template (Builder queue item 24): its dashboard counts **both** pipelines for about 30 days. The old "Marketing Pipeline" keeps the history, and the template's "Lead Stages" holds new leads. Both are counted by pipeline id. Lead Stages uses the "[IN USE] LFMP Template" preset (`firms/_presets/acme-lead-stages.json`, the same as Emery / ZZ TEST 2, including the turned-away stages 7, 8 and 12), and the old stage names stay as they were. Visit Attended and Stage 9 are both "Consult held" (PJ, 15 Dec). Drop "Marketing Pipeline" from the config around 14 Jan 2027, after PJ archives it in GHL. No change to the dashboard page or any other firm.
 - Tests: new `tests/two-pipelines/run.mjs`. Real `sync.mjs` against the mock GHL, with Hedayati's real config and discovery:

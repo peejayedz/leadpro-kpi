@@ -23,7 +23,7 @@ if (only) {
   catch { console.error(`No firms/${only}/config.json`); process.exit(1); }
   slugs = [only];
 } else {
-  slugs = (await readIndex()).map(f => f.slug).filter(s => !checkSlug(s));
+  slugs = (await readIndex()).filter(f => !f.offboarded).map(f => f.slug).filter(s => !checkSlug(s));   // v1.47.0: offboarded firms skipped
 }
 if (!process.env.GHL_TOKEN) { console.error('Set GHL_TOKEN in the environment first.'); process.exit(1); }
 

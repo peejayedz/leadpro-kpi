@@ -161,6 +161,7 @@ const firmEntry = (await readIndex()).find(f => f.slug === SLUG) || {};
 // v1.33.0: the agency the client sees on the dashboard (config.json "agency", set from the Builder's Client details → Agency).
 // Only WPP is written into kpis.json; an LFMP firm's kpis.json is exactly as before (the dashboard shows no agency logo).
 const agencyOut = c => (String(c?.agency || '').toUpperCase() === 'WPP' ? { agency: 'WPP' } : {});
+if (firmEntry.offboarded) { console.log(`${SLUG} is offboarded (Builder): not synced. Its history stays; Restore turns it back on.`); process.exit(0); }   // v1.47.0
 if (firmEntry.status === 'needsMapping') { console.log(`${SLUG} needs its pipelines mapped first (KPI admin → Map pipelines). Not synced.`); process.exit(0); }
 // v1.30.0: law firms count pipelines by ID (scripts/pipelines.mjs). The first sync after v1.30.0 matches each counted
 // name once and saves the ids in config.json; a pipeline renamed in GHL keeps counting (its new name is saved for display).

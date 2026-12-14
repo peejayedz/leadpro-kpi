@@ -136,7 +136,7 @@ export const withPublished = (cfg, { tabs = tabsFor(cfg), by = '', at = new Date
 // v1.40.0: does this firm use its own CallRail key (secret CALLRAIL_KEY_<SLUG>) instead of LFMP's agency key?
 export const ownCallrail = cfg => !!(isLinked(cfg, 'callrail') && cfg.sources.callrail.ownKey === true);
 export const ownCallrailName = slug => `CALLRAIL_KEY_${String(slug).toUpperCase().replace(/-/g, '_')}`;
-export const pullable = cfg => !!(cfg && cfg.enabled && linkedSources(cfg).length);
+export const pullable = cfg => !!(cfg && cfg.enabled && !cfg.offboarded && linkedSources(cfg).length);   // v1.47.0: offboarded = no builds
 // A push run builds a firm only when its Build now request is newer than its last run.
 export const wantsBuild = (cfg, status) => !!cfg?.buildRequest?.id && cfg.buildRequest.id !== status?.request;
 

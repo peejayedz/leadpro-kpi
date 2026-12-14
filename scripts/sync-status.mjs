@@ -192,6 +192,7 @@ export function chainAlive({ links = [], syncs = [], now }) {
 // status: the file (or null); firms: firms/index.json; kpis: { slug: kpis.json summary { generatedAt, sync } };
 // chain: { value: 'on'|'off', waiting: true|false|null (null = unknown), lastLinkAt, lastLinkUrl }
 export function openIssues(status, { now, firms = [], kpis = {}, chain = {} }) {
+  firms = firms.filter(f => !f?.offboarded);   // v1.47.0 (Builder queue item 22): offboarded firms aren't synced, so never "stale"
   const st = status && status.version === 1 ? status : emptyStatus();
   const known = new Set(firms.map(f => f.slug));
   const out = st.open.filter(i => known.has(i.slug)).map(i => ({ ...i }));

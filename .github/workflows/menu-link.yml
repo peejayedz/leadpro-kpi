@@ -18,8 +18,9 @@ on:
         required: true
       # v1.37.0 LeadPro Reports: "reports" = add the client's "Reports" link (a Draft report goes Live); "reports-remove" =
       # remove that link and the report's files (scripts/reports-menu.mjs). Empty / "kpi" = the KPI steps, unchanged.
+      # v1.47.0 (Builder queue item 22): offboard-* / restore-* = Offboard / Restore a client KEEPING its data (scripts/offboard.mjs).
       kind:
-        description: "kpi (default) · reports · reports-remove · pass"
+        description: "kpi (default) · reports · reports-remove · pass · offboard-kpi · offboard-reports · offboard-links · restore-kpi · restore-reports"
         required: false
         default: "kpi"
 
@@ -53,6 +54,7 @@ jobs:
           if [ "$NF_KIND" = "kpi" ]; then node scripts/new-firm.mjs menu-plan
           elif [ "$NF_KIND" = "reports" ] || [ "$NF_KIND" = "reports-remove" ]; then node scripts/reports-menu.mjs plan
           elif [ "$NF_KIND" = "pass" ]; then node scripts/pass-rotate.mjs plan
+          elif [ "${NF_KIND#offboard-}" != "$NF_KIND" ] || [ "${NF_KIND#restore-}" != "$NF_KIND" ]; then node scripts/offboard.mjs plan
           else echo "Refused: unknown kind \"$NF_KIND\""; exit 1; fi
 
   menu-link:
@@ -119,6 +121,24 @@ jobs:
           git config user.email "kpi-sync-bot@users.noreply.github.com"
           git add "status/menu-link-$NF_SLUG-pass.json" 2>/dev/null || true
           if ! git diff --cached --quiet; then git commit -m "Menu links for $NF_SLUG: passphrase updated"; for i in 1 2 3; do git pull --rebase --quiet origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break; sleep $((i * 5)); done; fi
+          exit ${rc:-0}
+      # v1.47.0 (Builder queue item 22): Offboard / Restore, keeping the data. Only offboard-links calls GHL (deletes this
+      # firm's own two menu links); the others change files in firms/<slug>/ and firms/index.json. Status: status/offboard-<slug>.json.
+      - name: Offboard or restore
+        if: startsWith(env.NF_KIND, 'offboard-') || startsWith(env.NF_KIND, 'restore-')
+        env:
+          GHL_MENU_TOKEN: ${{ secrets.GHL_MENU_TOKEN }}
+          NF_LOCATION: ${{ needs.prepare.outputs.location }}
+        run: |
+          node scripts/offboard.mjs run || rc=$?
+          git config user.name "kpi-sync-bot"
+          git config user.email "kpi-sync-bot@users.noreply.github.com"
+          for f in firms/index.json "firms/$NF_SLUG/config.json" "firms/$NF_SLUG/data/kpis.json" "firms/$NF_SLUG/reports-config.json" "status/offboard-$NF_SLUG.json"; do [ -f "$f" ] && git add "$f"; done
+          if ! git diff --cached --quiet; then
+            git commit -m "Offboard $NF_SLUG: $NF_KIND"
+            pushed=0; for i in 1 2 3; do git pull --rebase --quiet origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && { pushed=1; break; }; sleep $((i * 5)); done
+            [ "$pushed" = 1 ] || exit 1
+          fi
           exit ${rc:-0}
       # v1.32.1: when the link isn't added, keep GHL's reason (status/menu-link-<slug>.json: slug, request id, time, result
       # code and the plain-words reason; no link, no passphrase) so KPI admin / the Builder can show it in the popup.
