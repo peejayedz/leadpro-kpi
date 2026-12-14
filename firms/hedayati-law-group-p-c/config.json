@@ -12,7 +12,6 @@
   "minSample": 5,
   "_pipelinesNote": "Pipeline names to include. Empty = every pipeline. firms/<slug>/discovery.json lists every pipeline and stage name.",
   "pipelines": [
-    "Marketing Pipeline",
     "Lead Stages"
   ],
   "_stagesNote": "Stage names for each funnel step; must match GHL exactly (case does not matter). A later step counts as every earlier step, so list only the stages that first prove each step. Filled in by the admin page's mapping panel.",
@@ -100,12 +99,9 @@
   },
   "pipelineIds": [
     {
-      "id": "xYDK3IL8kmN7xW547vrM",
-      "name": "Marketing Pipeline"
-    },
-    {
       "id": "4GoDWLBAkhZk8SviOzqH",
       "name": "Lead Stages"
     }
-  ]
+  ],
+  "mappingSavedAt": "2026-12-14T20:10:05.977Z"
 }
