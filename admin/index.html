@@ -471,11 +471,12 @@ const noLink = f => isDraft(f) || needsMap(f);   // no scorecard link can be cop
 const needsAttention = f => GC.needsAttention(f, kpiFull, issues);
 // v2 filter (reference wording): desktop "All 4 · Needs attention · 1 · Test firms", phone "All · Needs attention · 1 · Test".
 // Test = the test firms only (shown there even when "Show test clients" is off).
-const FILTERS = [['all', 'All', () => true], ['attention', 'Needs attention', needsAttention], ['test', 'Test firms', f => isTest(f)]];
+// v1.47.0 (Builder queue item 22): an offboarded firm shows only under "Offboarded · N" (the last filter)
+const FILTERS = [['all', 'All', () => true], ['attention', 'Needs attention', needsAttention], ['test', 'Test firms', f => isTest(f) && !f.offboarded], ['offboarded', 'Offboarded', f => !!f.offboarded]];
 const FILTER_KEY = 'leadpro-admin-filter', TESTS_KEY = GC.TESTS_KEY;
 let listFilter = FILTERS.some(x => x[0] === store.get(FILTER_KEY)) ? store.get(FILTER_KEY) : 'all', listQuery = '';
 let showTests = store.get(TESTS_KEY) === '1';                 // test firms are hidden unless "Show test firms" is ticked
-const visibleFirms = () => firms.filter(f => showTests || !isTest(f));
+const visibleFirms = () => firms.filter(f => (showTests || !isTest(f)) && !f.offboarded);
 const effCfg = f => mergeConfig(bases[f.slug] || shared.defaults, null, configs[f.slug] || {});
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const matchesQuery = f => { const q = norm(listQuery); return !q || [f.name, fname(f), f.slug, subNames[f.slug]].some(s => norm(s).includes(q)); };
@@ -500,7 +501,7 @@ function firmRow(f) {
   const test = isTest(f) ? 'Test' : '';
   // v1.26.0: "No successful sync for 3 h" (was the bell's title + the time since the issue started: "… in 3 hours 2 h ago")
   const stale = r?.kind === 'stale' && r.issue ? staleLine(Date.now(), r.issue.lastGood || k?.generatedAt || r.issue.firstSeen) : '';
-  const sub = [f.practiceArea || 'No practice area', careOf(f) ? practiceLabel(typeOf(f)) : '', isDraft(f) ? 'Draft' : '', test, stale || (r ? `${reasonTitle(r)}${r.issue ? ` ${ago(r.issue.firstSeen)}` : ''}` : '')].filter(Boolean).join(' · ');
+  const sub = [f.offboarded ? 'Offboarded' : '', f.practiceArea || 'No practice area', careOf(f) ? practiceLabel(typeOf(f)) : '', isDraft(f) ? 'Draft' : '', test, stale || (r ? `${reasonTitle(r)}${r.issue ? ` ${ago(r.issue.firstSeen)}` : ''}` : '')].filter(Boolean).join(' · ');
   const subPhone = [isDraft(f) ? 'Draft' : '', test, stale || (r ? `${r.short}${r.issue ? ` · ${ago(r.issue.firstSeen)}` : ''}` : `Synced ${clock(k?.generatedAt)}`)].filter(Boolean).join(' · ');
   const status = r ? lvStatus(bad ? 'red' : 'amber', `${r.short}${more}`) : lvStatus('green', `Synced ${clock(k?.generatedAt)}`);
   // v1.25.0: 0 leads → a muted "No leads yet"; under the number, on the same small line, the trend vs the 90 days before
@@ -537,7 +538,8 @@ const kpiSegs = (b = brandFilter) => {
   const vis = inBrand(visibleFirms(), b), atts = vis.filter(needsAttention), att = atts.length;
   const alert = atts.some(f => reasonsOf(f).some(r => isAlert(r.kind)));   // red if any alert, amber if only notices (as the bell)
   return [{ key: 'all', label: `All ${vis.length}`, phone: 'All', n: vis.length }, { key: 'attention', label: `Needs attention · ${att}`, red: att > 0 && alert, amber: att > 0 && !alert, n: att, needs: true },
-    { key: 'test', label: 'Test firms', phone: 'Test', n: inBrand(firms, b).filter(isTest).length }];
+    { key: 'test', label: 'Test firms', phone: 'Test', n: inBrand(firms, b).filter(f => isTest(f) && !f.offboarded).length },
+    ...((n => (n || listFilter === 'offboarded' ? [{ key: 'offboarded', label: `Offboarded · ${n}`, phone: 'Offboarded', n }] : []))(inBrand(firms, b).filter(f => f.offboarded).length))];
 };
 // v1.33.0: the head follows the brand (shared shell): summary, placeholder, counts, the brand menu / phone Filter + chips
 function headOpts() {
@@ -546,7 +548,7 @@ function headOpts() {
     brand: { value: brandFilter, counts: brandCounts(visibleFirms().map(f => ({ brand: firmBrand(f) }))) } };
 }
 function paintFilters() { updateListHead($('screen'), headOpts()); }
-const filterPool = (k, b) => { const fn = FILTERS.find(x => x[0] === k)?.[2] || (() => true); return inBrand(k === 'test' ? firms : visibleFirms(), b).filter(fn); };
+const filterPool = (k, b) => { const fn = FILTERS.find(x => x[0] === k)?.[2] || (() => true); return inBrand(k === 'test' || k === 'offboarded' ? firms : visibleFirms(), b).filter(fn); };
 function wireBrand() {
   wireListFilter($('screen'), { getBrand: () => brandFilter, getStatus: () => listFilter, noun: 'firm',
     brands: () => brandCounts(visibleFirms().map(f => ({ brand: firmBrand(f) }))), segsFor: b => kpiSegs(b), countFor: (b, s) => filterPool(s, b).length,
@@ -555,9 +557,9 @@ function wireBrand() {
 function paintList() {
   const host = $('firmList'); if (!host) return;
   const fn = FILTERS.find(x => x[0] === listFilter)[2];
-  const pool = inBrand(listFilter === 'test' ? firms : visibleFirms());   // v1.33.0: the brand filter first
+  const pool = inBrand(listFilter === 'test' || listFilter === 'offboarded' ? firms : visibleFirms());   // v1.33.0: the brand filter first
   const shown = newFirst(sortFirms(pool.filter(f => fn(f) && matchesQuery(f)), fname), firmNew);   // v1.26.0: A–Z by the shown name (every filter + search); v1.43.0: new clients first
-  const hiddenTests = !showTests && listFilter !== 'test' ? inBrand(firms).filter(f => isTest(f) && fn(f) && matchesQuery(f)).length : 0;
+  const hiddenTests = !showTests && listFilter !== 'test' && listFilter !== 'offboarded' ? inBrand(firms).filter(f => isTest(f) && !f.offboarded && fn(f) && matchesQuery(f)).length : 0;
   host.innerHTML = !firms.length ? `<div class="lv-list lv-empty"><p>No firms yet.</p><button class="lv-plus" type="button" data-new-firm>+ Add the first firm</button></div>`
     : shown.length ? `<div class="lv-list" id="firmRows" style="--lv-cols:${LIST_COLS}">${shown.map(firmRow).join('')}</div>`
     : `<div class="lv-list lv-empty"><p>${listFilter === 'attention' && !listQuery ? 'Nothing needs attention. Every firm synced cleanly.' : `No firms match${listQuery ? ` “${esc(listQuery)}”` : ''}${listFilter !== 'all' ? ` in ${esc(FILTERS.find(x => x[0] === listFilter)[1])}` : ''}${brandFilter !== 'all' ? ` among ${esc(brandFilter)} firms` : ''}.`}${hiddenTests ? ` ${plural(hiddenTests, 'test firm')} hidden.` : ''}</p><button class="btn" type="button" data-clear-filter>Show all firms</button></div>`;

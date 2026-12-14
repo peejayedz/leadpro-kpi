@@ -369,9 +369,12 @@ test('loadBuilderRecords v2.4.2: another GitHub reader (the team site\'s server)
   const seen = [];
   const gh = async (m, p, b, o) => { seen.push([m, p]); if (p.endsWith('/contents/records?ref=main')) return Response.json([{ type: 'file', name: 'a1.json' }]); return new Response(JSON.stringify({ id: 'a1', businessName: 'Acme Law P.C', review: { code: 'acme' }, kpi: { slug: 'acme' } }), { status: 200 }); };
   const recs = await S.loadBuilderRecords({ gh });
-  assert.deepEqual(recs, [{ id: 'a1', name: 'Acme Law P.C.', locationId: '', reviewCode: 'acme', kpiSlug: 'acme', linkSent: null, brand: 'LFMP', createdAt: '' }]);   // v2.7.0: + brand (no brand on the record = LFMP); v2.12.0: + createdAt (NEW)
+  assert.deepEqual(recs, [{ id: 'a1', name: 'Acme Law P.C.', locationId: '', reviewCode: 'acme', kpiSlug: 'acme', linkSent: null, brand: 'LFMP', createdAt: '', offboarded: false }]);   // v2.7.0: + brand (no brand on the record = LFMP); v2.12.0: + createdAt (NEW); v2.13.0: + offboarded
   assert.ok(seen.every(([m]) => m === 'GET') && seen.length === 2);
   assert.equal(await S.loadBuilderRecords({ gh: async () => { throw new Error('down'); } }).then(r => r.length), 0, 'never throws');
+  // v2.13.0 (Builder 1.46.0): an offboarded record says so (the Reviews list shows it only under "Offboarded")
+  const gh2 = async (m, p) => (p.endsWith('/contents/records?ref=main') ? Response.json([{ type: 'file', name: 'b2.json' }]) : new Response(JSON.stringify({ id: 'b2', businessName: 'Gone Law', status: 'offboarded', review: { code: 'gone' } }), { status: 200 }));
+  assert.equal((await S.loadBuilderRecords({ gh: gh2 }))[0].offboarded, true);
 });
 test('greeting v2.4.1: each tool reads its own count from its list + the other two with their greet-count module on this site', async () => {
   assert.deepEqual(S.TOOL_KIND, { builder: 'clients', kpi: 'scorecards', review: 'reviews' });

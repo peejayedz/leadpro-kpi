@@ -490,7 +490,7 @@ function readBuilderRecords(ghFetch) {
       const recs = await Promise.all(files.map(f => ghFetch('GET', `${REPO}/contents/records/${f.name}?ref=main`, null, { raw: true })
         .then(x => (x.ok ? x.text() : null)).then(t => (t ? JSON.parse(t) : null)).catch(() => null)));
       return recs.filter(x => x && x.id && x.businessName).map(x => ({ id: x.id, name: displayName(x.businessName), locationId: x.locationId || '',
-        reviewCode: x.review?.code || '', kpiSlug: x.kpi?.slug || x.reports?.slug || '', linkSent: x.review?.linkSent || null, brand: brandOf(x), createdAt: x.createdAt || '' }));   // v2.12.0: createdAt (the NEW pill)
+        reviewCode: x.review?.code || '', kpiSlug: x.kpi?.slug || x.reports?.slug || '', linkSent: x.review?.linkSent || null, brand: brandOf(x), createdAt: x.createdAt || '', offboarded: x.status === 'offboarded' }));   // v2.12.0: createdAt (the NEW pill); v2.13.0: offboarded (Builder 1.46.0: those clients show only under "Offboarded")
     } catch { return []; }
   })();
 }

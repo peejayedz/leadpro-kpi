@@ -15,7 +15,7 @@ const R = '/repos/peejayedz/leadpro-kpi', BRANCH = 'main';
 export const isTestFirm = f => /(^|[-\s])test\b|^zz[-\s]/i.test(f.slug) || /\btest\b|^zz\b/i.test(f.name || '');
 // Needs attention (v1.13): any reason from firm-details.mjs (most urgent first). kpiFull: slug → kpis.json; issues: the bell's.
 export const reasonsOf = (f, kpiFull = {}, issues = []) => firmReasons(f.slug, kpiFull[f.slug], issues, { status: f.status || null });
-export const needsAttention = (f, kpiFull, issues) => reasonsOf(f, kpiFull, issues).length > 0;
+export const needsAttention = (f, kpiFull, issues) => !f.offboarded && reasonsOf(f, kpiFull, issues).length > 0;   // v1.47.0: an offboarded firm never needs attention
 // The firms shown (test firms left out unless "Show test clients" is on) that need attention.
 export const attentionCount = (firms, { showTests = false, kpiFull = {}, issues = [] } = {}) =>
   (firms || []).filter(f => showTests || !isTestFirm(f)).filter(f => needsAttention(f, kpiFull, issues)).length;
