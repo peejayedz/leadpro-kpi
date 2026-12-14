@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T17:47:26.225Z",
+  "updatedAt": "2026-12-14T18:23:10.344Z",
   "open": {
     "boca-dental:unmapped": {
       "kind": "unmapped",
@@ -17,62 +17,6 @@
       "title": "1 stage not mapped",
       "firstSeen": "2026-12-09T06:41:23.388Z",
       "sentAt": "2026-12-09T06:41:45.928Z"
-    },
-    "zz-test-2:app-token": {
-      "kind": "app-token",
-      "slug": "zz-test-2",
-      "name": "ZZ TEST 2",
-      "title": "Couldn't refresh this firm's app token",
-      "firstSeen": "2026-12-12T23:07:17.239Z",
-      "sentAt": "2026-12-12T23:17:15.557Z"
-    },
-    "dumas-and-sanclemente:app-token": {
-      "kind": "app-token",
-      "slug": "dumas-and-sanclemente",
-      "name": "Dumas & Sanclemente",
-      "title": "Couldn't refresh this firm's app token",
-      "firstSeen": "2026-12-12T23:07:17.239Z",
-      "sentAt": "2026-12-12T23:17:15.557Z"
-    },
-    "boca-dental:app-token": {
-      "kind": "app-token",
-      "slug": "boca-dental",
-      "name": "Boca Dental",
-      "title": "Couldn't refresh this firm's app token",
-      "firstSeen": "2026-12-12T23:07:17.239Z",
-      "sentAt": "2026-12-12T23:17:15.557Z"
-    },
-    "asghar-law:app-token": {
-      "kind": "app-token",
-      "slug": "asghar-law",
-      "name": "Asghar Law",
-      "title": "Couldn't refresh this firm's app token",
-      "firstSeen": "2026-12-12T23:07:17.239Z",
-      "sentAt": "2026-12-12T23:17:15.557Z"
-    },
-    "the-law-office-of-polly-tatum:app-token": {
-      "kind": "app-token",
-      "slug": "the-law-office-of-polly-tatum",
-      "name": "The Law Office of Polly Tatum",
-      "title": "Couldn't refresh this firm's app token",
-      "firstSeen": "2026-12-12T23:07:17.239Z",
-      "sentAt": "2026-12-12T23:17:15.557Z"
-    },
-    "system:keeper-failed": {
-      "kind": "keeper-failed",
-      "slug": null,
-      "name": "All firms",
-      "title": "Token keeper can't save to GitHub",
-      "firstSeen": "2026-12-13T12:07:19.836Z",
-      "sentAt": "2026-12-13T12:16:23.024Z"
-    },
-    "system:keeper-stale": {
-      "kind": "keeper-stale",
-      "slug": null,
-      "name": "All firms",
-      "title": "Token keeper hasn't run in 3 hours",
-      "firstSeen": "2026-12-13T14:37:14.005Z",
-      "sentAt": "2026-12-13T14:44:31.394Z"
     },
     "zz-test-2:failed": {
       "kind": "failed",
@@ -113,6 +57,22 @@
       "title": "App token rejected or missing",
       "firstSeen": "2026-12-13T22:45:46.328Z",
       "sentAt": "2026-12-13T22:46:07.502Z"
+    },
+    "lfmp:failed": {
+      "kind": "failed",
+      "slug": "lfmp",
+      "name": "Law Firm Marketing Pros (LFMP)",
+      "title": "Sync failed (unknown error)",
+      "firstSeen": "2026-12-14T18:22:49.582Z",
+      "sentAt": "2026-12-14T18:23:10.344Z"
+    },
+    "hammond-law-group-pc:mapping-review": {
+      "kind": "mapping-review",
+      "slug": "hammond-law-group-pc",
+      "name": "Hammond Law Group PC",
+      "title": "Review mapping",
+      "firstSeen": "2026-12-14T18:14:31.778Z",
+      "sentAt": "2026-12-14T18:23:10.344Z"
     }
   }
 }
