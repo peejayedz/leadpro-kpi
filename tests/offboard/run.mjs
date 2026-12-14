@@ -104,6 +104,14 @@ test('plan-matrix skips an offboarded firm', async () => {
   ok(!/offboarded, not synced/.test(stdout || ''), 'no firm is offboarded in the real list');
 });
 
+test('Scorecards: an offboarded firm never needs attention (counts, greeting)', async () => {
+  const GC = await import('../../admin/greet-count.mjs');
+  const issues = [{ slug: 'zz-gone', kind: 'stale', firstSeen: new Date(0).toISOString() }, { slug: 'acme', kind: 'stale', firstSeen: new Date(0).toISOString() }];
+  const firms = [{ slug: 'acme', name: 'Acme' }, { slug: 'zz-gone', name: 'Gone', offboarded: '2026-12-15T00:00:00Z' }];
+  ok(!GC.needsAttention(firms[1], {}, issues), 'offboarded: no attention');
+  eq(GC.attentionCount(firms, { showTests: true, issues }), GC.needsAttention(firms[0], {}, issues) ? 1 : 0, 'only the live firm can count');
+});
+
 let pass = 0, fail = 0;
 for (const t of tests) {
   try { await t.fn(); pass++; console.log(`✔ ${t.name}`); } catch (e) { fail++; console.log(`✖ ${t.name}\n  ${e.message}`); }
