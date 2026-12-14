@@ -1,0 +1,228 @@
+{
+  "locationName": "Palm Beach Plastic and Cosmetic Surgery",
+  "practiceArea": "",
+  "locationId": "ZccxN6Zevq1UkgUuOphV",
+  "title": "",
+  "showUnlockButton": false,
+  "brand": "LeadPro",
+  "brandFooter": "LeadPro",
+  "timezone": "America/New_York",
+  "ghlAppBase": "https://app.lawfirmmarketingpros.com",
+  "lookbackDays": 400,
+  "minSample": 5,
+  "_pipelinesNote": "Pipeline names to include. Empty = every pipeline. firms/<slug>/discovery.json lists every pipeline and stage name.",
+  "pipelines": [],
+  "_stagesNote": "Stage names for each funnel step; must match GHL exactly (case does not matter). A later step counts as every earlier step, so list only the stages that first prove each step. Filled in by the admin page's mapping panel.",
+  "stages": {
+    "contacted": [],
+    "qualified": [],
+    "consultBooked": [],
+    "consultHeld": [],
+    "agreementSent": [],
+    "signed": [],
+    "noShow": []
+  },
+  "tags": {
+    "contacted": [
+      "contacted"
+    ],
+    "consultBooked": [],
+    "consultHeld": [
+      "showed"
+    ],
+    "noShow": [
+      "no show",
+      "no-show",
+      "noshow"
+    ],
+    "agreementSent": [
+      "agreement sent",
+      "proposal sent",
+      "contract sent"
+    ],
+    "signed": []
+  },
+  "_turnedAwayNote": "Why leads were turned away: a tag starting with tagPrefix (e.g. 'turned away: wrong practice area'), else the GHL lost reason, else the stage name if it's listed in stages.",
+  "turnedAway": {
+    "tagPrefix": "turned away:",
+    "stages": [],
+    "reasonLabels": {}
+  },
+  "_bookingNote": "A consult = an appointment on a calendar whose name contains one of these words. Empty list = every calendar counts.",
+  "booking": {
+    "calendarKeywords": []
+  },
+  "_adSpendNote": "Monthly ad spend in dollars, by YYYY-MM. Spread evenly over the month's days for any date range. Used for cost per signed case.",
+  "adSpend": {
+    "monthly": {},
+    "defaultMonthly": null
+  },
+  "fields": {
+    "speedToLead": "Speed to Lead (min)",
+    "firstContacted": "First Contacted Date",
+    "contactMethod": "Contact Method"
+  },
+  "practiceType": "medical",
+  "countsOnly": true,
+  "pipelineMap": {
+    "pipelines": [
+      {
+        "id": "v84BJsjKBEBOZ8nq6w0z",
+        "name": "Marketing Pipeline",
+        "use": true
+      },
+      {
+        "id": "fJJxVnBlsNtK48QweCVC",
+        "name": "Surgical Patients",
+        "use": true
+      },
+      {
+        "id": "1ZYcRH1awu3gmwpIAOq6",
+        "name": "BII / Explant",
+        "use": true
+      },
+      {
+        "id": "Aj0kadFcfDxzbQsMXf9i",
+        "name": "Non-Surgical / Med Spa",
+        "use": true
+      },
+      {
+        "id": "3JmSUHTfIjQd95gOPc8F",
+        "name": "Post-Op & Retention",
+        "use": true
+      }
+    ],
+    "stages": {
+      "5561084e-6bde-4b5c-b624-06d7e2360e6a": {
+        "bucket": "newEnquiry",
+        "name": "New Lead",
+        "pipelineId": "v84BJsjKBEBOZ8nq6w0z"
+      },
+      "96bbbc21-54b8-4804-9a80-1f0b39b1e955": {
+        "bucket": "contacted",
+        "name": "Attempting Contact",
+        "pipelineId": "v84BJsjKBEBOZ8nq6w0z"
+      },
+      "3838b858-9c6a-4d0f-9182-a7b72243af86": {
+        "bucket": "contacted",
+        "name": "Connected / Qualifying",
+        "pipelineId": "v84BJsjKBEBOZ8nq6w0z"
+      },
+      "28c712ac-cdaf-4cc7-a269-f359e7998256": {
+        "bucket": "lost",
+        "name": "Closed – Lost",
+        "pipelineId": "v84BJsjKBEBOZ8nq6w0z"
+      },
+      "8e2ac3a0-b59e-465f-818a-17a8e9b2591d": {
+        "bucket": "contacted",
+        "name": "Qualified",
+        "pipelineId": "fJJxVnBlsNtK48QweCVC"
+      },
+      "9f31ae51-69d8-4a7c-a7e2-894897d44022": {
+        "bucket": "consultBooked",
+        "name": "Consult Booked (In-person / Virtual)",
+        "pipelineId": "fJJxVnBlsNtK48QweCVC"
+      },
+      "2a154ae1-5d3a-4c9f-b434-374c06302563": {
+        "bucket": "consultAttended",
+        "name": "Consult Completed",
+        "pipelineId": "fJJxVnBlsNtK48QweCVC"
+      },
+      "6af84ce2-04a5-451b-8ffc-e393354d0f53": {
+        "bucket": "consultAttended",
+        "name": "Quote Sent / Deciding",
+        "pipelineId": "fJJxVnBlsNtK48QweCVC"
+      },
+      "ffd95849-71f1-4a2b-ad99-af1d9d25b044": {
+        "bucket": "yes",
+        "name": "Deposit Paid / Surgery Scheduled",
+        "pipelineId": "fJJxVnBlsNtK48QweCVC"
+      },
+      "9b652f81-2767-407a-a54e-7bcdbee8ab6b": {
+        "bucket": "done",
+        "name": "Surgery Completed",
+        "pipelineId": "fJJxVnBlsNtK48QweCVC"
+      },
+      "bbe83a43-3218-4eaf-9558-4f64ad0ffd6a": {
+        "bucket": "contacted",
+        "name": "Qualified",
+        "pipelineId": "1ZYcRH1awu3gmwpIAOq6"
+      },
+      "0aad07da-d387-483a-a20c-b596e9b18f70": {
+        "bucket": "consultBooked",
+        "name": "Consult Booked (In-person / Virtual)",
+        "pipelineId": "1ZYcRH1awu3gmwpIAOq6"
+      },
+      "97f0f936-ddf9-45c7-88e7-eb5667ff1006": {
+        "bucket": "consultAttended",
+        "name": "Consult Completed",
+        "pipelineId": "1ZYcRH1awu3gmwpIAOq6"
+      },
+      "45a8822f-7c3d-400b-a19b-80ecfc0985f3": {
+        "bucket": "consultAttended",
+        "name": "Quote Sent / Deciding",
+        "pipelineId": "1ZYcRH1awu3gmwpIAOq6"
+      },
+      "667bd620-c239-44d7-bef6-7d35e7f6b794": {
+        "bucket": "yes",
+        "name": "Deposit Paid / Surgery Scheduled",
+        "pipelineId": "1ZYcRH1awu3gmwpIAOq6"
+      },
+      "ba6dddd2-8b45-4884-badf-fe5d3bf0d1f5": {
+        "bucket": "yes",
+        "name": "Travel Confirmed",
+        "pipelineId": "1ZYcRH1awu3gmwpIAOq6"
+      },
+      "726d26f1-ffd7-404f-8d38-f3fd96f0ae91": {
+        "bucket": "done",
+        "name": "Surgery Completed",
+        "pipelineId": "1ZYcRH1awu3gmwpIAOq6"
+      },
+      "e44c295d-55d0-4ad1-874a-bcfb0a3743e8": {
+        "bucket": "contacted",
+        "name": "Qualified",
+        "pipelineId": "Aj0kadFcfDxzbQsMXf9i"
+      },
+      "4e3f10a3-3498-48cb-8737-8d1e915073df": {
+        "bucket": "consultBooked",
+        "name": "Appointment Booked",
+        "pipelineId": "Aj0kadFcfDxzbQsMXf9i"
+      },
+      "5f46e52e-7a7e-4073-acc5-0fbda7a46cd0": {
+        "bucket": "done",
+        "name": "Treatment Completed",
+        "pipelineId": "Aj0kadFcfDxzbQsMXf9i"
+      },
+      "3ffde65f-b6c4-404d-8052-b1a5258831c1": {
+        "bucket": "ignore",
+        "name": "Rebook Due",
+        "pipelineId": "Aj0kadFcfDxzbQsMXf9i"
+      },
+      "94749fcb-5657-4bc6-8055-0ff8aee005ba": {
+        "bucket": "ignore",
+        "name": "1-Week Check",
+        "pipelineId": "3JmSUHTfIjQd95gOPc8F"
+      },
+      "09398813-da4f-4aa1-9961-0428ca86a15c": {
+        "bucket": "ignore",
+        "name": "3-Month Check",
+        "pipelineId": "3JmSUHTfIjQd95gOPc8F"
+      },
+      "e6a92226-5549-4d91-afec-3baa4005ceaa": {
+        "bucket": "ignore",
+        "name": "Review Requested",
+        "pipelineId": "3JmSUHTfIjQd95gOPc8F"
+      },
+      "44c1b6ce-280c-4015-a6bd-9dee69e25313": {
+        "bucket": "ignore",
+        "name": "Review Left",
+        "pipelineId": "3JmSUHTfIjQd95gOPc8F"
+      },
+      "47ad0d7c-ae42-4168-aadf-b7782f70a26b": {
+        "bucket": "ignore",
+        "name": "Referral / Next Procedure",
+        "pipelineId": "3JmSUHTfIjQd95gOPc8F"
+      }
+    }
+  }
+}
