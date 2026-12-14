@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-20T14:22:16.592Z",
+  "generatedAt": "2026-12-14T21:02:33.301Z",
   "slug": "boca-dental",
   "locationId": "cUGbQORfR3Qp9nnzcgft",
   "locationName": "Boca Dental",
   "scopes": {
-    "checkedAt": "2026-11-20T14:22:15.079Z",
+    "checkedAt": "2026-12-14T21:02:31.606Z",
     "ok": [
       "opportunities.readonly",
       "contacts.readonly",
@@ -46,24 +46,29 @@
           "position": 3
         },
         {
+          "id": "3022477e-5379-406a-8a47-227970367b7a",
+          "name": "New Website Form Lead",
+          "position": 4
+        },
+        {
           "id": "3e079232-8f63-4671-a703-b0cdd8abe6bd",
           "name": "New Patient Inbound Call",
-          "position": 4
+          "position": 5
         },
         {
           "id": "f6bc4554-8e40-4f68-95a8-a8fe2b70980d",
           "name": "Appointment Call Scheduled",
-          "position": 5
+          "position": 6
         },
         {
           "id": "a14b4b67-7b18-42aa-82f0-ea82f91ed1d6",
           "name": "Reactivated Patient Response",
-          "position": 6
+          "position": 7
         },
         {
           "id": "1a2639d9-5bf1-45fe-8f02-0a2cfaa9b588",
           "name": "Existing Patient",
-          "position": 7
+          "position": 8
         }
       ]
     },
