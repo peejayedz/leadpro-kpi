@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T18:32:28.411Z",
+  "updatedAt": "2026-12-14T18:48:22.728Z",
   "lastRun": {
-    "at": "2026-12-14T18:32:28.411Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49361244759",
+    "at": "2026-12-14T18:48:22.728Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49361287407",
     "event": "workflow_dispatch",
     "chained": false
   },
@@ -50,10 +50,10 @@
     },
     "lfmp": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-14T18:22:49.582Z",
+      "lastAttemptAt": "2026-12-14T18:48:22.728Z",
       "lastSuccessAt": "2026-12-14T17:46:59.718Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49356146821",
-      "failStreak": 1,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49361287407",
+      "failStreak": 2,
       "notInPipeline": {
         "last30": {
           "form": 3,
@@ -366,17 +366,6 @@
   },
   "open": [
     {
-      "id": "lfmp:failed",
-      "slug": "lfmp",
-      "kind": "failed",
-      "category": "unknown",
-      "detail": "no-result",
-      "firstSeen": "2026-12-14T18:22:49.582Z",
-      "lastSeen": "2026-12-14T18:22:49.582Z",
-      "count": 1,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49356146821"
-    },
-    {
       "id": "zz-test-2:failed",
       "slug": "zz-test-2",
       "kind": "failed",
@@ -419,6 +408,17 @@
       "lastSeen": "2026-12-14T18:22:49.582Z",
       "count": 41,
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49356146821"
+    },
+    {
+      "id": "lfmp:failed",
+      "slug": "lfmp",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-14T18:22:49.582Z",
+      "lastSeen": "2026-12-14T18:48:22.728Z",
+      "count": 2,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49361287407"
     }
   ],
   "resolved": [
