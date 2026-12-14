@@ -5,6 +5,14 @@ Versions follow semantic versioning: MAJOR for changes that break existing firms
 Every line is tagged **[client]** (shows on the dashboards, and in their "What's new") or **[internal]** (admin page, scripts, workflows).
 Syncs and firm add/edit actions are not listed.
 
+## v1.46.1 — 15 Dec 2026
+- **[internal]** Hedayati Law Group moved onto the LFMP template (Builder queue item 24): its dashboard counts **both** pipelines for about 30 days. The old "Marketing Pipeline" keeps the history, and the template's "Lead Stages" holds new leads. Both are counted by pipeline id. Lead Stages uses the "[IN USE] LFMP Template" preset (`firms/_presets/acme-lead-stages.json`, the same as Emery / ZZ TEST 2, including the turned-away stages 7, 8 and 12), and the old stage names stay as they were. Visit Attended and Stage 9 are both "Consult held" (PJ, 15 Dec). Drop "Marketing Pipeline" from the config around 14 Jan 2027, after PJ archives it in GHL. No change to the dashboard page or any other firm.
+- Tests: new `tests/two-pipelines/run.mjs`. Real `sync.mjs` against the mock GHL, with Hedayati's real config and discovery:
+  - With only old-pipeline leads, the new config gives exactly the old config's numbers in every period.
+  - Lead Stages leads are counted on top, with the template funnel.
+  - A lead moved by hand is still one lead.
+  - A third pipeline never counts, there's no drift warning, and the sync doesn't rewrite config.json.
+
 ## v1.46.0 — 9 Dec 2026
 - **[internal]** Client Reports page (still Draft for most firms): pale client logos (queue item 19, Fix A; Builder v1.43.0). The Builder now sends the logo's **light-page version** in `reports-config.json` `brand.logo`: the darker copy for a pale logo (e.g. Asghar Law, pale grey + light gold), or the original with `tile: true` when the client chose "Dark tile" (the original on a `#1b2230` box, also on phones). A logo without `tile` shows exactly as before. `brandValue` keeps `tile` only when it is `true`.
 - Tests: `tests/reports/ui.mjs` (brandValue tile rule; the dark tile at 1440 / 390; Boca keeps its white box on desktop and none on phones, as before).
