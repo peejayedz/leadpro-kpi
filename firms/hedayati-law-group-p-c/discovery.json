@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-02T19:11:20.675Z",
+  "generatedAt": "2026-12-14T17:42:38.993Z",
   "slug": "hedayati-law-group-p-c",
   "locationId": "pBNZKHAEHetHe3AVJ7GH",
   "locationName": "Hedayati Law Group, P.C.",
   "scopes": {
-    "checkedAt": "2026-11-02T19:11:19.601Z",
+    "checkedAt": "2026-12-14T17:42:37.550Z",
     "ok": [
       "opportunities.readonly",
       "contacts.readonly",
@@ -61,6 +61,72 @@
           "position": 6
         }
       ]
+    },
+    {
+      "id": "4GoDWLBAkhZk8SviOzqH",
+      "name": "Lead Stages",
+      "stages": [
+        {
+          "id": "0e4415cb-ee2c-47a9-825b-0a5fd22f3081",
+          "name": "Stage 1: Web Lead",
+          "position": 0
+        },
+        {
+          "id": "2e185f19-86d2-4df6-a88b-dbdafb925d9b",
+          "name": "Stage 2: Phone lead",
+          "position": 1
+        },
+        {
+          "id": "beca7f46-9566-4a64-bad5-c00b7bb7eacd",
+          "name": "Stage 3: Lead Contacted?",
+          "position": 2
+        },
+        {
+          "id": "1136e33f-4f77-4823-96f3-e807a6e578a2",
+          "name": "Stage 4: Lead Qualified?",
+          "position": 3
+        },
+        {
+          "id": "998a1f5c-0da2-4f19-aa10-8f449e680511",
+          "name": "Stage 5: Booked Consultation",
+          "position": 4
+        },
+        {
+          "id": "42d100c2-fe72-4cf9-a7b4-dd50490d6643",
+          "name": "Stage 6: Consultation Showed - Agreement Sent",
+          "position": 5
+        },
+        {
+          "id": "8c26bcdf-ff63-4bf5-81e5-9fcb3af23e5e",
+          "name": "Stage 7: Consultation Showed - Lead Rejected",
+          "position": 6
+        },
+        {
+          "id": "dedd19a1-e431-428c-aa1b-2e8b79d3ea7c",
+          "name": "Stage 8: Consultation Showed - Lead Referred",
+          "position": 7
+        },
+        {
+          "id": "9db26c17-a293-4bbb-8d2c-1c7e57b03140",
+          "name": "Stage 9: Consultation Showed - Lead Thinking",
+          "position": 8
+        },
+        {
+          "id": "7b7de205-ee17-43e5-9e60-04a523f0ddfa",
+          "name": "Stage 10: Consultation No Show",
+          "position": 9
+        },
+        {
+          "id": "3a3bd9f9-9482-48dd-ad5f-0731a90b6305",
+          "name": "Stage 11: Agreement Signed",
+          "position": 10
+        },
+        {
+          "id": "6a678dee-9ae4-4f59-ba23-955160cc3333",
+          "name": "Stage 12: Referred Lead Accepted?",
+          "position": 11
+        }
+      ]
     }
   ],
   "calendars": [
@@ -92,6 +158,30 @@
   ],
   "customFields": {
     "contact": [
+      {
+        "id": "MLW81JX2GFDNmAdu2e8c",
+        "name": "Incident Type",
+        "fieldKey": "contact.incident_type",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "Q6pK76w1pdN9Em4IhhC5",
+        "name": "Accident Date",
+        "fieldKey": "contact.accident_date",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "TSgOmc4ujffYdy03ZzqJ",
+        "name": "PI Intake Stage",
+        "fieldKey": "contact.pi_intake_stage",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "iL0znzSBIkAZ7BONqqCO",
+        "name": "Receiving Medical Treatment",
+        "fieldKey": "contact.receiving_medical_treatment",
+        "dataType": "TEXT"
+      },
       {
         "id": "pPuoOriqHPSi8qXPc299",
         "name": "Background",
