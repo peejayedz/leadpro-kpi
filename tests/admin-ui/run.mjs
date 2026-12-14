@@ -389,6 +389,8 @@ try {
   check(!/Copy GHL link\b/.test(await page.content()), 'old name "Copy GHL link" is gone');
   await page.click('#dPanel [data-sec="menu-link"] [data-f="link"]');
   check(/Custom Menu Link/.test(await page.textContent('#dlg')) && /Copy GHL menu link/.test(await page.textContent('#dlg h3')), 'dialog: Copy GHL menu link, with the helper wording');
+  { const af = await page.evaluate(() => { const i = document.querySelector('#dlgPass'); return { ac: i.getAttribute('autocomplete'), name: i.getAttribute('name') || '', op: i.dataset['1pIgnore'], lp: i.dataset.lpignore }; });   // S3: no browser / password-manager autofill
+    check(af.ac === 'new-password' && !/pass/i.test(af.name) && af.op === 'true' && af.lp === 'true', `passphrase box blocks autofill (${JSON.stringify(af)})`); }
   await page.fill('#dlgPass', 'some-pass phrase#1'); await page.click('#dlgOk');
   check(/#k=some-pass%20phrase%231$/.test(await page.evaluate(() => navigator.clipboard.readText())), 'Copy GHL menu link: URL-encoded passphrase on the clipboard');
   check(await page.isVisible('#dPanel [data-sec="menu-link"] [data-f="link"] + .copied') && /Copied/.test(await page.textContent('#dPanel [data-sec="menu-link"] .copied')), '"Copied" shows right next to the clicked button');

@@ -111,6 +111,22 @@ export function menuReason(result, ghl = '') {
 
 const listOf = list => list?.customMenus || list?.items || list?.menus || (Array.isArray(list) ? list : []);
 const idOf = m => String(m?.id || m?._id || '');
+// v1.49.0 (small fix S2): GHL returns the custom menu links a page at a time (10 by default), so a firm whose link is the
+// 11th or later wasn't found ("No KPI Dashboard link", Hedayati, 15 Dec 2026). Read every page (GET only, skip/limit),
+// stopping at a short page (under 10), a page with nothing new, or 50 pages. Returns the same shape the callers already read.
+export const MENU_PAGE = 100;
+async function listAll(token, fetchPage = (skip) => call('GET', `/custom-menus/?skip=${skip}&limit=${MENU_PAGE}`, { token })) {
+  const all = [], seen = new Set();
+  for (let page = 0, skip = 0; page < 50; page++) {
+    const got = listOf(await fetchPage(skip));
+    const fresh = got.filter(m => { const k = idOf(m) || JSON.stringify(m); if (seen.has(k)) return false; seen.add(k); return true; });
+    all.push(...fresh);
+    if (got.length < 10 || !fresh.length) break;   // fewer than GHL's smallest page (10) = the last page; a capped page size still pages on
+    skip += got.length;
+  }
+  return { customMenus: all };
+}
+export const _listAll = listAll;   // tests
 // A "KPI Dashboard" link shown on this sub-account (ours or made by hand): the same test ensureMenuLink() has always used.
 const kpiLinkHere = (m, locationId) => String(m.title || '').trim().toLowerCase() === MENU_TITLE.toLowerCase()
   && (m.showToAllLocations || (Array.isArray(m.locations) && m.locations.includes(locationId)));
@@ -126,7 +142,7 @@ export async function ensureMenuLink({ token, locationId, slug, passphrase }) {
   if (!token) return { result: 'skipped-no-token', id: null };
   if (!LOC_RE.test(locationId || '') || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug || '') || !passphrase) return { result: 'failed:input', id: null };
   let list;
-  try { list = await call('GET', '/custom-menus/', { token }); }
+  try { list = await listAll(token); }
   catch { return { result: 'skipped-list-failed', id: null }; }   // can't prove there's no link already: don't risk a duplicate
   const here = listOf(list).find(m => kpiLinkHere(m, locationId));
   if (here) return { result: 'exists', id: keepId(here, locationId) };
@@ -137,7 +153,7 @@ export async function ensureMenuLink({ token, locationId, slug, passphrase }) {
   const m = made?.customMenu || made;
   if (validMenuId(idOf(m))) return { result: 'created', id: idOf(m) };
   // No id in GHL's answer: read it back (GET only). A failed read leaves the id unknown; the link itself is made.
-  try { return { result: 'created', id: keepId(listOf(await call('GET', '/custom-menus/', { token })).find(x => kpiLinkHere(x, locationId)), locationId) }; }
+  try { return { result: 'created', id: keepId(listOf(await listAll(token)).find(x => kpiLinkHere(x, locationId)), locationId) }; }
   catch { return { result: 'created', id: null }; }
 }
 
@@ -148,7 +164,7 @@ export async function readMenuLinkId({ token, locationId }) {
   if (!token) return { result: 'skipped-no-token', id: null };
   if (!LOC_RE.test(locationId || '')) return { result: 'failed:input', id: null };
   let list;
-  try { list = await call('GET', '/custom-menus/', { token }); }
+  try { list = await listAll(token); }
   catch { return { result: 'skipped-list-failed', id: null }; }
   const here = listOf(list).filter(m => kpiLinkHere(m, locationId));
   if (!here.length) return { result: 'none', id: null };
@@ -163,7 +179,7 @@ export async function removeMenuLink({ token, locationId, slug }) {
   if (!token) return 'skipped-no-token';
   if (!LOC_RE.test(locationId || '') || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug || '')) return 'failed:input';
   let list;
-  try { list = await call('GET', '/custom-menus/', { token }); }
+  try { list = await listAll(token); }
   catch { return 'skipped-list-failed'; }
   const ours = listOf(list).find(m => isOurLink(m, { locationId, slug }));
   if (!ours) return 'none';
@@ -189,7 +205,7 @@ export async function ensureReportsLink({ token, locationId, slug, passphrase })
   if (!token) return { result: 'skipped-no-token', id: null };
   if (!LOC_RE.test(locationId || '') || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug || '') || !passphrase) return { result: 'failed:input', id: null };
   let list;
-  try { list = await call('GET', '/custom-menus/', { token }); }
+  try { list = await listAll(token); }
   catch { return { result: 'skipped-list-failed', id: null }; }
   const keep = m => (m && m.showToAllLocations !== true && Array.isArray(m.locations) && m.locations.length === 1 && validMenuId(idOf(m)) ? idOf(m) : null);
   const here = listOf(list).find(m => reportsHere(m, locationId));
@@ -200,14 +216,14 @@ export async function ensureReportsLink({ token, locationId, slug, passphrase })
   catch (e) { return { result: `failed:${e.status ?? 0}`, id: null, ghl: e.ghl || '' }; }
   const m = made?.customMenu || made;
   if (validMenuId(idOf(m))) return { result: 'created', id: idOf(m) };
-  try { return { result: 'created', id: keep(listOf(await call('GET', '/custom-menus/', { token })).find(x => reportsHere(x, locationId))) }; }
+  try { return { result: 'created', id: keep(listOf(await listAll(token)).find(x => reportsHere(x, locationId))) }; }
   catch { return { result: 'created', id: null }; }
 }
 export async function removeReportsLink({ token, locationId, slug }) {
   if (!token) return 'skipped-no-token';
   if (!LOC_RE.test(locationId || '') || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug || '')) return 'failed:input';
   let list;
-  try { list = await call('GET', '/custom-menus/', { token }); }
+  try { list = await listAll(token); }
   catch { return 'skipped-list-failed'; }
   const ours = listOf(list).find(m => isOurReportsLink(m, { locationId, slug }));
   if (!ours) return 'none';
@@ -224,7 +240,7 @@ export async function updateLinkUrls({ token, locationId, slug, passphrase }) {
   if (!token) return { kpi: 'skipped-no-token', reports: 'skipped-no-token' };
   if (!LOC_RE.test(locationId || '') || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug || '') || !passphrase) return { kpi: 'failed:input', reports: 'failed:input' };
   let list;
-  try { list = listOf(await call('GET', '/custom-menus/', { token })); } catch (e) { return { kpi: `failed:${e.status ?? 0}`, reports: `failed:${e.status ?? 0}` }; }
+  try { list = listOf(await listAll(token)); } catch (e) { return { kpi: `failed:${e.status ?? 0}`, reports: `failed:${e.status ?? 0}` }; }
   for (const [k, ours, body] of [['kpi', list.find(m => isOurLink(m, { locationId, slug }) && !String(m.url).includes('/reports.html')), u => menuBody({ locationId, url: u })],
     ['reports', list.find(m => isOurReportsLink(m, { locationId, slug })), u => reportsMenuBody({ locationId, url: u })]]) {
     if (!ours) continue;

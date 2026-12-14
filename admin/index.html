@@ -2306,6 +2306,18 @@ async function renderEditMapping(f) {
 }
 
 wireEyes();
+// v1.49.0 (small fix S3): no browser / password-manager autofill in any passphrase or token box (PJ saw a saved ~40-character
+// value appear in Copy GHL menu link). Chrome ignores autocomplete="off" on password boxes but never fills a saved password
+// into "new-password", so each box gets that, a non-password name and the password managers' ignore flags (1Password,
+// LastPass, Bitwarden, Dashlane).
+const noFill = el => {
+  if (!el || el.dataset.nofill) return; el.dataset.nofill = '1';
+  el.setAttribute('autocomplete', 'new-password'); el.setAttribute('name', `lfmp-f-${Math.random().toString(36).slice(2, 8)}`);
+  for (const a of ['data-1p-ignore', 'data-lpignore', 'data-bwignore', 'data-form-type']) el.setAttribute(a, a === 'data-form-type' ? 'other' : 'true');
+};
+const noFillAll = root => root.querySelectorAll?.('input[type=password], input[data-eye-on]').forEach(noFill);
+noFillAll(document);
+new MutationObserver(ms => { for (const m of ms) for (const n of m.addedNodes) if (n.nodeType === 1) { if (n.matches?.('input[type=password]')) noFill(n); noFillAll(n); } }).observe(document.body, { childList: true, subtree: true });
 boot();
 </script>
 </body>

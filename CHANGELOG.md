@@ -5,6 +5,11 @@ Versions follow semantic versioning: MAJOR for changes that break existing firms
 Every line is tagged **[client]** (shows on the dashboards, and in their "What's new") or **[internal]** (admin page, scripts, workflows).
 Syncs and firm add/edit actions are not listed.
 
+## v1.48.0 — 15 Dec 2026
+- **[internal]** Read link id (`menu-css.yml` / `scripts/new-firm.mjs menu-read`) now pages through **all** of the agency's GHL custom menu links (`GET /custom-menus/?skip=…&limit=100`, read only) before matching title + location + URL. A firm whose link was past the first page (Hedayati's, the 11th link) wasn't found before. Every other `/custom-menus/` read uses the same paging (`scripts/ghl-menu.mjs` `listAll`).
+- **[internal]** Admin: every passphrase / token box blocks browser and password-manager autofill (autocomplete new-password, a neutral random name, data-1p-ignore, data-lpignore, data-bwignore), the "Copy GHL menu link" popup included (Builder small fix S3).
+- Tests: new `tests/menu-page/run.mjs`; `tests/admin-ui` checks the autofill block.
+
 ## v1.47.0 — 15 Dec 2026
 - **[internal]** Offboard a client, keeping its data (Builder v1.46.0, queue item 22). New `scripts/offboard.mjs`, started only by the Builder's Offboard / Restore (PJ only) through `menu-link.yml` kinds `offboard-kpi`, `offboard-reports`, `offboard-links`, `restore-kpi`, `restore-reports`. Offboard sets flags only: `offboarded` on the firm's `firms/index.json` entry and `"offboarded": true` in `data/kpis.json`; `reports-config.json` `offboarded { at, prevStatus }`. KPI history and report numbers stay. `offboard-links` removes exactly the firm's own "KPI Dashboard" / "Reports" menu links (the same guarded reversals Remove uses). Restore takes the flags off; if a link was removed meanwhile the firm comes back as a Draft. Result per kind in `status/offboard-<slug>.json`. There is no delete kind.
 - **[internal]** An offboarded firm isn't synced (`plan-matrix.mjs`, `sync.mjs`, `sync-all.mjs`), isn't built by Reports (`pullable`), and raises no bell issues (`sync-status.mjs`).
