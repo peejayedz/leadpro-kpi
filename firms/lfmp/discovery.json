@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-02T11:12:12.491Z",
+  "generatedAt": "2026-12-14T21:04:07.766Z",
   "slug": "lfmp",
   "locationId": "sQ2VSMkR7cLHb46Wdemi",
   "locationName": "[AGCY] Law Firm Marketing Pros",
   "scopes": {
-    "checkedAt": "2026-11-02T11:12:09.043Z",
+    "checkedAt": "2026-12-14T21:04:05.368Z",
     "ok": [
       "opportunities.readonly",
       "contacts.readonly",
@@ -61,9 +61,14 @@
           "position": 6
         },
         {
+          "id": "cd471a47-5582-488e-bb3c-0c9480943781",
+          "name": "Signed",
+          "position": 7
+        },
+        {
           "id": "fbf8a37d-bdb0-482d-9411-2a690594ad81",
           "name": "Archived",
-          "position": 7
+          "position": 8
         }
       ]
     },
@@ -664,6 +669,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "0HgT3ISNVlR7CwmUYt2g",
+        "name": "Client Legal Name",
+        "fieldKey": "contact.client_legal_name",
+        "dataType": "TEXT"
+      },
+      {
         "id": "0SN7EcCJNUqDNpYalcQQ",
         "name": "Blog Content Approval - Email",
         "fieldKey": "contact.blog_content_approval__email",
@@ -703,6 +714,12 @@
         "id": "17rmRTPCvBQiUdHdpyZ3",
         "name": "Live Chat Provider ",
         "fieldKey": "contact.live_chat_provider",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "19MmA7NgaTHJ8GZMzzGS",
+        "name": "Sales alert route",
+        "fieldKey": "contact.sales_alert_route",
         "dataType": "TEXT"
       },
       {
@@ -940,6 +957,12 @@
         "dataType": "MULTIPLE_OPTIONS"
       },
       {
+        "id": "4hL5HtqZs3iTrwt3WzZE",
+        "name": "Checkout Link",
+        "fieldKey": "contact.checkout_link",
+        "dataType": "TEXT"
+      },
+      {
         "id": "4iAiGPMl4FSy0kUfxhbQ",
         "name": "utm_content",
         "fieldKey": "contact.utm_content",
@@ -973,6 +996,12 @@
         "id": "5V4Fvr4yexyYTbC4sDzp",
         "name": "PPC Landing Page A",
         "fieldKey": "contact.ppc_landing_page_a",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "5rMR7dpOcMtI5dsB63Ln",
+        "name": "Sales alert subject",
+        "fieldKey": "contact.sales_alert_subject",
         "dataType": "TEXT"
       },
       {
@@ -1360,6 +1389,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "Bg5UYJCsjtbLRUrhkxth",
+        "name": "Authorize.net Customer Profile ID",
+        "fieldKey": "contact.authorizenet_customer_profile_id",
+        "dataType": "TEXT"
+      },
+      {
         "id": "BgdyKxaXoSawGLtUZhAK",
         "name": "If PPC, Monthly Budget",
         "fieldKey": "contact.if_ppc_monthly_budget",
@@ -1564,6 +1599,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "FH8rP7Xq89YLZcbRUy89",
+        "name": "Signed Contract URL",
+        "fieldKey": "contact.signed_contract_url",
+        "dataType": "TEXT"
+      },
+      {
         "id": "FHQrET0LIM8tSCs5cOXQ",
         "name": "Persons Email",
         "fieldKey": "contact.persons_email",
@@ -1606,6 +1647,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "G9MiGL7IeRfQewSGzBvc",
+        "name": "Entity Type and State",
+        "fieldKey": "contact.entity_type_and_state",
+        "dataType": "TEXT"
+      },
+      {
         "id": "GF26rIM6R2Yc9rIOy0XU",
         "name": "Do you have a calendar link for your intake team? ",
         "fieldKey": "contact.do_you_have_a_calendar_link_for_your_intake_team",
@@ -1645,6 +1692,12 @@
         "id": "Gb6NfdBd1bAAQ0T2YlSu",
         "name": "Live Chat Provider Username/Email",
         "fieldKey": "contact.live_chat_provider_username",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "GfFZvKdiTDiQUUNA9wgp",
+        "name": "Onboarding Fee Waived",
+        "fieldKey": "contact.onboarding_fee_waived",
         "dataType": "TEXT"
       },
       {
@@ -1936,6 +1989,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "Mt4EEW3HYxO7lr94mrRf",
+        "name": "Proposal URL",
+        "fieldKey": "contact.proposal_url",
+        "dataType": "TEXT"
+      },
+      {
         "id": "My1Odl36jmDRUlJxbTl6",
         "name": "Brand Color Palette",
         "fieldKey": "contact.brand_color_palette",
@@ -1946,6 +2005,12 @@
         "name": "Exhibit B - Date Signed",
         "fieldKey": "contact.exhibit_b__date_signed",
         "dataType": "TEXT"
+      },
+      {
+        "id": "N2u3zLCWBxPcfmjiWQwx",
+        "name": "Sales alert details",
+        "fieldKey": "contact.sales_alert_details",
+        "dataType": "LARGE_TEXT"
       },
       {
         "id": "NRmhi1otfCPsnjdkhpaQ",
@@ -1970,6 +2035,12 @@
         "name": "Connect website / funnel / campaign data to your CRM?",
         "fieldKey": "contact.connect_website__funnel__campaign_data_to_your_crm",
         "dataType": "RADIO"
+      },
+      {
+        "id": "NlKBFfCsIsHNBhZfBfKG",
+        "name": "Monthly (display)",
+        "fieldKey": "contact.monthly_display",
+        "dataType": "TEXT"
       },
       {
         "id": "O0ihNuScmrOP90TeaCtv",
@@ -2128,6 +2199,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "QZNaSBFQKkEzytO2NJ3S",
+        "name": "Month 1 (display)",
+        "fieldKey": "contact.month_1_display",
+        "dataType": "TEXT"
+      },
+      {
         "id": "Qq74Oksmi7s7IGf8Neej",
         "name": "Name of Person",
         "fieldKey": "contact.name_of_person",
@@ -2182,10 +2259,22 @@
         "dataType": "LARGE_TEXT"
       },
       {
+        "id": "S5aitIrDn8aepoSgH4ML",
+        "name": "Plan Note",
+        "fieldKey": "contact.plan_note",
+        "dataType": "TEXT"
+      },
+      {
         "id": "SjWXlsmEcofEfqXYT1hY",
         "name": "Can you grant CRM access to info@webteam.ai?",
         "fieldKey": "contact.can_you_grant_crm_access_to_infowebteamai",
         "dataType": "RADIO"
+      },
+      {
+        "id": "Ss7eSmGefoJxjbLHJHKH",
+        "name": "Exhibit C Signed By",
+        "fieldKey": "contact.exhibit_c_signed_by",
+        "dataType": "TEXT"
       },
       {
         "id": "Sx8MdWsqaYVNTV2FXxPs",
@@ -2233,6 +2322,12 @@
         "id": "TIjkU63f02MqBVtEQFIo",
         "name": "Best Time(s) to Reach You",
         "fieldKey": "contact.best_times_to_reach_you",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "TLgC3O6zTa4Td5h561k1",
+        "name": "Lawfirm Size",
+        "fieldKey": "contact.lawfirm_size",
         "dataType": "TEXT"
       },
       {
@@ -2350,6 +2445,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "VZTIVVXx3HN11zVUUhT5",
+        "name": "Paid Date",
+        "fieldKey": "contact.paid_date",
+        "dataType": "DATE"
+      },
+      {
         "id": "VeMpB6Z4UTJwSohnl2Nt",
         "name": "Attended Podcast",
         "fieldKey": "contact.attended_podcast",
@@ -2419,6 +2520,12 @@
         "id": "WWEmm7eEqzfVtnI68ZIf",
         "name": "Account Manager/Coach",
         "fieldKey": "contact.account_managercoach",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "WYdixt6DhVWJ5cEsjI5f",
+        "name": "ARB Subscription ID",
+        "fieldKey": "contact.arb_subscription_id",
         "dataType": "TEXT"
       },
       {
@@ -2656,6 +2763,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "aGxM9PnFRkmo6mvgb2D5",
+        "name": "Authorize.net Transaction ID",
+        "fieldKey": "contact.authorizenet_transaction_id",
+        "dataType": "TEXT"
+      },
+      {
         "id": "arIutUYmVdfHPGXl4CiB",
         "name": "Lead Test Completed",
         "fieldKey": "contact.lead_test_completed",
@@ -2860,6 +2973,18 @@
         "dataType": "RADIO"
       },
       {
+        "id": "dDAdj9Jb8TITAgidRilU",
+        "name": "Exhibit A Signed By",
+        "fieldKey": "contact.exhibit_a_signed_by",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "dDtaGzgQdr2phzwwBOJ8",
+        "name": "Booked Calendar",
+        "fieldKey": "contact.booked_calendar",
+        "dataType": "TEXT"
+      },
+      {
         "id": "dFlD0A6HgOml7Dlgsu6B",
         "name": "Google Analytics Link (URL field - https://analytics.google.com/analytics/web/",
         "fieldKey": "contact.google_analytics_link_url_field__httpsanalyticsgooglecomanalyticsweb",
@@ -2878,6 +3003,12 @@
         "dataType": "TEXT"
       },
       {
+        "id": "dNrQDFAzarYTh0qTi9Fm",
+        "name": "Last Payment Amount",
+        "fieldKey": "contact.last_payment_amount",
+        "dataType": "TEXT"
+      },
+      {
         "id": "dST3PZXAzTxkP4ry1yf0",
         "name": "Access - Cloudflare - Status",
         "fieldKey": "contact.access__cloudflare__status",
@@ -2890,9 +3021,21 @@
         "dataType": "RADIO"
       },
       {
+        "id": "dlFMuoqEEKZw0YESbt5Z",
+        "name": "JotForm Document ID",
+        "fieldKey": "contact.jotform_document_id",
+        "dataType": "TEXT"
+      },
+      {
         "id": "dxkaV2CPZbyAzXWZI2mX",
         "name": "CSM Assigned",
         "fieldKey": "contact.csm_assigned",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "e6dyV606ALllTpPjFtys",
+        "name": "Payment Link",
+        "fieldKey": "contact.payment_link",
         "dataType": "TEXT"
       },
       {
@@ -3091,6 +3234,12 @@
         "id": "iYoDrBlEWbxDdyJWBj50",
         "name": "Case Types You'd Like To Add To Your Primary Practice Areas - are there practice areas that are not listed on your site that you'd like to add?",
         "fieldKey": "contact.case_types_youd_like_to_add_to_your_primary_practice_areas",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "ihHsIModeAkpQYwvXPr3",
+        "name": "Last Payment Transaction ID",
+        "fieldKey": "contact.last_payment_transaction_id",
         "dataType": "TEXT"
       },
       {
@@ -3328,6 +3477,12 @@
         "dataType": "PHONE"
       },
       {
+        "id": "mjDOGl8K1TxqPoFugQIV",
+        "name": "Amount Paid",
+        "fieldKey": "contact.amount_paid",
+        "dataType": "TEXT"
+      },
+      {
         "id": "mn9cWuZpXQyOD2wy3lTY",
         "name": "Keywords Not Ranking",
         "fieldKey": "contact.keywords_not_ranking",
@@ -3544,6 +3699,12 @@
         "dataType": "SINGLE_OPTIONS"
       },
       {
+        "id": "psXon4xkilGAyAS5IKre",
+        "name": "Exhibit B Signed By",
+        "fieldKey": "contact.exhibit_b_signed_by",
+        "dataType": "TEXT"
+      },
+      {
         "id": "pw9Udd8L8owq4oDiHtbL",
         "name": "Automated follow-ups currently running",
         "fieldKey": "contact.automated_followups_currently_running",
@@ -3742,6 +3903,12 @@
         "dataType": "MULTIPLE_OPTIONS"
       },
       {
+        "id": "tihxOYiUlYBnPG5dUGnX",
+        "name": "Recurring Start Date",
+        "fieldKey": "contact.recurring_start_date",
+        "dataType": "DATE"
+      },
+      {
         "id": "tkPpYfNQhirKhvqzCpxW",
         "name": "Making Changes to CallRail - Review and Accept",
         "fieldKey": "contact.making_changes_to_callrail__review_and_accept",
@@ -3770,6 +3937,18 @@
         "name": "Access - Website CMS - Notes",
         "fieldKey": "contact.access__website_cms__notes",
         "dataType": "LARGE_TEXT"
+      },
+      {
+        "id": "udY0YoKFzECyWTB1u5Sj",
+        "name": "Billing Address",
+        "fieldKey": "contact.billing_address",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "uxDbwYahmGzEXPsK0OlO",
+        "name": "Payment Status",
+        "fieldKey": "contact.payment_status",
+        "dataType": "TEXT"
       },
       {
         "id": "uyJC0X2sNuHmoa8fKPcB",
@@ -3916,6 +4095,18 @@
         "dataType": "TEXT"
       },
       {
+        "id": "xHZGofyEf5LDbcZcR39w",
+        "name": "Card Last 4",
+        "fieldKey": "contact.card_last_4",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "xIOUr4y9xek3mJ2NTIPc",
+        "name": "Last Payment Date",
+        "fieldKey": "contact.last_payment_date",
+        "dataType": "DATE"
+      },
+      {
         "id": "xJY7FAwxCwbgsmsKMCx3",
         "name": "Review Incentive Notes & Additional Information",
         "fieldKey": "contact.review_incentive_notes__additional_information",
@@ -3926,6 +4117,12 @@
         "name": "Primary Forwarding Number",
         "fieldKey": "contact.primary_forwarding_number",
         "dataType": "PHONE"
+      },
+      {
+        "id": "xT3waldKkKGDc8XtvpmS",
+        "name": "Commencement Display",
+        "fieldKey": "contact.commencement_display",
+        "dataType": "TEXT"
       },
       {
         "id": "xXIKVacUVSr6j7hx23V3",
@@ -4087,6 +4284,12 @@
         "id": "zbyT0f64ocWUkS5nXPSu",
         "name": "Do you have a process from intake to completion that you can define for us?",
         "fieldKey": "contact.do_you_have_a_process_from_intake_to_completion_that_you_can_define_for_us",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "zdFN1e2nh1yIQKP2jvAG",
+        "name": "Proposal ID",
+        "fieldKey": "contact.proposal_id",
         "dataType": "TEXT"
       },
       {
