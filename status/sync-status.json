@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:45:54.366Z",
+  "updatedAt": "2026-12-14T15:22:42.265Z",
   "lastRun": {
-    "at": "2026-12-14T14:45:54.366Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
+    "at": "2026-12-14T15:22:42.265Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
     "event": "workflow_dispatch",
     "chained": true
   },
@@ -11,13 +11,13 @@
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-14T14:45:54.366Z",
+  "lastAnySuccessAt": "2026-12-14T15:22:42.265Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
-      "lastSuccessAt": "2026-12-14T14:45:54.366Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
+      "lastSuccessAt": "2026-12-14T15:22:42.265Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -49,11 +49,11 @@
       }
     },
     "lfmp": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
       "lastSuccessAt": "2026-12-14T14:45:54.366Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 3,
@@ -85,9 +85,9 @@
     },
     "hedayati-law-group-p-c": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
-      "lastSuccessAt": "2026-12-14T14:45:54.366Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
+      "lastSuccessAt": "2026-12-14T15:22:42.265Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -120,9 +120,9 @@
     },
     "emery-law-office": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
-      "lastSuccessAt": "2026-12-14T14:45:54.366Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
+      "lastSuccessAt": "2026-12-14T15:22:42.265Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -155,10 +155,10 @@
     },
     "zz-test-2": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
       "lastSuccessAt": "2026-12-13T22:19:10.997Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
-      "failStreak": 34,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
+      "failStreak": 35,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -190,10 +190,10 @@
     },
     "boca-dental": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
       "lastSuccessAt": "2026-12-13T22:19:10.997Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
-      "failStreak": 34,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
+      "failStreak": 35,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -225,10 +225,10 @@
     },
     "dumas-and-sanclemente": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
       "lastSuccessAt": "2026-12-13T22:19:10.997Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
-      "failStreak": 34,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
+      "failStreak": 35,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -260,10 +260,10 @@
     },
     "asghar-law": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
       "lastSuccessAt": "2026-12-13T22:19:10.997Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
-      "failStreak": 34,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
+      "failStreak": 35,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -295,10 +295,10 @@
     },
     "the-law-office-of-polly-tatum": {
       "status": "failed",
-      "lastAttemptAt": "2026-12-14T14:45:54.366Z",
+      "lastAttemptAt": "2026-12-14T15:22:42.265Z",
       "lastSuccessAt": "2026-12-13T22:19:10.997Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
-      "failStreak": 34,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070",
+      "failStreak": 35,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -331,6 +331,74 @@
   },
   "open": [
     {
+      "id": "lfmp:failed",
+      "slug": "lfmp",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-14T15:22:42.265Z",
+      "lastSeen": "2026-12-14T15:22:42.265Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070"
+    },
+    {
+      "id": "zz-test-2:failed",
+      "slug": "zz-test-2",
+      "kind": "failed",
+      "category": "token",
+      "detail": "rejected",
+      "firstSeen": "2026-12-13T22:45:46.328Z",
+      "lastSeen": "2026-12-14T15:22:42.265Z",
+      "count": 35,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070"
+    },
+    {
+      "id": "dumas-and-sanclemente:failed",
+      "slug": "dumas-and-sanclemente",
+      "kind": "failed",
+      "category": "token",
+      "detail": "rejected",
+      "firstSeen": "2026-12-13T22:45:46.328Z",
+      "lastSeen": "2026-12-14T15:22:42.265Z",
+      "count": 35,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070"
+    },
+    {
+      "id": "boca-dental:failed",
+      "slug": "boca-dental",
+      "kind": "failed",
+      "category": "token",
+      "detail": "rejected",
+      "firstSeen": "2026-12-13T22:45:46.328Z",
+      "lastSeen": "2026-12-14T15:22:42.265Z",
+      "count": 35,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070"
+    },
+    {
+      "id": "asghar-law:failed",
+      "slug": "asghar-law",
+      "kind": "failed",
+      "category": "token",
+      "detail": "rejected",
+      "firstSeen": "2026-12-13T22:45:46.328Z",
+      "lastSeen": "2026-12-14T15:22:42.265Z",
+      "count": 35,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070"
+    },
+    {
+      "id": "the-law-office-of-polly-tatum:failed",
+      "slug": "the-law-office-of-polly-tatum",
+      "kind": "failed",
+      "category": "token",
+      "detail": "rejected",
+      "firstSeen": "2026-12-13T22:45:46.328Z",
+      "lastSeen": "2026-12-14T15:22:42.265Z",
+      "count": 35,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070"
+    }
+  ],
+  "resolved": [
+    {
       "id": "lfmp:unmapped",
       "slug": "lfmp",
       "kind": "unmapped",
@@ -340,65 +408,10 @@
       "firstSeen": "2026-12-11T20:47:23.161Z",
       "lastSeen": "2026-12-14T14:45:54.366Z",
       "count": 137,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595"
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595",
+      "resolvedAt": "2026-12-14T15:22:42.265Z",
+      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49317406070"
     },
-    {
-      "id": "zz-test-2:failed",
-      "slug": "zz-test-2",
-      "kind": "failed",
-      "category": "token",
-      "detail": "rejected",
-      "firstSeen": "2026-12-13T22:45:46.328Z",
-      "lastSeen": "2026-12-14T14:45:54.366Z",
-      "count": 34,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595"
-    },
-    {
-      "id": "dumas-and-sanclemente:failed",
-      "slug": "dumas-and-sanclemente",
-      "kind": "failed",
-      "category": "token",
-      "detail": "rejected",
-      "firstSeen": "2026-12-13T22:45:46.328Z",
-      "lastSeen": "2026-12-14T14:45:54.366Z",
-      "count": 34,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595"
-    },
-    {
-      "id": "boca-dental:failed",
-      "slug": "boca-dental",
-      "kind": "failed",
-      "category": "token",
-      "detail": "rejected",
-      "firstSeen": "2026-12-13T22:45:46.328Z",
-      "lastSeen": "2026-12-14T14:45:54.366Z",
-      "count": 34,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595"
-    },
-    {
-      "id": "asghar-law:failed",
-      "slug": "asghar-law",
-      "kind": "failed",
-      "category": "token",
-      "detail": "rejected",
-      "firstSeen": "2026-12-13T22:45:46.328Z",
-      "lastSeen": "2026-12-14T14:45:54.366Z",
-      "count": 34,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595"
-    },
-    {
-      "id": "the-law-office-of-polly-tatum:failed",
-      "slug": "the-law-office-of-polly-tatum",
-      "kind": "failed",
-      "category": "token",
-      "detail": "rejected",
-      "firstSeen": "2026-12-13T22:45:46.328Z",
-      "lastSeen": "2026-12-14T14:45:54.366Z",
-      "count": 34,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49311058595"
-    }
-  ],
-  "resolved": [
     {
       "id": "boca-dental:unmapped",
       "slug": "boca-dental",
@@ -990,19 +1003,6 @@
       "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/46766630776",
       "resolvedAt": "2026-12-01T23:45:29.815Z",
       "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/46771464516"
-    },
-    {
-      "id": "lfmp:failed",
-      "slug": "lfmp",
-      "kind": "failed",
-      "category": "unknown",
-      "detail": "no-result",
-      "firstSeen": "2026-12-01T20:22:48.413Z",
-      "lastSeen": "2026-12-01T22:22:45.588Z",
-      "count": 5,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/46756278644",
-      "resolvedAt": "2026-12-01T22:51:19.281Z",
-      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/46761607357"
     }
   ]
 }
