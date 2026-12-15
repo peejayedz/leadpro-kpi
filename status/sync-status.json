@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T01:13:12.578Z",
+  "updatedAt": "2026-12-15T01:29:58.252Z",
   "lastRun": {
-    "at": "2026-12-15T01:13:12.578Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49435341090",
+    "at": "2026-12-15T01:29:58.252Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49438628928",
     "event": "workflow_dispatch",
-    "chained": true
+    "chained": false
   },
   "syncChain": {
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-15T01:13:12.578Z",
+  "lastAnySuccessAt": "2026-12-15T01:29:58.252Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
@@ -402,6 +402,41 @@
           "bulk": 0,
           "notLeadType": 0,
           "noInboundSignal": 1
+        }
+      }
+    },
+    "pardy-and-rodriguez-p-a": {
+      "status": "ok",
+      "lastAttemptAt": "2026-12-15T01:29:58.252Z",
+      "lastSuccessAt": "2026-12-15T01:29:58.252Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49438628928",
+      "failStreak": 0,
+      "notInPipeline": {
+        "last30": {
+          "form": 0,
+          "survey": 0,
+          "chat": 0,
+          "booking": 0,
+          "call": 0,
+          "sms": 0,
+          "email": 0,
+          "other": 0,
+          "bulk": 0,
+          "notLeadType": 0,
+          "noInboundSignal": 0
+        },
+        "last90": {
+          "form": 0,
+          "survey": 0,
+          "chat": 0,
+          "booking": 0,
+          "call": 0,
+          "sms": 0,
+          "email": 0,
+          "other": 0,
+          "bulk": 0,
+          "notLeadType": 0,
+          "noInboundSignal": 0
         }
       }
     }
