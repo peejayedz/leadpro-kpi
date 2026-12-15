@@ -12,17 +12,40 @@
   "minSample": 5,
   "_pipelinesNote": "Pipeline names to include. Empty = every pipeline. firms/<slug>/discovery.json lists every pipeline and stage name.",
   "pipelines": [
-    "Marketing Pipeline"
+    "Marketing Pipeline",
+    "Lead Stages"
   ],
   "_stagesNote": "Stage names for each funnel step; must match GHL exactly (case does not matter). A later step counts as every earlier step, so list only the stages that first prove each step. Filled in by the admin page's mapping panel.",
   "stages": {
-    "contacted": [],
-    "qualified": [],
-    "consultBooked": [],
-    "consultHeld": [],
-    "agreementSent": [],
-    "signed": [],
-    "noShow": []
+    "contacted": [
+      "Stage 3: Lead Contacted?"
+    ],
+    "qualified": [
+      "Hot Lead",
+      "Stage 4: Lead Qualified?"
+    ],
+    "consultBooked": [
+      "New Booking",
+      "Stage 5: Booked Consultation"
+    ],
+    "consultHeld": [
+      "Visit Attended",
+      "Stage 6: Consultation Showed - Agreement Sent",
+      "Stage 7: Consultation Showed - Lead Rejected",
+      "Stage 8: Consultation Showed - Lead Referred",
+      "Stage 9: Consultation Showed - Lead Thinking"
+    ],
+    "agreementSent": [
+      "Stage 6: Consultation Showed - Agreement Sent"
+    ],
+    "signed": [
+      "Sale",
+      "Left a Review",
+      "Stage 11: Agreement Signed"
+    ],
+    "noShow": [
+      "Stage 10: Consultation No Show"
+    ]
   },
   "tags": {
     "contacted": [
@@ -47,7 +70,11 @@
   "_turnedAwayNote": "Why leads were turned away: a tag starting with tagPrefix (e.g. 'turned away: wrong practice area'), else the GHL lost reason, else the stage name if it's listed in stages.",
   "turnedAway": {
     "tagPrefix": "turned away:",
-    "stages": [],
+    "stages": [
+      "Stage 7: Consultation Showed - Lead Rejected",
+      "Stage 8: Consultation Showed - Lead Referred",
+      "Stage 12: Referred Lead Accepted?"
+    ],
     "reasonLabels": {}
   },
   "_bookingNote": "A consult = an appointment on a calendar whose name contains one of these words. Empty list = every calendar counts.",
@@ -68,12 +95,12 @@
     {
       "id": "mmmRZ7O3YOZyERBL31yj",
       "name": "Marketing Pipeline"
+    },
+    {
+      "id": "emvDDbleo4cgTxgAv8tV",
+      "name": "Lead Stages"
     }
   ],
-  "mappingReview": {
-    "reason": "unknown-snapshot",
-    "at": "2026-12-15T02:04:02.246Z"
-  },
   "menuLink": {
     "status": "created",
     "at": "2026-12-15T02:08:50.956Z",
@@ -84,5 +111,6 @@
       "by": "PJ",
       "at": "2026-12-15T02:11:20.767Z"
     }
-  }
+  },
+  "mappingSavedAt": "2026-12-15T19:03:33.873Z"
 }
