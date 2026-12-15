@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-15T02:03:44.593Z",
+  "slug": "sralla-family-law-pllc",
+  "locationId": "xCWUvblP0fzwtFF4YV01",
+  "locationName": "Sralla Family Law, PLLC",
+  "scopes": {
+    "checkedAt": "2026-12-15T02:03:43.426Z",
+    "ok": [
+      "opportunities.readonly",
+      "contacts.readonly",
+      "users.readonly",
+      "locations.readonly",
+      "locations/customFields.readonly",
+      "calendars.readonly",
+      "calendars/events.readonly",
+      "conversations.readonly",
+      "conversations/message.readonly"
+    ],
+    "missing": [],
+    "unchecked": [],
+    "tokenRejected": false
+  },
+  "pipelines": [
+    {
+      "id": "mmmRZ7O3YOZyERBL31yj",
+      "name": "Marketing Pipeline",
+      "stages": [
+        {
+          "id": "c8cb2952-c0d4-4ddc-a356-18912a4693e7",
+          "name": "New Lead",
+          "position": 0
+        },
+        {
+          "id": "8bf5d080-fcbb-40a5-bb47-06cf64eea8da",
+          "name": "Phone Lead",
+          "position": 1
+        },
+        {
+          "id": "568b6cd0-e4e3-4693-af8e-1a65195d31e0",
+          "name": "Hot Lead",
+          "position": 2
+        },
+        {
+          "id": "5aef20cb-7305-4957-bf3a-114cd9b9f173",
+          "name": "New Booking",
+          "position": 3
+        },
+        {
+          "id": "05fd49ad-9bd0-4849-b743-b88da7533ba2",
+          "name": "Visit Attended",
+          "position": 4
+        },
+        {
+          "id": "ed8810dc-9e27-49a0-ae4a-661ba84ca820",
+          "name": "Sale",
+          "position": 5
+        },
+        {
+          "id": "43972d8d-3f59-43af-9507-012e5ffec38e",
+          "name": "Left a Review",
+          "position": 6
+        }
+      ]
+    }
+  ],
+  "calendars": [
+    {
+      "id": "A5AW8AELdLdJkAkxic8a",
+      "name": "Schedule an Appointment",
+      "active": true
+    },
+    {
+      "id": "EbwReXhgTMh0NjTMNHFN",
+      "name": "Adoption & Guardianship",
+      "active": false
+    },
+    {
+      "id": "O5oqRvQAkmckAadOt8K8",
+      "name": "Divorce & Separation",
+      "active": false
+    },
+    {
+      "id": "Zwly8iNPVPnbuqeWe89q",
+      "name": "Child Custody & Visitation",
+      "active": false
+    },
+    {
+      "id": "alCOvyTDT8IbNWU6UVZO",
+      "name": "Family Mediation",
+      "active": false
+    }
+  ],
+  "customFields": {
+    "contact": [
+      {
+        "id": "L13Vc7qdx75CpZ1K58ts",
+        "name": "Background",
+        "fieldKey": "contact.background",
+        "dataType": "LARGE_TEXT"
+      }
+    ],
+    "opportunity": []
+  }
+}
