@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:38:06.966Z",
+  "generatedAt": "2026-12-15T15:07:55.530Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,99 +22,8 @@
     "today": {
       "label": "Today",
       "from": 1797310800000,
-      "to": 1797345486966,
+      "to": 1797347275530,
       "current": {
-        "totalLeads": 1,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Ads Extension Number",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            1,
-            0
-          ]
-        ],
-        "attributedLeads": 1,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            1,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
         "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
@@ -169,6 +78,102 @@
           [
             "New leads",
             2,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      },
+      "previous": {
+        "totalLeads": 4,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "Google Business Profile - West Palm Beach",
+            3,
+            0
+          ],
+          [
+            "Google Ads Extension Number",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            4,
+            0
+          ]
+        ],
+        "attributedLeads": 4,
+        "stageMoved": 0,
+        "attributionPct": 100,
+        "funnel": [
+          [
+            "New leads",
+            4,
             "newLeads",
             null
           ],
@@ -399,9 +404,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797345486966,
+      "to": 1797347275530,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 25,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -432,7 +437,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            17,
+            18,
             0
           ],
           [
@@ -449,17 +454,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            25,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 25,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            25,
             "newLeads",
             null
           ],
@@ -768,10 +773,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796740686966,
-      "to": 1797345486966,
+      "from": 1796742475530,
+      "to": 1797347275530,
       "current": {
-        "totalLeads": 65,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -802,7 +807,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            50,
+            51,
             0
           ],
           [
@@ -824,17 +829,17 @@
         "byChannel": [
           [
             "Third Party",
-            65,
+            66,
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            66,
             "newLeads",
             null
           ],
@@ -958,10 +963,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794753486966,
-      "to": 1797345486966,
+      "from": 1794755275530,
+      "to": 1797347275530,
       "current": {
-        "totalLeads": 65,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -992,7 +997,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            50,
+            51,
             0
           ],
           [
@@ -1014,17 +1019,17 @@
         "byChannel": [
           [
             "Third Party",
-            65,
+            66,
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            66,
             "newLeads",
             null
           ],
@@ -1148,10 +1153,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789569486966,
-      "to": 1797345486966,
+      "from": 1789571275530,
+      "to": 1797347275530,
       "current": {
-        "totalLeads": 65,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1182,7 +1187,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            50,
+            51,
             0
           ],
           [
@@ -1204,17 +1209,17 @@
         "byChannel": [
           [
             "Third Party",
-            65,
+            66,
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            66,
             "newLeads",
             null
           ],
@@ -1339,9 +1344,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797345486966,
+      "to": 1797347275530,
       "current": {
-        "totalLeads": 65,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1372,7 +1377,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            50,
+            51,
             0
           ],
           [
@@ -1394,17 +1399,17 @@
         "byChannel": [
           [
             "Third Party",
-            65,
+            66,
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            66,
             "newLeads",
             null
           ],
@@ -1692,9 +1697,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797345486966,
+      "to": 1797347275530,
       "current": {
-        "totalLeads": 65,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1725,7 +1730,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            50,
+            51,
             0
           ],
           [
@@ -1747,17 +1752,17 @@
         "byChannel": [
           [
             "Third Party",
-            65,
+            66,
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            66,
             "newLeads",
             null
           ],
@@ -2059,7 +2064,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-15T14:38:06.966Z",
+    "checkedAt": "2026-12-15T15:07:55.530Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
