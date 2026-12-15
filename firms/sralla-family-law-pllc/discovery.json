@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T19:02:28.187Z",
+  "generatedAt": "2026-12-15T19:45:22.970Z",
   "slug": "sralla-family-law-pllc",
   "locationId": "xCWUvblP0fzwtFF4YV01",
   "locationName": "Sralla Family Law, PLLC",
   "scopes": {
-    "checkedAt": "2026-12-15T19:02:26.927Z",
+    "checkedAt": "2026-12-15T19:45:20.772Z",
     "ok": [
       "opportunities.readonly",
       "contacts.readonly",
@@ -21,47 +21,6 @@
     "tokenRejected": false
   },
   "pipelines": [
-    {
-      "id": "mmmRZ7O3YOZyERBL31yj",
-      "name": "Marketing Pipeline",
-      "stages": [
-        {
-          "id": "c8cb2952-c0d4-4ddc-a356-18912a4693e7",
-          "name": "New Lead",
-          "position": 0
-        },
-        {
-          "id": "8bf5d080-fcbb-40a5-bb47-06cf64eea8da",
-          "name": "Phone Lead",
-          "position": 1
-        },
-        {
-          "id": "568b6cd0-e4e3-4693-af8e-1a65195d31e0",
-          "name": "Hot Lead",
-          "position": 2
-        },
-        {
-          "id": "5aef20cb-7305-4957-bf3a-114cd9b9f173",
-          "name": "New Booking",
-          "position": 3
-        },
-        {
-          "id": "05fd49ad-9bd0-4849-b743-b88da7533ba2",
-          "name": "Visit Attended",
-          "position": 4
-        },
-        {
-          "id": "ed8810dc-9e27-49a0-ae4a-661ba84ca820",
-          "name": "Sale",
-          "position": 5
-        },
-        {
-          "id": "43972d8d-3f59-43af-9507-012e5ffec38e",
-          "name": "Left a Review",
-          "position": 6
-        }
-      ]
-    },
     {
       "id": "emvDDbleo4cgTxgAv8tV",
       "name": "Lead Stages",
