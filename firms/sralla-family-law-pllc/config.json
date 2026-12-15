@@ -12,7 +12,6 @@
   "minSample": 5,
   "_pipelinesNote": "Pipeline names to include. Empty = every pipeline. firms/<slug>/discovery.json lists every pipeline and stage name.",
   "pipelines": [
-    "Marketing Pipeline",
     "Lead Stages"
   ],
   "_stagesNote": "Stage names for each funnel step; must match GHL exactly (case does not matter). A later step counts as every earlier step, so list only the stages that first prove each step. Filled in by the admin page's mapping panel.",
@@ -21,15 +20,12 @@
       "Stage 3: Lead Contacted?"
     ],
     "qualified": [
-      "Hot Lead",
       "Stage 4: Lead Qualified?"
     ],
     "consultBooked": [
-      "New Booking",
       "Stage 5: Booked Consultation"
     ],
     "consultHeld": [
-      "Visit Attended",
       "Stage 6: Consultation Showed - Agreement Sent",
       "Stage 7: Consultation Showed - Lead Rejected",
       "Stage 8: Consultation Showed - Lead Referred",
@@ -39,8 +35,6 @@
       "Stage 6: Consultation Showed - Agreement Sent"
     ],
     "signed": [
-      "Sale",
-      "Left a Review",
       "Stage 11: Agreement Signed"
     ],
     "noShow": [
@@ -93,10 +87,6 @@
   },
   "pipelineIds": [
     {
-      "id": "mmmRZ7O3YOZyERBL31yj",
-      "name": "Marketing Pipeline"
-    },
-    {
       "id": "emvDDbleo4cgTxgAv8tV",
       "name": "Lead Stages"
     }
@@ -112,5 +102,5 @@
       "at": "2026-12-15T02:11:20.767Z"
     }
   },
-  "mappingSavedAt": "2026-12-15T19:03:33.873Z"
+  "mappingSavedAt": "2026-12-15T19:45:54.376Z"
 }
