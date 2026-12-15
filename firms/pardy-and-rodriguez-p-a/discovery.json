@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-12-15T01:28:39.878Z",
+  "slug": "pardy-and-rodriguez-p-a",
+  "locationId": "Rcti8W8bPycEgaaMEFPF",
+  "locationName": "Pardy & Rodriguez, P.A.",
+  "scopes": {
+    "checkedAt": "2026-12-15T01:28:38.541Z",
+    "ok": [
+      "opportunities.readonly",
+      "contacts.readonly",
+      "users.readonly",
+      "locations.readonly",
+      "locations/customFields.readonly",
+      "calendars.readonly",
+      "calendars/events.readonly",
+      "conversations.readonly",
+      "conversations/message.readonly"
+    ],
+    "missing": [],
+    "unchecked": [],
+    "tokenRejected": false
+  },
+  "pipelines": [
+    {
+      "id": "NrpC9vddx7B2yOvlRXzy",
+      "name": "Lead Stages",
+      "stages": [
+        {
+          "id": "388b80b8-bfb3-485a-a9d4-e37e662d21e5",
+          "name": "Stage 1: Web Lead",
+          "position": 0
+        },
+        {
+          "id": "3db1fd8e-76ac-44b6-969b-cd813d713a6d",
+          "name": "Stage 2: Phone lead",
+          "position": 1
+        },
+        {
+          "id": "7ad98978-5fe1-42a2-a305-11d3192c7c37",
+          "name": "Stage 3: Lead Contacted?",
+          "position": 2
+        },
+        {
+          "id": "878d9905-8869-4339-a2e2-2dab6be6f69e",
+          "name": "Stage 4: Lead Qualified?",
+          "position": 3
+        },
+        {
+          "id": "26b9614e-c201-48d3-8ad8-7345e14d55ff",
+          "name": "Stage 5: Booked Consultation",
+          "position": 4
+        },
+        {
+          "id": "b6815900-e398-4eba-9ab2-09a7a72327c4",
+          "name": "Stage 6: Consultation Showed - Agreement Sent",
+          "position": 5
+        },
+        {
+          "id": "ef1b3262-4104-4887-ad18-2a0c15251c86",
+          "name": "Stage 7: Consultation Showed - Lead Rejected",
+          "position": 6
+        },
+        {
+          "id": "69357cd9-7524-4f4a-a9c7-2c0fd09ad673",
+          "name": "Stage 8: Consultation Showed - Lead Referred",
+          "position": 7
+        },
+        {
+          "id": "c91fa317-4f63-472c-83fa-ac64b1561596",
+          "name": "Stage 9: Consultation Showed - Lead Thinking",
+          "position": 8
+        },
+        {
+          "id": "de5c27e2-2285-4c5b-9044-7cb3672a774d",
+          "name": "Stage 10: Consultation No Show",
+          "position": 9
+        },
+        {
+          "id": "b275c1e8-4135-4697-b855-ea12b87b9f6c",
+          "name": "Stage 11: Agreement Signed",
+          "position": 10
+        },
+        {
+          "id": "fc16f7c2-2ca9-4adb-b73a-57d2210936c8",
+          "name": "Stage 12: Referred Lead Accepted?",
+          "position": 11
+        }
+      ]
+    }
+  ],
+  "calendars": [],
+  "customFields": {
+    "contact": [
+      {
+        "id": "Ccx7ghzIg1921qL5kDuI",
+        "name": "Accident Date",
+        "fieldKey": "contact.accident_date",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "GVwSZ4l5WCAZHSw3YBIJ",
+        "name": "Incident Type",
+        "fieldKey": "contact.incident_type",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "pAuxwglnPgM46nNL0fMI",
+        "name": "PI Intake Stage",
+        "fieldKey": "contact.pi_intake_stage",
+        "dataType": "TEXT"
+      },
+      {
+        "id": "xlIwhDtahQER31OWSDdJ",
+        "name": "Receiving Medical Treatment",
+        "fieldKey": "contact.receiving_medical_treatment",
+        "dataType": "TEXT"
+      }
+    ],
+    "opportunity": []
+  }
+}
