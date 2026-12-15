@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T01:42:24.988Z",
+  "updatedAt": "2026-12-15T02:05:43.107Z",
   "lastRun": {
-    "at": "2026-12-15T01:42:24.988Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49439782056",
+    "at": "2026-12-15T02:05:43.107Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49443622472",
     "event": "workflow_dispatch",
-    "chained": true
+    "chained": false
   },
   "syncChain": {
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-15T01:42:24.988Z",
+  "lastAnySuccessAt": "2026-12-15T02:05:43.107Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
@@ -410,6 +410,41 @@
       "lastAttemptAt": "2026-12-15T01:42:24.988Z",
       "lastSuccessAt": "2026-12-15T01:42:24.988Z",
       "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49439782056",
+      "failStreak": 0,
+      "notInPipeline": {
+        "last30": {
+          "form": 0,
+          "survey": 0,
+          "chat": 0,
+          "booking": 0,
+          "call": 0,
+          "sms": 0,
+          "email": 0,
+          "other": 0,
+          "bulk": 0,
+          "notLeadType": 0,
+          "noInboundSignal": 0
+        },
+        "last90": {
+          "form": 0,
+          "survey": 0,
+          "chat": 0,
+          "booking": 0,
+          "call": 0,
+          "sms": 0,
+          "email": 0,
+          "other": 0,
+          "bulk": 0,
+          "notLeadType": 0,
+          "noInboundSignal": 0
+        }
+      }
+    },
+    "sralla-family-law-pllc": {
+      "status": "ok",
+      "lastAttemptAt": "2026-12-15T02:05:43.107Z",
+      "lastSuccessAt": "2026-12-15T02:05:43.107Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49443622472",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
