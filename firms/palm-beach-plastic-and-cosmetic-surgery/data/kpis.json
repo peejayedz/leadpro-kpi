@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:38:27.175Z",
+  "generatedAt": "2026-12-16T10:09:02.024Z",
   "location": "Palm Beach Plastic and Cosmetic Surgery",
   "targets": {
     "leadToSignedPct": 8,
@@ -42,7 +42,7 @@
     "today": {
       "label": "Today",
       "from": 1797397200000,
-      "to": 1797413907175,
+      "to": 1797415742024,
       "current": {
         "totalLeads": 0,
         "enquiries": 0,
@@ -60,8 +60,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 0,
-        "enquiries": 0,
+        "totalLeads": 1,
+        "enquiries": 1,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -72,7 +72,7 @@
         "showRatePct": null,
         "noShows": null,
         "noShowPct": null,
-        "yesPct": null,
+        "yesPct": 0,
         "stageMoved": 0
       }
     },
@@ -116,7 +116,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797413907175,
+      "to": 1797415742024,
       "current": {
         "totalLeads": 12,
         "enquiries": 12,
@@ -189,8 +189,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796809107175,
-      "to": 1797413907175,
+      "from": 1796810942024,
+      "to": 1797415742024,
       "current": {
         "totalLeads": 35,
         "enquiries": 35,
@@ -226,8 +226,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794821907175,
-      "to": 1797413907175,
+      "from": 1794823742024,
+      "to": 1797415742024,
       "current": {
         "totalLeads": 152,
         "enquiries": 152,
@@ -263,8 +263,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789637907175,
-      "to": 1797413907175,
+      "from": 1789639742024,
+      "to": 1797415742024,
       "current": {
         "totalLeads": 353,
         "enquiries": 353,
@@ -301,7 +301,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797413907175,
+      "to": 1797415742024,
       "current": {
         "totalLeads": 69,
         "enquiries": 69,
@@ -375,7 +375,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797413907175,
+      "to": 1797415742024,
       "current": {
         "totalLeads": 345,
         "enquiries": 345,
@@ -451,7 +451,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-16T09:38:27.175Z",
+    "checkedAt": "2026-12-16T10:09:02.024Z",
     "holds": 0,
     "heldSince": null,
     "incomplete": false
