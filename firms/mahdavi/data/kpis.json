@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:07:35.405Z",
+  "generatedAt": "2026-12-16T15:37:32.651Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1797400800000,
-      "to": 1797433655405,
+      "to": 1797435452651,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "mahdavilawfirm.com / referral",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -344,9 +356,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797228000000,
-      "to": 1797433655405,
+      "to": 1797435452651,
       "current": {
-        "totalLeads": 16,
+        "totalLeads": 17,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -386,6 +398,11 @@
             0
           ],
           [
+            "mahdavilawfirm.com / referral",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -399,17 +416,17 @@
         "byChannel": [
           [
             "Third Party",
-            16,
+            17,
             0
           ]
         ],
-        "attributedLeads": 16,
+        "attributedLeads": 17,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            16,
+            17,
             "newLeads",
             null
           ],
@@ -749,10 +766,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796828855405,
-      "to": 1797433655405,
+      "from": 1796830652651,
+      "to": 1797435452651,
       "current": {
-        "totalLeads": 44,
+        "totalLeads": 45,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -807,6 +824,11 @@
             0
           ],
           [
+            "mahdavilawfirm.com / referral",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -820,17 +842,17 @@
         "byChannel": [
           [
             "Third Party",
-            44,
+            45,
             0
           ]
         ],
-        "attributedLeads": 44,
+        "attributedLeads": 45,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            44,
+            45,
             "newLeads",
             null
           ],
@@ -861,7 +883,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 43,
+        "totalLeads": 42,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -897,7 +919,7 @@
           ],
           [
             "Website Number Pool - Houston",
-            10,
+            9,
             0
           ],
           [
@@ -924,17 +946,17 @@
         "byChannel": [
           [
             "Third Party",
-            43,
+            42,
             0
           ]
         ],
-        "attributedLeads": 43,
+        "attributedLeads": 42,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            43,
+            42,
             "newLeads",
             null
           ],
@@ -967,10 +989,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794841655405,
-      "to": 1797433655405,
+      "from": 1794843452651,
+      "to": 1797435452651,
       "current": {
-        "totalLeads": 224,
+        "totalLeads": 225,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1035,6 +1057,11 @@
             0
           ],
           [
+            "mahdavilawfirm.com / referral",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -1048,7 +1075,7 @@
         "byChannel": [
           [
             "Third Party",
-            223,
+            224,
             0
           ],
           [
@@ -1057,13 +1084,13 @@
             0
           ]
         ],
-        "attributedLeads": 224,
+        "attributedLeads": 225,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            224,
+            225,
             "newLeads",
             null
           ],
@@ -1094,7 +1121,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 71,
+        "totalLeads": 70,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1135,7 +1162,7 @@
           ],
           [
             "Chat",
-            9,
+            8,
             0
           ],
           [
@@ -1166,13 +1193,13 @@
             0
           ],
           [
-            "Other referral",
+            "Meta Ads",
             3,
             0
           ],
           [
-            "Meta Ads",
-            3,
+            "Other referral",
+            2,
             0
           ],
           [
@@ -1181,13 +1208,13 @@
             0
           ]
         ],
-        "attributedLeads": 71,
+        "attributedLeads": 70,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            71,
+            70,
             "newLeads",
             null
           ],
@@ -1220,10 +1247,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789657655405,
-      "to": 1797433655405,
+      "from": 1789659452651,
+      "to": 1797435452651,
       "current": {
-        "totalLeads": 296,
+        "totalLeads": 297,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1293,6 +1320,11 @@
             0
           ],
           [
+            "mahdavilawfirm.com / referral",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -1301,7 +1333,7 @@
         "byChannel": [
           [
             "Third Party",
-            284,
+            285,
             0
           ],
           [
@@ -1325,13 +1357,13 @@
             0
           ]
         ],
-        "attributedLeads": 296,
+        "attributedLeads": 297,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            296,
+            297,
             "newLeads",
             null
           ],
@@ -1459,9 +1491,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1797433655405,
+      "to": 1797435452651,
       "current": {
-        "totalLeads": 102,
+        "totalLeads": 103,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1521,6 +1553,11 @@
             0
           ],
           [
+            "mahdavilawfirm.com / referral",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -1529,17 +1566,17 @@
         "byChannel": [
           [
             "Third Party",
-            102,
+            103,
             0
           ]
         ],
-        "attributedLeads": 102,
+        "attributedLeads": 103,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            102,
+            103,
             "newLeads",
             null
           ],
@@ -1915,9 +1952,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1797433655405,
+      "to": 1797435452651,
       "current": {
-        "totalLeads": 295,
+        "totalLeads": 296,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1987,6 +2024,11 @@
             0
           ],
           [
+            "mahdavilawfirm.com / referral",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -1995,7 +2037,7 @@
         "byChannel": [
           [
             "Third Party",
-            284,
+            285,
             0
           ],
           [
@@ -2019,13 +2061,13 @@
             0
           ]
         ],
-        "attributedLeads": 295,
+        "attributedLeads": 296,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            295,
+            296,
             "newLeads",
             null
           ],
@@ -2350,7 +2392,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-16T15:07:35.405Z",
+    "checkedAt": "2026-12-16T15:37:32.651Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
