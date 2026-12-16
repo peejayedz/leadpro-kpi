@@ -78,7 +78,8 @@ test('Workflows keep the guardrails', async () => {
   const sync = await readFile(join(ROOT, '.github/workflows/sync.yml'), 'utf8');
   const chain = await readFile(join(ROOT, '.github/workflows/sync-chain.yml'), 'utf8');
   ok(/cron: "7,37 \* \* \* \*"/.test(sync), 'backup cron 7,37');
-  ok(/concurrency:\s*\n\s*group: sync\s*\n\s*cancel-in-progress: false/.test(sync), 'syncs never run twice at once');
+  ok(/concurrency:\s*\n\s*group: sync\s*\n\s*queue: max\n/.test(sync) && !/cancel-in-progress/.test(sync), 'one sync at a time; waiting ones queue instead of cancelling each other');
+  ok(/continue-on-error: \$\{\{ matrix\.firm\.soft \}\}/.test(sync) && /timeout-minutes: \$\{\{ matrix\.firm\.timeout \}\}/.test(sync), 'per-firm limit; only a soft firm may fail quietly');
   const cond = sync.match(/\n  chain:[\s\S]*?\n    if: (.*)/)?.[1] || '';
   ok(/github\.event_name == 'schedule'/.test(cond) && /inputs\.chain == 'yes'/.test(cond) && /vars\.SYNC_CHAIN != 'off'/.test(cond) && !/workflow_dispatch/.test(cond), 'only scheduled and chained runs chain, and SYNC_CHAIN=off stops it');
   ok(/needs: commit/.test(sync.split('\n  chain:')[1] || ''), 'chains after the commit');

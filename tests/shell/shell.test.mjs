@@ -733,8 +733,14 @@ window.played = shell.greeting; window.S = S;</script></body></html>`;
       await page.evaluate(() => localStorage.setItem('lfmp-greet-day', '2000-01-01'));
       await page.goto(`${base}/?n=0`); await page.waitForSelector('[data-lv-greet].play'); await wait(900);
       assert.match(await page.locator('[data-lv-greet] [data-k="clients"]').innerText(), /All clear/i, '0 = All clear');
-      const t0 = Date.now(); await page.mouse.click(w / 2, h / 2);
-      await page.waitForSelector('[data-lv-greet]', { state: 'detached', timeout: 1500 }); assert.ok(Date.now() - t0 < 1000, 'skip is quick');
+      // measured inside the page: it starts to lift away in the same moment as the press, and is gone well before it would have
+      // ended by itself (~3.75 s). Its 0.42 s timer can take over a second when the whole suite runs at once.
+      await page.evaluate(() => { const t = {}; window.__skip = t; addEventListener('pointerdown', () => { t.a ??= performance.now(); setTimeout(() => { t.out = !!document.querySelector('[data-lv-greet].out') || !document.querySelector('[data-lv-greet]'); }); }, true);
+        new MutationObserver(() => { if (t.a && !document.querySelector('[data-lv-greet]')) t.b ??= performance.now(); }).observe(document.body, { childList: true, subtree: true }); });
+      await page.mouse.click(w / 2, h / 2);
+      await page.waitForSelector('[data-lv-greet]', { state: 'detached', timeout: 10000 });
+      const skip = await page.evaluate(() => ({ out: window.__skip.out, took: window.__skip.b - window.__skip.a }));
+      assert.equal(skip.out, true, 'lifts away at once'); assert.ok(skip.took < 2500, `skip is quick (${skip.took} ms)`);
       assert.deepEqual(await page.evaluate(() => log.splice(0)), [], 'the skip click did not press anything');
       await page.click('#under'); assert.deepEqual(await page.evaluate(() => log.splice(0)), ['under']);
       // a key skips it too; a late count (> ~1 s) with nothing remembered is left out (never waits, no spinner)
@@ -1034,6 +1040,19 @@ test('jobs: kept on this browser (shared by the three tools), newest 30 for 7 da
   S.markJobsBellSeen(store, now + 1); assert.equal(S.newJobResults(store), 0, 'opening the bell clears its count');
   assert.equal(S.agoText(4 * 60000), '4 min ago'); assert.equal(S.agoText(20000), 'just now'); assert.equal(S.agoText(3 * 3600e3), '3 hours ago');
 });
+test('jobs after a reload: a sync replaced by a newer one = a grey "Cancelled · a newer sync replaced it", no popup, no badge; a sync stopped while running is still "Didn\'t work"', async () => {
+  const kept = globalThis.localStorage, mem = new Map(); Object.defineProperty(globalThis, 'localStorage', { configurable: true, writable: true, value: { getItem: k => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, String(v)), removeItem: k => mem.delete(k) } });
+  try {
+    const now = Date.now(), at = ms => new Date(now - ms).toISOString(), job = { id: 'a', tool: 'kpi', kind: 'sync', what: 'Sync now', status: 'running', startedAt: now - 60000, check: { repo: 'o/r', workflow: 'sync.yml', title: 'Sync x', since: now - 60000 } };
+    const gh = jobs => async (m, p) => ({ ok: true, json: async () => (/\/jobs$/.test(p) ? { jobs } : { workflow_runs: [{ id: 2, display_title: 'Sync all firms (chain)', status: 'in_progress', created_at: at(30000) }, { id: 1, display_title: 'Sync x', status: 'completed', conclusion: 'cancelled', created_at: at(58000), updated_at: at(29000) }] }) });
+    S.writeJobs([job]); await S.resumeJobs({ gh: gh([]) });
+    let [j] = S.readJobs(); assert.equal(j.status, 'cancelled'); assert.equal(S.jobLineOf(j), 'Cancelled · a newer sync replaced it');
+    assert.equal(S.unseenJobs().length, 0, 'no popup'); assert.equal(S.newJobResults(), 0, 'no badge'); assert.match(S.jobsListHtml(S.readJobs()), /lv-jobs-d off/);
+    S.writeJobs([job]); await S.resumeJobs({ gh: gh([{ conclusion: 'success' }, { conclusion: 'cancelled' }]) });
+    [j] = S.readJobs(); assert.equal(j.status, 'failed', 'it was running: a real stop');
+  } finally { Object.defineProperty(globalThis, 'localStorage', { configurable: true, writable: true, value: kept }); }
+});
+
 test('jobs: CSS = the previews (bar 4px gold on the track, rider above it, popup centred over a dimmed page); reduced motion: no animation', () => {
   assert.match(CSS, /\.lv-job-bar\{position:absolute;left:0;right:0;bottom:0;height:4px;background:var\(--soft\)/);
   assert.match(CSS, /\.lv-job-bar i\{[^}]*background:var\(--gold\)/);

@@ -47,15 +47,16 @@ const old = (id, n, now = Date.now()) => ({ id, contactId: 'c1', direction: 'inb
 
 // Export handler: pages of `pageSize`, cursor = page number. behave(channel, pull, page, items)
 // may return { items } (a different page body), { status, message } (an error) or nothing.
-function exporter(msgs, behave = () => null, pageSize = 100) {
-  const pulls = {}, hits = [];
+function exporter(msgs, behave = () => null) {
+  const pulls = {}, hits = [], asked = [];
   const fn = q => {
     const ch = q.channel;
     if (['FB', 'IG', 'GMB', 'Live_Chat'].includes(ch)) { hits.push(`${ch}`); return { status: 400, body: { message: 'Invalid channel' } }; }
     if (!q.cursor) pulls[ch] = (pulls[ch] || 0) + 1;
-    const page = Number(q.cursor || 0), pull = pulls[ch];
+    const page = Number(q.cursor || 0), pull = pulls[ch], pageSize = Number(q.limit) || 100;
+    asked.push({ ch, page, limit: pageSize, from: q.startDate || null });
     hits.push(`${ch}#${pull}p${page}`);
-    const all = msgs[ch] || [];
+    const all = (msgs[ch] || []).filter(m => !q.startDate || Date.parse(m.dateAdded) >= Date.parse(q.startDate));
     let items = all.slice(page * pageSize, (page + 1) * pageSize);
     let next = (page + 1) * pageSize < all.length ? String(page + 1) : null;
     const b = behave(ch, pull, page, items, all);
@@ -64,7 +65,7 @@ function exporter(msgs, behave = () => null, pageSize = 100) {
     if (b && 'next' in b) next = b.next;
     return { body: { messages: items, nextCursor: next } };
   };
-  fn.hits = hits; fn.pulls = pulls;
+  fn.hits = hits; fn.pulls = pulls; fn.asked = asked;
   return fn;
 }
 
@@ -78,12 +79,12 @@ async function makeRepo() {
   await cp(join(ROOT, 'firms/mahdavi/config.json'), join(tmp, 'firms/fx/config.json'));
   return tmp;
 }
-async function sync(tmp, handler, { pass = '' } = {}) {
+async function sync(tmp, handler, { pass = '', env = {} } = {}) {
   const mock = await startMockGhl(discovery, 0, { exportHandler: handler });
   let stdout = '', stderr = '', code = 0;
   try {
     ({ stdout, stderr } = await run(process.execPath, [join(tmp, 'scripts/sync.mjs'), 'fx'], {
-      env: { PATH: process.env.PATH, GHL_API_BASE: mock.url, GHL_TOKEN: 'mock', DASHBOARD_PASSPHRASE: pass, GHL_BACKOFF_MS: '5' } }));
+      env: { PATH: process.env.PATH, GHL_API_BASE: mock.url, GHL_TOKEN: 'mock', DASHBOARD_PASSPHRASE: pass, GHL_BACKOFF_MS: '5', ...env } }));
   } catch (e) { code = e.code || 1; stdout = e.stdout || ''; stderr = e.stderr || e.message; }
   finally { await mock.close(); }
   const kpis = await readJSON(join(tmp, 'firms/fx/data/kpis.json')).catch(() => null);
@@ -248,6 +249,71 @@ test('An error past the window edge is not "incomplete"', async tmp => {
     ...Array.from({ length: 50 }, (_, i) => old(`w${i}`, i)), ...Array.from({ length: 100 }, (_, i) => old(`y${i}`, i))];
   const r = await sync(tmp, exporter(w, (ch, pull, page) => (ch === 'Email' && page === 1 ? { status: 500 } : null)));
   eq([r.kpis.sync.channels.Email, r.kpis.sync.counts.Email], ['complete', 50], 'complete');
+});
+
+// ---------- v1.49.0: a very big channel is read in full once a day, recent messages only in between ----------
+// 2,400 campaign emails out (one every 2 hours back in time), a reply on every 40th, like LFMP's Email channel.
+function bigWorld(now = Date.now(), n = 2400) {
+  const w = world(now);
+  w.Email = Array.from({ length: n }, (_, i) => ({ id: `b${i}`, contactId: `c${(i % 10) + 1}`, direction: i % 40 === 0 ? 'inbound' : 'outbound', status: 'sent', dateAdded: new Date(now - i * 2 * 36e5 - MIN).toISOString(), body: 'secret' }));
+  return w;
+}
+const emailAsks = h => h.asked.filter(a => a.ch === 'Email');
+async function ageState(tmp, change) {   // pretend time passed since the last reads
+  const { encryptJSON } = await import('../../scripts/kpi-core.mjs');
+  const d = await details(tmp, PASS); change(d.messageLog.pulls.Email);
+  await writeFile(join(tmp, 'firms/fx/data/details.enc.json'), JSON.stringify(await encryptJSON(d, PASS)));
+}
+const ago = ms => new Date(Date.now() - ms).toISOString();
+
+test('Big channel: first sync reads everything, later syncs only the recent days, same numbers', async tmp => {
+  const w = bigWorld(), h1 = exporter(w), h2 = exporter(w), h3 = exporter(w);
+  const a = await sync(tmp, h1, { pass: PASS });
+  eq(a.kpis.sync.counts.Email, 60, 'replies, full'); eq([emailAsks(h1)[0].limit, emailAsks(h1).at(-1).limit, emailAsks(h1).some(x => x.from)], [100, 500, false], 'full: 100 a page, then 500, no start date');
+  const b = await sync(tmp, h2, { pass: PASS });
+  const asks = emailAsks(h2); eq([asks.length, asks.every(x => x.from), asks.every(x => x.page === 0)], [2, true, true], 'recent: one page per pull, from a start date');
+  eq(Math.round((Date.now() - Date.parse(asks[0].from)) / 36e5), 48, 'overlap in hours');
+  eq(b.kpis.sync.counts, a.kpis.sync.counts, 'counts'); eq(b.kpis.sync.channels, a.kpis.sync.channels, 'channel states'); const numbers = k => Object.fromEntries(Object.entries(k.periods).map(([n, v]) => [n, [v.current, v.previous]]));   // without from/to (the clock)
+  eq(numbers(b.kpis), numbers(a.kpis), 'every number of every period');
+  await sync(tmp, h3, { pass: PASS }); const d = await details(tmp, PASS); eq(d.messageLog.items.filter(e => e.channel === 'Email').length, 60, 'log');
+  eq(Object.keys(d.messageLog.pulls), ['Email'], 'only the big channel keeps a state'); eq(Object.keys(d.messageLog.pulls.Email).sort(), ['fullAt', 'size', 'through', 'triedAt'], 'state fields');
+});
+test('Big channel: a new reply is picked up by a recent-only read', async tmp => {
+  const w = bigWorld(); await sync(tmp, exporter(w), { pass: PASS });
+  w.Email.unshift({ id: 'new1', contactId: 'c3', direction: 'inbound', status: 'sent', dateAdded: new Date().toISOString() });
+  eq((await sync(tmp, exporter(w), { pass: PASS })).kpis.sync.counts.Email, 61, 'one more reply');
+});
+test('Big channel: full again after 24 hours, with bigger pages; not before', async tmp => {
+  const w = bigWorld(); await sync(tmp, exporter(w), { pass: PASS });
+  await ageState(tmp, s => { s.fullAt = ago(23 * 36e5); s.triedAt = s.fullAt; }); const h = exporter(w); await sync(tmp, h, { pass: PASS }); ok(emailAsks(h).every(x => x.from), '23 h: recent only');
+  await ageState(tmp, s => { s.fullAt = ago(24.1 * 36e5); s.triedAt = s.fullAt; }); const h2 = exporter(w); const r = await sync(tmp, h2, { pass: PASS });
+  ok(emailAsks(h2).every(x => !x.from && x.limit === 500), '24 h: full, 500 a page'); eq(r.kpis.sync.counts.Email, 60, 'replies');
+  ok(Date.now() - Date.parse((await details(tmp, PASS)).messageLog.pulls.Email.fullAt) < 60e3, 'the day starts over');
+});
+test('Big channel: a full read that breaks off keeps the numbers and is not retried on the very next sync', async tmp => {
+  const w = bigWorld(); const a = await sync(tmp, exporter(w), { pass: PASS });
+  await ageState(tmp, s => { s.fullAt = ago(25 * 36e5); s.triedAt = s.fullAt; });
+  const r = await sync(tmp, exporter(w, (ch, pull, page) => (ch === 'Email' && page === 1 ? { status: 500 } : null)), { pass: PASS });
+  eq([r.kpis.sync.channels.Email, r.kpis.sync.counts.Email], ['incomplete', a.kpis.sync.counts.Email], 'carried');
+  const h = exporter(w); await sync(tmp, h, { pass: PASS }); ok(emailAsks(h).every(x => x.from), 'next sync: recent only');
+  await ageState(tmp, s => { s.triedAt = ago(3.1 * 36e5); }); const h2 = exporter(w); await sync(tmp, h2, { pass: PASS }); ok(emailAsks(h2).every(x => !x.from), '3 hours later: full again');
+});
+test('Big channel after a long gap: the recent read starts 2 days before the last good one', async tmp => {
+  const w = bigWorld(); await sync(tmp, exporter(w), { pass: PASS }); await ageState(tmp, s => { s.through = ago(20 * 36e5); });
+  const h = exporter(w); await sync(tmp, h, { pass: PASS }); eq(Math.round((Date.now() - Date.parse(emailAsks(h)[0].from)) / 36e5), 68, 'hours back');
+});
+test('Big channel without a readable previous file: always a full read', async tmp => {
+  const w = bigWorld(); await sync(tmp, exporter(w), { pass: PASS }); const h = exporter(w); const r = await sync(tmp, h, { pass: 'another one' });
+  ok(emailAsks(h).every(x => !x.from), 'full'); eq(r.kpis.sync.counts.Email, 60, 'replies');
+});
+test('Small channels (every client firm): requests and saved file are exactly as before', async tmp => {
+  const w = world(), h = exporter(w); await sync(tmp, exporter(w), { pass: PASS }); await sync(tmp, h, { pass: PASS });
+  ok(h.asked.every(a => a.limit === 100 && !a.from), '100 a page, no start date'); eq(Object.keys((await details(tmp, PASS)).messageLog), ['items'], 'no extra state');
+});
+test('A sync that runs past its limit stops itself, says so, and publishes nothing', async tmp => {
+  const slow = async () => { await new Promise(r => setTimeout(r, 1500)); return { body: { messages: [] } }; };
+  const r = await sync(tmp, slow, { env: { SYNC_DEADLINE_MIN: '0.01', SYNC_RESULT_FILE: join(tmp, 'res.json') } });
+  eq(r.code, 1, 'exit code'); eq(r.kpis, null, 'nothing written'); const x = await readJSON(join(tmp, 'res.json')); eq([x.ok, x.category, x.detail], [false, 'unknown', 'timeout'], 'result');
 });
 
 // ---------- run ----------

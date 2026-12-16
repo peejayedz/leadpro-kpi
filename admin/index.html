@@ -330,9 +330,14 @@ const errText = e => String(e?.message || e || 'Something went wrong.').replace(
 // One long job: the working bar (cyclist) in [data-lv-jobhost=host] and the Done / Didn't work popup (shared shell 2.5.0).
 const kpiJob = o => startJob({ tool: 'kpi', ...o, check: o.check ? { repo: `${OWNER}/${REPO}`, ...o.check } : undefined });
 const leads90 = k => k?.periods?.last90?.current?.totalLeads ?? k?.periods?.last90?.current?.people ?? null;
-async function follow({ workflow, title, t0, check, limitMs, say, label, stop = () => false }) {
-  let run = null, startedAt = null;
-  const hardStop = t0 + Math.max(limitMs, 10 * 60e3);
+// v1.49.0: syncs run one at a time and wait their turn (sync.yml, queue: max). While ours waits: "Queued · another sync is
+// running", and the time limit only starts when it starts. A waiting run that GitHub replaced with a newer one is not a failure.
+const QUEUED = 'Queued · another sync is running', REPLACED = 'Cancelled · a newer sync replaced it', QUEUE_MAX_MS = 60 * 60e3;
+const syncLimit = slug => (slug === 'lfmp' ? 30 : 15) * 60e3;   // the same limits as scripts/plan-matrix.mjs
+const syncRuns = async () => (await gh('GET', `${R}/actions/workflows/sync.yml/runs?per_page=20`)).workflow_runs || [];
+async function follow({ workflow, title, t0, check, limitMs, say, label, stop = () => false, onQueue = () => {} }) {
+  let run = null, startedAt = null, queued = false;
+  const isSync = workflow === 'sync.yml', hardStop = t0 + (isSync ? QUEUE_MAX_MS + limitMs : Math.max(limitMs, 10 * 60e3));
   for (;;) {
     if (stop()) throw new Error('Stopped because you left this page.');
     await sleep(4000);
@@ -344,13 +349,19 @@ async function follow({ workflow, title, t0, check, limitMs, say, label, stop = 
     const state = !run ? 'starting' : run.status === 'completed' ? run.conclusion : run.status;
     if (run && run.status === 'in_progress' && !startedAt) startedAt = Date.now();
     void state;   // v1.31.0: never shown (no raw "in_progress" / "queued"); the working bar shows the progress
-    say(`${esc(label)}…${link}`);
+    if (isSync && run && !startedAt) {
+      const waits = run.status !== 'completed' && (await syncRuns().catch(() => [])).some(x => x.id !== run.id && x.status === 'in_progress');
+      if (waits !== queued) { queued = waits; onQueue(queued); }
+    } else if (queued) { queued = false; onQueue(false); }
+    say(queued ? `${QUEUED}${link}` : `${esc(label)}…${link}`);
+    if (isSync && run?.status === 'completed' && run.conclusion === 'cancelled' && !startedAt && (await syncRuns().catch(() => [])).some(x => x.id !== run.id && Date.parse(x.created_at) >= Date.parse(run.created_at)))
+      throw Object.assign(new Error(`${REPLACED}.`), { replaced: true });
     if (run?.status === 'completed' && run.conclusion !== 'success') throw htmlError(`GitHub stopped it before it finished${run.conclusion === 'cancelled' ? ' (it was cancelled)' : ''}.${run.html_url ? ` <a href="${esc(run.html_url)}" target="_blank" rel="noopener">View run</a>` : ''}`);
     const got = await check();
     if (got) return { value: got, run };
     if (run?.status === 'completed' && Date.now() - Date.parse(run.updated_at) > 60e3) throw htmlError(`GitHub finished, but the result didn't arrive. <a href="${esc(run.html_url)}" target="_blank" rel="noopener">View run</a>`);
     const now = Date.now();
-    if ((startedAt && now - startedAt > limitMs) || (!startedAt && !run && now - t0 > 90e3) || now > hardStop)
+    if ((startedAt && now - startedAt > limitMs) || (!run && now - t0 > 90e3) || now > hardStop)
       throw htmlError(`${run ? 'It took too long' : 'GitHub didn\'t start it'} (${Math.max(1, Math.round((now - t0) / 60e3))} min).${run ? ` <a href="${esc(run.html_url)}" target="_blank" rel="noopener">View run</a>` : ''}`);
   }
 }
@@ -648,7 +659,8 @@ async function resyncFirm(f) {
   try {
     const t0 = await dispatch('sync.yml', { slug: f.slug });
     const before = kpis[f.slug]?.generatedAt || '';
-    const { value } = await follow({ workflow: 'sync.yml', title: `Sync ${f.slug}`, t0, label: 'Syncing', limitMs: 8 * 60e3, say: () => say('<span class="chip">Re-syncing</span> Fetching the latest numbers from GHL…'), stop: () => !me,
+    const { value } = await follow({ workflow: 'sync.yml', title: `Sync ${f.slug}`, t0, label: 'Syncing', limitMs: syncLimit(f.slug), stop: () => !me,
+      say: () => {}, onQueue: q => { job.bar?.el?.classList.toggle('is-queued', q); say(q ? `<span class="chip">${QUEUED}</span> It starts by itself when that one is done.` : '<span class="chip">Re-syncing</span> Fetching the latest numbers from GHL…'); job.line(q ? `${name}: ${QUEUED}` : `Syncing ${name} with GHL…`); },
       // a held sync leaves generatedAt alone and only updates sync.checkedAt
       check: async () => { const k = await getJSON(`firms/${f.slug}/data/kpis.json`); return (k?.generatedAt && k.generatedAt !== before && Date.parse(k.generatedAt) > t0 - 60e3) || Date.parse(k?.sync?.checkedAt) > t0 - 60e3 ? k : null; } });
     kpis[f.slug] = kpiSummary(value); kpiFull[f.slug] = value;
@@ -658,6 +670,7 @@ async function resyncFirm(f) {
     job.done(held ? { title: 'Done: numbers held', lead: `GHL returned fewer calls or messages than last time, so ${name}'s dashboard keeps the numbers from ${fmtTime(value.generatedAt)}. The next sync tries again.`, line: 'Sync held', detail: 'last numbers kept' }
       : { title: 'Done: synced', lead: `${name}'s dashboard shows the new numbers within a minute.`, line: n != null ? `Synced · ${n} leads` : 'Synced', items: [...(n != null ? [['Leads (last 90 days)', String(n)]] : []), ['Synced', fmtTime(value.generatedAt)]] });
   } catch (e) {
+    if (e.replaced) { say(`<span class="chip" data-replaced>${REPLACED}</span>`); job.drop(); return; }   // grey, not a failure (the finally below still runs)
     say(`<span class="chip bad">Sync failed</span> ${errHtml(e)}`);
     job.fail({ reason: errText(e), nothingChanged: 'the dashboard keeps its last numbers.', line: 'Sync didn\'t finish', onRetry: () => resyncFirm(f) });
   }
@@ -1895,7 +1908,7 @@ function startAppRun(ctx) {
     hasKpis: async slug => !!(await getJSON(`firms/${slug}/data/kpis.json`))?.generatedAt,
     runSync: async (slug, say) => {
       const t0 = await dispatch('sync.yml', { slug });
-      await follow({ workflow: 'sync.yml', title: `Sync ${slug}`, t0, label: 'Syncing', limitMs: 8 * 60e3, say: h => say(h.replace(/<[^>]+>/g, '')), stop: () => me.gone,
+      await follow({ workflow: 'sync.yml', title: `Sync ${slug}`, t0, label: 'Syncing', limitMs: syncLimit(slug), say: h => say(h.replace(/<[^>]+>/g, '')), stop: () => me.gone,
         check: async () => { const k = await getJSON(`firms/${slug}/data/kpis.json`); return k?.generatedAt ? k : null; } });
     },
     newRequestId: () => `adm-${Date.now().toString(36)}${crypto.getRandomValues(new Uint32Array(1))[0].toString(36)}`,
@@ -2104,7 +2117,7 @@ const STEP_FNS = [
   // 5. First sync
   async (ctx, say) => {
     const t0 = await dispatch('sync.yml', { slug: ctx.slug });
-    const { value } = await follow({ workflow: 'sync.yml', title: `Sync ${ctx.slug}`, t0, label: 'Syncing', limitMs: 8 * 60e3, say, stop: ctx.stop,
+    const { value } = await follow({ workflow: 'sync.yml', title: `Sync ${ctx.slug}`, t0, label: 'Syncing', limitMs: syncLimit(ctx.slug), say, stop: ctx.stop,
       check: async () => { const k = await getJSON(`firms/${ctx.slug}/data/kpis.json`); return k?.generatedAt ? k : null; } });
     ctx.kpis = value;
     say(`Synced at ${esc(fmtTime(value.generatedAt))}.`);
@@ -2186,7 +2199,8 @@ async function renderEditMapping(f) {
     const resync = async (what, job) => {
       job?.line(`${what.charAt(0).toUpperCase() + what.slice(1)} saved. Syncing ${fname(f)} so the dashboard uses it…`);
       const t0 = await dispatch('sync.yml', { slug: f.slug });
-      const { value } = await follow({ workflow: 'sync.yml', title: `Sync ${f.slug}`, t0, label: 'Syncing', limitMs: 8 * 60e3, stop: () => false, say: () => {},
+      const { value } = await follow({ workflow: 'sync.yml', title: `Sync ${f.slug}`, t0, label: 'Syncing', limitMs: syncLimit(f.slug), stop: () => false, say: () => {},
+        onQueue: q => job?.line(q ? `${what.charAt(0).toUpperCase() + what.slice(1)} saved. ${QUEUED}` : `${what.charAt(0).toUpperCase() + what.slice(1)} saved. Syncing ${fname(f)} so the dashboard uses it…`),
         check: async () => { const k = await getJSON(`firms/${f.slug}/data/kpis.json`); return k && Date.parse(k.generatedAt) > t0 - 60e3 ? k : null; } });
       return value;
     };
@@ -2256,7 +2270,8 @@ async function renderEditMapping(f) {
       saved = true;
       job.line(`Mapping saved. Re-syncing ${fname(f)} so the dashboard uses it…`);
       const t0 = await dispatch('sync.yml', { slug: f.slug });
-      const { value: k } = await follow({ workflow: 'sync.yml', title: `Sync ${f.slug}`, t0, label: 'Syncing', limitMs: 8 * 60e3, stop: () => false, say: () => {},
+      const { value: k } = await follow({ workflow: 'sync.yml', title: `Sync ${f.slug}`, t0, label: 'Syncing', limitMs: syncLimit(f.slug), stop: () => false, say: () => {},
+        onQueue: q => job.line(q ? `Mapping saved. ${QUEUED}` : `Mapping saved. Re-syncing ${fname(f)} so the dashboard uses it…`),
         check: async () => { const x = await getJSON(`firms/${f.slug}/data/kpis.json`); return x && Date.parse(x.generatedAt) > t0 - 60e3 ? x : null; } });
       kpis[f.slug] = kpiSummary(k); kpiFull[f.slug] = k;
       if (!stop()) go('#/');

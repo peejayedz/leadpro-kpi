@@ -27,7 +27,7 @@ const DETAILS = {
   ghl: ['server', 'rate-limit', 'network', 'bad-response', 'request-refused'],
   config: ['no-config', 'bad-config', 'no-location', 'bad-slug', 'secret-key-mismatch'],
   pipeline: ['not-found'],
-  unknown: ['crash', 'no-result'],
+  unknown: ['crash', 'no-result', 'timeout'],
 };
 export const AREAS = ['opportunities', 'contacts', 'users', 'locations', 'custom fields', 'calendars', 'calendar events', 'conversations', 'messages'];
 export const SCOPE_NAMES = {
@@ -314,6 +314,11 @@ export function describeIssue(i, ctx = {}) {
             actions: ['run', 'resync', 'firm'] };
         }
         default:
+          if (i.detail === 'timeout') return {   // v1.49.0: the sync stopped itself before GitHub's limit
+            title: 'Sync took too long',
+            what: `GoHighLevel answered so slowly that this firm's sync reached its time limit and stopped. ${keeps}`,
+            steps: ['Nothing to do if the next sync (every 30 minutes) succeeds. This issue clears by itself.', 'If it keeps happening for more than an hour, press <b>View run on GitHub</b> and read the "Time" line.'],
+            actions: ['resync', 'run', 'firm'] };
           return {
             title: 'Sync failed (unknown error)',
             what: `The sync stopped with an error this page doesn't recognise${i.detail === 'no-result' ? ' (the job ended without reporting back, e.g. it was cancelled or timed out)' : ', probably a bug in the sync script'}. ${keeps}`,

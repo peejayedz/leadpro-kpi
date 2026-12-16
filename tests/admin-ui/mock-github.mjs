@@ -43,7 +43,15 @@ export function createMockGitHub({ root, owner = 'peejayedz', repo = 'leadpro-kp
   };
   const JOBS = ['prepare', 'token', 'setup', 'first-sync', 'menu-link'];
   async function advance(r) {
-    if (r.status === 'completed') return;
+    if (r.status === 'completed' || r.foreign) return;   // foreign = another sync, driven by the test
+    // v1.49.0: a foreign sync is running → ours waits (queue: max); M.replaceSync → GitHub cancelled ours for a newer one
+    if (r.workflow === 'sync.yml') {
+      if (M.replaceSync && Date.now() - r.t0 > stepMs) {
+        M.runs.push({ ...r, id: 9000 + M.runs.length, display_title: 'Sync all firms', foreign: true, status: 'queued', created_at: new Date().toISOString() });
+        r.status = 'completed'; r.conclusion = 'cancelled'; r.updated_at = new Date().toISOString(); return;
+      }
+      if (M.runs.some(x => x.foreign && x.workflow === 'sync.yml' && x.status === 'in_progress')) { r.t0 = Date.now(); return; }
+    }
     const n = Math.floor((Date.now() - r.t0) / stepMs);
     if (n < 1) return;
     r.status = 'in_progress'; r.updated_at = new Date().toISOString();

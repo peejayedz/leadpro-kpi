@@ -10,6 +10,10 @@ import { checkSlug, readIndex, secretKeyFor } from './firms.mjs';
 
 const only = (process.argv[2] || '').trim();
 const index = await readIndex();
+// v1.49.0 (Builder queue item 25): the agency's own account is far bigger than any client. Its job gets a longer limit, and it
+// failing alone doesn't turn the whole run red (the bell, Slack and its own job still say it failed). Clients: 15 min, as before.
+const OWN = new Set(['lfmp']);
+const limits = slug => (OWN.has(slug) ? { timeout: 30, deadline: 27, soft: true } : { timeout: 15, deadline: 14, soft: false });
 const problems = [];   // [{ slug, detail, msg }]
 const rows = [];
 
@@ -27,7 +31,7 @@ for (const f of only ? [index.find(x => x.slug === only) || { slug: only }] : in
   try { await access(new URL(`../firms/${f.slug}/config.json`, import.meta.url)); }
   catch { problems.push({ slug: f.slug, detail: 'no-config', msg: `${f.slug}: no firms/${f.slug}/config.json` }); continue; }
   // name only labels the job ("Sync · <firm name>") so GitHub's emails and run pages say which firm.
-  rows.push({ slug: f.slug, secretKey, name: String(f.name || f.slug).replace(/[\r\n]+/g, ' ').slice(0, 80) });
+  rows.push({ slug: f.slug, secretKey, name: String(f.name || f.slug).replace(/[\r\n]+/g, ' ').slice(0, 80), ...limits(f.slug) });
 }
 
 for (const p of problems) console.log(`::warning::Skipped ${p.msg}`);

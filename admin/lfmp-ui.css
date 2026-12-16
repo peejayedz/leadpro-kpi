@@ -677,6 +677,7 @@ div.lv-mi{cursor:default} div.lv-mi:hover{background:none}
 .lv-jobs-d{width:8px;height:8px;border-radius:50%;margin-top:6px;flex:none;background:var(--green)}
 .lv-jobs-d.bad{background:var(--red)}
 .lv-jobs-d.run{background:var(--gold)}
+.lv-jobs-d.off{background:var(--mut)}
 .lv-jobs-none{margin:8px 10px 10px;color:var(--mut)}
 @media (max-width:879.98px){.lv-jobpop{position:fixed;left:10px;right:10px;top:58px;width:auto}}
 

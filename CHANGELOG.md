@@ -5,6 +5,13 @@ Versions follow semantic versioning: MAJOR for changes that break existing firms
 Every line is tagged **[client]** (shows on the dashboards, and in their "What's new") or **[internal]** (admin page, scripts, workflows).
 Syncs and firm add/edit actions are not listed.
 
+## v1.49.0 — 16 Dec 2026
+- **[internal]** LFMP's sync reads far less (Builder queue item 25). A message channel with 1,000+ messages in the window (today only LFMP's Email, ~9,900, nearly all outbound campaigns) is read in full **once a day**, with 500 messages a page on every pull that can use it. In between, only messages since the last good read minus 2 days are read; the message log of the previous sync supplies the rest (new `scripts/pull-plan.mjs`; state in `details.enc.json` → `messageLog.pulls`, times and a count only). Still pulled twice and combined, same counting, same hold rule. Every client firm is under 1,000, so its requests and files are unchanged.
+- **[internal]** Each sync logs how long every part took ("Time: …"), and stops itself a little before GitHub's job limit so the bell can say "Sync took too long" instead of "unknown error". Limits: clients 15 minutes as before, LFMP 30 (`scripts/plan-matrix.mjs`).
+- **[internal]** LFMP failing alone no longer turns the whole run red. Its own job, the bell and the admin still show it as failed.
+- **[internal]** Syncs queue (`queue: max` in `sync.yml`). GitHub kept only one waiting run and cancelled the older one, so a second Re-sync click cancelled the first. Admin: "Queued · another sync is running" while waiting (the time limit starts when the sync starts), grey "Cancelled · a newer sync replaced it" if one is still replaced.
+- Tests: new big-channel, deadline, queue and label checks; the client order check follows the page ("The Law Office of Polly Tatum" under L); the `lfmp` mapping fixture knows the Signed stage (mapped 14 Dec); `two-pipelines` uses Hedayati's files as saved on 15 Dec.
+
 ## v1.48.0 — 15 Dec 2026
 - **[internal]** Read link id (`menu-css.yml` / `scripts/new-firm.mjs menu-read`) now pages through **all** of the agency's GHL custom menu links (`GET /custom-menus/?skip=…&limit=100`, read only) before matching title + location + URL. A firm whose link was past the first page (Hedayati's, the 11th link) wasn't found before. Every other `/custom-menus/` read uses the same paging (`scripts/ghl-menu.mjs` `listAll`).
 - **[internal]** Admin: every passphrase / token box blocks browser and password-manager autofill (autocomplete new-password, a neutral random name, data-1p-ignore, data-lpignore, data-bwignore), the "Copy GHL menu link" popup included (Builder small fix S3).

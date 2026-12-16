@@ -64,10 +64,13 @@ const LATEST = (await readFile(join(ROOT, 'CHANGELOG.md'), 'utf8')).match(/^## v
 // LFMP's real 90-day lead count changes with every sync: read it from the repo instead of hard-coding it.
 const LFMP_LEADS90 = JSON.parse(await readFile(join(ROOT, 'firms/lfmp/data/kpis.json'), 'utf8')).periods.last90.current.totalLeads;
 // v1.28.0: the real firms come from firms/index.json (a new real firm, e.g. Boca Dental on 18 Nov, no longer breaks the
-// counts). Test firms = the admin's rule. Expected order = slug order, which matches A–Z by shown name for these firms.
+// counts). Test firms = the admin's rule. Expected order = A–Z by the shown name, a leading "The " ignored (v1.26.0), so
+// "The Law Office of Polly Tatum" is under L (slug order isn't the same; that's what failed here from 15 Dec 2026).
 const INDEX = JSON.parse(await readFile(join(ROOT, 'firms/index.json'), 'utf8'));
 const isTestFirm = f => /(^|[-\s])test\b|^zz[-\s]/i.test(f.slug) || /\btest\b|^zz\b/i.test(f.name || '');
-const REAL = INDEX.filter(f => !isTestFirm(f)).map(f => f.slug).sort(), ALL = INDEX.map(f => f.slug).sort(), NREAL = REAL.length;
+const orderKey = f => String(f.name || f.slug).replace(/\s+/g, ' ').trim().replace(/^the\s+/i, '').toLowerCase();
+const inOrder = list => [...list].sort((a, b) => orderKey(a).localeCompare(orderKey(b), 'en', { sensitivity: 'base', numeric: true })).map(f => f.slug);
+const REAL = inOrder(INDEX.filter(f => !isTestFirm(f))), ALL = inOrder(INDEX), NREAL = REAL.length;
 
 // Fixture for "lead not in a pipeline": LFMP's encrypted details, made here with a test passphrase (the real file stays untouched).
 const NIP_PASS = 'fixture-passphrase-lfmp';
@@ -665,6 +668,34 @@ try {
   check(await storageClean(page), 'after everything: nothing secret in browser storage');
   { const r = refusals(); check(!r.length, `the server never refused a call this page made${r.length ? `: ${JSON.stringify(r.slice(0, 5))}` : ''}`); }
   await ctx.close();
+
+  // ---------------- v1.49.0 (queue item 25): Re-sync waits its turn; a replaced sync is grey, not a failure ----------------
+  for (const [w, h, scheme] of [[1440, 900, 'light'], [390, 844, 'dark']]) {
+    const t = `${w}_${scheme}`, GQ = await withNip(createMockGitHub({ root: ROOT, stepMs: 400 }));
+    const other = { id: 8001, workflow: 'sync.yml', inputs: {}, foreign: true, t0: Date.now(), display_title: 'Sync all firms (chain)', status: 'in_progress', conclusion: null, created_at: new Date().toISOString(), updated_at: new Date().toISOString(), run_started_at: new Date().toISOString(), html_url: 'https://github.com/x/y/actions/runs/8001', jobs: [] };
+    GQ.M.runs.push(other);
+    const { ctx, page } = await openPage(GQ, { width: w, height: h, scheme, hash: '#/firm/mahdavi' });
+    const btn = '#dPanel [data-f="sync"]'; await page.waitForSelector(btn); await page.click(btn);
+    const seen = (re, ms = 30000) => page.waitForFunction(r => new RegExp(r).test([...document.querySelectorAll('[data-msg="mahdavi"], [data-lv-job]')].map(e => e.textContent).join(' ')), re, { timeout: ms }).then(() => true, () => false);
+    check(await seen('Queued · another sync is running'), `${t}: Re-sync while another sync runs: "Queued · another sync is running"`);
+    check(!(await page.$('.lv-res')), `${t}: queued: no popup`);
+    await shot(page, `details_queued_${t}`);
+    other.status = 'completed'; other.conclusion = 'success';
+    const doneText = await page.waitForSelector('.lv-res', { timeout: 60000 }).then(e => e.textContent(), () => '');
+    check(/Done/i.test(doneText) && !/Didn.t work/i.test(doneText), `${t}: it runs by itself when the other one is done (${doneText.slice(0, 70)})`);
+    await page.click('[data-lv-res="close"]');
+    GQ.M.replaceSync = true;
+    await page.waitForSelector(`${btn}:not([disabled])`); await page.click(btn);
+    check(await seen('Cancelled · a newer sync replaced it'), `${t}: a replaced sync says "Cancelled · a newer sync replaced it"`);
+    await page.waitForTimeout(1200);
+    check(!(await page.$('.lv-res')) && !(await page.$('[data-lv-job]')), `${t}: replaced: no "Didn't work" popup, no bar left`);
+    const chip = await page.$$eval('[data-replaced]', e => e.map(x => x.className));
+    check(chip.length > 0 && chip.every(c => c === 'chip'), `${t}: replaced: the grey chip (${chip.join(' | ')})`);
+    check(!/unknown error|Sync failed/.test(await page.evaluate(() => [...document.querySelectorAll('[data-msg="mahdavi"]')].map(e => e.textContent).join(' '))), `${t}: never "Sync failed (unknown error)"`);
+    check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${t}: no sideways scroll`);
+    await shot(page, `details_replaced_${t}`);
+    await ctx.close();
+  }
 
   // ---------------- screenshots + layout: 1440 and 390, light and dark ----------------
   for (const [w, h, scheme] of [[1440, 900, 'dark'], [1440, 900, 'light'], [390, 844, 'dark'], [390, 844, 'light']]) {

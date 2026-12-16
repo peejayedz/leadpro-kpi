@@ -1120,8 +1120,13 @@ export async function resumeJobs({ gh = ghFetch, now = Date.now() } = {}) {
     try {
       const r = await gh('GET', `/repos/${j.check.repo}/actions/workflows/${j.check.workflow}/runs?event=workflow_dispatch&per_page=20`);
       if (!r.ok) continue;
-      const run = ((await r.json()).workflow_runs || []).find(x => x.display_title === j.check.title && Date.parse(x.created_at) >= (j.check.since || j.startedAt) - 60000);
+      const list = (await r.json()).workflow_runs || [], run = list.find(x => x.display_title === j.check.title && Date.parse(x.created_at) >= (j.check.since || j.startedAt) - 60000);
       if (!run || run.status !== 'completed') continue;
+      // Queue item 25 (16 Dec 2026): a waiting sync that a newer one replaced (nothing in it ever ran) is not a failure: a grey line, no popup
+      if (run.conclusion === 'cancelled' && j.check.workflow === 'sync.yml' && list.some(x => x.id !== run.id && Date.parse(x.created_at) >= Date.parse(run.created_at))) {
+        const q = await gh('GET', `/repos/${j.check.repo}/actions/runs/${run.id}/jobs`), ran = q.ok ? ((await q.json()).jobs || []).some(x => x.conclusion === 'success') : true;
+        if (!ran) { patchJob(j.id, { status: 'cancelled', seen: true, finishedAt: Date.parse(run.updated_at) || now, result: { line: 'Cancelled · a newer sync replaced it' } }); continue; }
+      }
       const ok = run.conclusion === 'success';
       patchJob(j.id, { status: ok ? 'done' : 'failed', finishedAt: Date.parse(run.updated_at) || now,
         result: ok ? { title: j.doneText?.title || `Done: ${j.what}`, lead: j.doneText?.lead || '' } : { reason: `GitHub stopped it (the run ended "${run.conclusion}"). Open the page and try again.` } });
@@ -1143,7 +1148,7 @@ export function jobsListHtml(list = readJobs(), now = Date.now()) {
   const items = list.filter(j => j.status !== 'running' || now - j.startedAt < JOB_RESUME_MS).slice().reverse().slice(0, 12);
   if (!items.length) return '<p class="lv-jobs-none">No recent jobs on this browser.</p>';
   return `<ul class="lv-jobs">${items.map((j, i) => {
-    const st = j.status === 'running' ? 'run' : j.status === 'failed' ? 'bad' : 'ok';
+    const st = j.status === 'running' ? 'run' : j.status === 'failed' ? 'bad' : j.status === 'cancelled' ? 'off' : 'ok';
     const when = j.status === 'running' ? `started ${clockOf(j.startedAt)}` : clockOf(j.finishedAt || now);
     const retry = j.status === 'failed' && liveRetry.has(j.id) ? ` · <button type="button" class="lv-jobs-retry" data-lv-jobretry="${escH(j.id)}">Try again</button>` : '';
     const sub = [j.client, j.result?.detail, when].filter(Boolean).map(escH).join(' · ');
@@ -1154,7 +1159,7 @@ export const JOBS_BELL_KEY = 'lfmp-jobs-bell-at';
 // Results that arrived since the bell was last opened (the badge counts them).
 export function newJobResults(store = jobsStore()) {
   let at = 0; try { at = Number(store?.getItem(JOBS_BELL_KEY)) || 0; } catch {}
-  return readJobs(store).filter(j => j.status !== 'running' && (j.finishedAt || 0) > at).length;
+  return readJobs(store).filter(j => !['running', 'cancelled'].includes(j.status) && (j.finishedAt || 0) > at).length;
 }
 export function markJobsBellSeen(store = jobsStore(), now = Date.now()) { try { store?.setItem(JOBS_BELL_KEY, String(now)); } catch {} if (hasDoc()) document.dispatchEvent(new CustomEvent('lfmp-jobs')); }
 

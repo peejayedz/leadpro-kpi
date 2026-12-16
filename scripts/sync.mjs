@@ -22,6 +22,7 @@ import { areaForPath } from './sync-status.mjs';
 import { pickNotInPipeline, breakdown, countedIn } from './not-in-pipeline.mjs';
 import { slimMessage } from './message-slim.mjs';
 import { resolvePipelines, applyResolved } from './pipelines.mjs';
+import { planPull, nextPullState, BIG, BIG_PAGE } from './pull-plan.mjs';
 
 const SLUG = process.argv[2];
 
@@ -52,6 +53,13 @@ process.on('uncaughtException', e => {
     process.exit(1);
   });
 });
+
+// v1.49.0: a sync stops itself shortly before GitHub's job limit (SYNC_DEADLINE_MIN, set by sync.yml), so it can still say why.
+const DEADLINE_MIN = Number(process.env.SYNC_DEADLINE_MIN) || 0;
+if (DEADLINE_MIN) setTimeout(() => { throw failure('unknown', 'timeout', `Stopped after ${DEADLINE_MIN} minutes (the time limit for this sync). Nothing was published.`); }, DEADLINE_MIN * 60e3).unref();
+// v1.49.0: how long each part took (log only)
+const T0 = Date.now(); let lapAt = T0; const laps = [];
+const lap = label => { const t = Date.now(); laps.push(`${label} ${((t - lapAt) / 1000).toFixed(1)} s`); lapAt = t; };
 
 const slugErr = checkSlug(SLUG);
 if (slugErr) throw failure('config', 'bad-slug', slugErr);
@@ -216,6 +224,7 @@ const opps = [];
     if (r.meta?.startAfter && r.meta?.startAfterId) { startAfter = r.meta.startAfter; startAfterId = r.meta.startAfterId; } else page++;
   }
 }
+lap('pipelines + opportunities');
 const recentOpps = opps.filter(o => (Date.parse(o.createdAt) || 0) >= since && pipelineOk(o.pipelineId));
 
 // ---------- v1.28.0: Medical & dental / Other firms (scripts/care-core.mjs) ----------
@@ -332,6 +341,8 @@ async function loadContacts(ids) {
 }
 await loadContacts(recentOpps.map(o => o.contactId || o.contact?.id));
 
+lap('lead contacts');
+
 const leads = recentOpps.map(o => {
   const cid = o.contactId || o.contact?.id;
   const c = contacts[cid] || {};
@@ -375,6 +386,8 @@ if (appointments) {
   for (const a of appointments) { const c = contacts[a.contactId] || {}; Object.assign(a, { name: c.name || a.title || 'Unknown', email: c.email || null, phone: c.phone || null }); }
 }
 
+lap('appointments');
+
 // ---------- Conversation messages: calls + inbound replies ----------
 // GHL's message export is unreliable: the same request returns a different subset of messages
 // from one pull to the next (with no sign that anything is missing), a long pull can stop early,
@@ -383,6 +396,8 @@ if (appointments) {
 //   2. that is combined with the message log the previous sync kept in details.enc.json, so a
 //      call or reply seen once stays counted until it leaves the lookback window (a message
 //      deleted in GHL therefore also stays counted until then);
+//   (v1.49.0) a very big channel (1,000+ messages, today only LFMP's Email) is read in full once a day; in between only the
+//      last days are read and the log supplies the rest (scripts/pull-plan.mjs);
 //   3. if a channel still comes in clearly lower than last sync, the previous numbers stay up
 //      ("hold", below) for up to HOLD.maxHolds syncs, then publish with an "incomplete" note.
 // The log keeps only what the KPIs need: message and contact ids, channel, direction, status,
@@ -397,11 +412,13 @@ const diag = {};
 // One pull of one channel. Stops once a whole page is older than the window. An error before the
 // pull reaches the window's edge makes it "incomplete" (what it got is still used); a 4xx on the
 // first page means the channel isn't available to this token or sub-account.
-async function pullOnce(channel) {
+async function pullOnce(channel, { limit = 100, from = null } = {}) {
   const got = new Map();
+  const edge = Math.max(since, from || 0);   // a "recent" read stops at `from`; nothing older is asked for
   let cursor, pastEdge = false;
   for (let page = 0; page < MAX_PAGES; page++) {
-    const q = new URLSearchParams({ locationId: LOC, channel, limit: '100' });
+    const q = new URLSearchParams({ locationId: LOC, channel, limit: String(limit) });
+    if (from) q.set('startDate', new Date(from).toISOString());
     if (cursor) q.set('cursor', cursor);
     let r;
     try { r = await ghl(`/conversations/messages/export?${q}`); }
@@ -415,19 +432,22 @@ async function pullOnce(channel) {
     for (const m of batch) {
       const t = Date.parse(m.dateAdded) || 0;
       newest = Math.max(newest, t);
-      if (t >= since) got.set(m.id ?? `${m.dateAdded}|${m.contactId}|${m.direction}`, slimMessage(m)); else pastEdge = true;
+      if (t >= since) got.set(m.id ?? `${m.dateAdded}|${m.contactId}|${m.direction}`, slimMessage(m));
+      if (t < edge) pastEdge = true;
     }
-    if (!r.nextCursor || !batch.length || newest < since) return { state: 'complete', got };
+    if (!r.nextCursor || !batch.length || newest < edge) return { state: 'complete', got };
     cursor = r.nextCursor;
   }
   return { state: pastEdge ? 'complete' : 'incomplete', reason: `stopped after ${MAX_PAGES} pages`, got };
 }
-async function pullChannel(channel) {
-  const first = await pullOnce(channel);
+async function pullChannel(channel, plan) {
+  let opts = { limit: plan.limit, from: plan.from };
+  const first = await pullOnce(channel, opts);
   if (first.state === 'unavailable') return { state: 'unavailable', reason: first.reason, got: new Map(), sizes: [] };
-  const pulls = [first, await pullOnce(channel)];
+  if (first.got.size >= BIG) opts = { ...opts, limit: BIG_PAGE };   // same messages, fewer and bigger pages
+  const pulls = [first, await pullOnce(channel, opts)];
   const ids = p => [...p.got.keys()].sort().join('\n');
-  if (ids(pulls[0]) !== ids(pulls[1]) || pulls.some(p => p.state !== 'complete')) pulls.push(await pullOnce(channel));
+  if (ids(pulls[0]) !== ids(pulls[1]) || pulls.some(p => p.state !== 'complete')) pulls.push(await pullOnce(channel, opts));
   const got = new Map();
   for (const p of pulls) for (const [id, m] of p.got) got.set(id, m);   // the latest pull's copy wins
   return { state: pulls.some(p => p.state === 'complete') ? 'complete' : 'incomplete', reason: pulls.find(p => p.reason)?.reason || null, got, sizes: pulls.map(p => p.got.size) };
@@ -461,10 +481,15 @@ const prevLog = prevRecords?.messageLog?.items
   || (prevRecords?.calls || []).filter(k => k.id).map(k => ({ id: k.id, contactId: k.contactId || null, channel: 'Call', direction: k.direction, status: k.status, durationSec: Number.isFinite(k.durationSec) ? k.durationSec : null, at: k.at }));
 const prevAssigned = Object.fromEntries((prevRecords?.calls || []).map(k => [k.id, k.assignedTo || null]));
 
-const pulled = {}, chState = {};
+const pulled = {}, chState = {}, pullState = {};
 for (const [ch] of CHANNELS) {
-  pulled[ch] = await pullChannel(ch);
+  // prevRecords is only there when the previous file could be opened, so without it every read is a full one
+  const prevState = prevRecords?.messageLog?.pulls?.[ch] || null, plan = planPull(prevState, now);
+  pulled[ch] = await pullChannel(ch, plan);
   chState[ch] = pulled[ch].state;
+  const st = nextPullState(prevState, plan, { state: pulled[ch].state, size: pulled[ch].got.size }, now);
+  if (st) { pullState[ch] = st; console.log(`${ch}: ${plan.mode === 'recent' ? `only messages since ${iso(plan.from)} read (last full read ${st.fullAt})` : `full read of ${pulled[ch].got.size} messages (${plan.why})`}.`); }
+  lap(`${ch} messages`);
   if (pulled[ch].state === 'incomplete') warn(`${SLUG}: ${ch} pull incomplete (${pulled[ch].reason}); using what came back plus earlier syncs.`);
 }
 const log = new Map();
@@ -533,7 +558,7 @@ const syncInfo = { checkedAt, counts, channels: chState, holds: 0, heldSince: nu
   ...(drift ? { drift } : {}) };
 
 const byTimeDesc = (a, b) => Date.parse(b.at) - Date.parse(a.at);
-const messageLog = { items: [...log.values()].sort(byTimeDesc) };
+const messageLog = { items: [...log.values()].sort(byTimeDesc), ...(Object.keys(pullState).length ? { pulls: pullState } : {}) };
 const replies = messageLog.items.filter(e => e.channel !== 'Call').map(e => ({ contactId: e.contactId, at: e.at, method: REPLY_LABEL[e.channel] }));
 
 // ---------- Calls ----------
@@ -545,6 +570,8 @@ if (calls) {
   await loadContacts(calls.map(k => k.contactId));
   for (const k of calls) { const c = contacts[k.contactId] || {}; Object.assign(k, { name: c.name || 'Unknown caller', phone: c.phone || null }); }
 }
+
+lap('call contacts');
 
 // ---------- Speed to lead + first contact, computed from the logs ----------
 // Speed to lead = lead created -> first OUTBOUND call to that contact (answered or not).
@@ -624,6 +651,8 @@ const notInPipeline = await optional('contacts search', async () => {
   return items;
 });
 
+lap('contact search');
+
 // ---------- Compute + write ----------
 const records = {
   generatedAt: new Date(now).toISOString(), locationId: LOC, ghlBase: cfg.ghlAppBase, users, leads, appointments, calls,
@@ -675,3 +704,5 @@ if (PASS) {
 const withAttr = leads.filter(l => l.attribution).length;
 console.log(`Attribution coverage: ${withAttr} of ${leads.length} leads have marketing source data${leads.length ? ` (${Math.round((withAttr / leads.length) * 100)}%)` : ''}`);
 console.log(`Wrote firms/${SLUG}/data/kpis.json (${leads.length} leads, ${appointments?.length ?? 'n/a'} appointments, ${calls?.length ?? 'n/a'} calls)`);
+lap('compute + write');
+console.log(`Time: ${((Date.now() - T0) / 1000).toFixed(0)} s (${laps.join(', ')}).`);

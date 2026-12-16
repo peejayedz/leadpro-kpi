@@ -2,8 +2,8 @@
 // (the old "Marketing Pipeline" for history + the template's "Lead Stages" for new leads).
 //   Run:  node tests/two-pipelines/run.mjs   (Node 20+, no dependencies)
 //
-// Real scripts/sync.mjs against tests/care/mock-ghl.mjs, in a temp copy of the repo, with Hedayati's real config.json and
-// discovery.json:
+// Real scripts/sync.mjs against tests/care/mock-ghl.mjs, in a temp copy of the repo, with Hedayati's config.json and
+// discovery.json as they were on 15 Dec 2026, saved in this folder (the live firm moved on: its old pipeline is gone):
 //   1. With only old-pipeline leads (the state before the switch-over), the new config gives EXACTLY the same numbers as the
 //      old one (Marketing Pipeline only), in every period.
 //   2. Leads in Lead Stages are counted on top, with the template's funnel steps; the old config ignores them.
@@ -28,8 +28,8 @@ const ok = (v, what) => { if (!v) throw new Error(what); };
 const readJSON = async p => JSON.parse(await readFile(p, 'utf8'));
 const jsonText = o => JSON.stringify(o, null, 2) + '\n';
 
-const NEW = await readJSON(join(ROOT, 'firms/hedayati-law-group-p-c/config.json'));
-const DISC = await readJSON(join(ROOT, 'firms/hedayati-law-group-p-c/discovery.json'));
+const NEW = await readJSON(join(ROOT, 'tests/two-pipelines/hedayati-2026-12-15.config.json'));
+const DISC = await readJSON(join(ROOT, 'tests/two-pipelines/hedayati-2026-12-15.discovery.json'));
 const OLD_P = DISC.pipelines.find(p => p.name === 'Marketing Pipeline');
 const LEAD_P = DISC.pipelines.find(p => p.name === 'Lead Stages');
 const OTHER = { id: 'otherPipe0000000001', name: 'Onboarding', stages: [{ id: 'ob-1', name: 'Kick-off' }] };
