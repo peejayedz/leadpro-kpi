@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:07:26.365Z",
+  "generatedAt": "2026-12-16T12:37:25.394Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797400800000,
-      "to": 1797422846365,
+      "to": 1797424645394,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -344,7 +344,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797228000000,
-      "to": 1797422846365,
+      "to": 1797424645394,
       "current": {
         "totalLeads": 16,
         "contacted": 0,
@@ -440,7 +440,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 14,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -475,13 +475,13 @@
             0
           ],
           [
-            "Website Number Pool - Houston",
+            "Facebook Ads PI Quiz",
             2,
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            1,
+            "Website Number Pool - Houston",
+            2,
             0
           ],
           [
@@ -493,17 +493,17 @@
         "byChannel": [
           [
             "Third Party",
-            14,
+            15,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            15,
             "newLeads",
             null
           ],
@@ -749,10 +749,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796818046365,
-      "to": 1797422846365,
+      "from": 1796819845394,
+      "to": 1797424645394,
       "current": {
-        "totalLeads": 45,
+        "totalLeads": 44,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -792,12 +792,12 @@
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            3,
+            "Google Ads Assets - PMAX Houston",
+            2,
             0
           ],
           [
-            "Google Ads Assets - PMAX Houston",
+            "Facebook Ads PI Quiz",
             2,
             0
           ],
@@ -808,110 +808,6 @@
           ],
           [
             "Facebook / META ads",
-            1,
-            0
-          ],
-          [
-            "Google Ads Assets",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            45,
-            0
-          ]
-        ],
-        "attributedLeads": 45,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            45,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of qualified"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
-        "totalLeads": 44,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Houston",
-            28,
-            0
-          ],
-          [
-            "Website Number Pool - Houston",
-            10,
-            0
-          ],
-          [
-            "Facebook Ads PI Quiz",
-            2,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Houston",
-            2,
-            0
-          ],
-          [
-            "Google Ads location extensions phone for GBP",
             1,
             0
           ],
@@ -963,12 +859,116 @@
             "of sent"
           ]
         ]
+      },
+      "previous": {
+        "totalLeads": 45,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "Google Business Profile - Houston",
+            28,
+            0
+          ],
+          [
+            "Website Number Pool - Houston",
+            10,
+            0
+          ],
+          [
+            "Facebook Ads PI Quiz",
+            3,
+            0
+          ],
+          [
+            "Google Ads Assets - PMAX Houston",
+            2,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
+            0
+          ],
+          [
+            "Google Ads Assets",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            45,
+            0
+          ]
+        ],
+        "attributedLeads": 45,
+        "stageMoved": 0,
+        "attributionPct": 100,
+        "funnel": [
+          [
+            "New leads",
+            45,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of qualified"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
       }
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794830846365,
-      "to": 1797422846365,
+      "from": 1794832645394,
+      "to": 1797424645394,
       "current": {
         "totalLeads": 225,
         "contacted": 0,
@@ -1220,8 +1220,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789646846365,
-      "to": 1797422846365,
+      "from": 1789648645394,
+      "to": 1797424645394,
       "current": {
         "totalLeads": 296,
         "contacted": 0,
@@ -1459,7 +1459,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1797422846365,
+      "to": 1797424645394,
       "current": {
         "totalLeads": 102,
         "contacted": 0,
@@ -1915,7 +1915,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1797422846365,
+      "to": 1797424645394,
       "current": {
         "totalLeads": 295,
         "contacted": 0,
@@ -2350,7 +2350,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-16T12:07:26.365Z",
+    "checkedAt": "2026-12-16T12:37:25.394Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
