@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:08:09.778Z",
+  "generatedAt": "2026-12-16T16:37:55.173Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797397200000,
-      "to": 1797437289778,
+      "to": 1797439075173,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -419,7 +419,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797437289778,
+      "to": 1797439075173,
       "current": {
         "totalLeads": 9,
         "contacted": 0,
@@ -542,7 +542,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 5,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -582,6 +582,11 @@
             0
           ],
           [
+            "Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "PMAX- Google Ads Extension Number",
             1,
             0
@@ -590,17 +595,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            6,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            6,
             "newLeads",
             null
           ],
@@ -882,10 +887,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796832489778,
-      "to": 1797437289778,
+      "from": 1796834275173,
+      "to": 1797439075173,
       "current": {
-        "totalLeads": 31,
+        "totalLeads": 30,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -940,12 +945,12 @@
             0
           ],
           [
-            "Google Ads Extension Number",
-            2,
+            "google / organic",
+            1,
             0
           ],
           [
-            "google / organic",
+            "Google Ads Extension Number",
             1,
             0
           ],
@@ -958,17 +963,17 @@
         "byChannel": [
           [
             "Third Party",
-            31,
+            30,
             0
           ]
         ],
-        "attributedLeads": 31,
+        "attributedLeads": 30,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            31,
+            30,
             "newLeads",
             null
           ],
@@ -1046,8 +1051,8 @@
             0
           ],
           [
-            "Google Business Profile - Lutz",
-            3,
+            "Google Ads Extension Number",
+            2,
             0
           ],
           [
@@ -1056,8 +1061,8 @@
             0
           ],
           [
-            "Google Ads Extension Number",
-            1,
+            "Google Business Profile - Lutz",
+            2,
             0
           ],
           [
@@ -1124,8 +1129,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794845289778,
-      "to": 1797437289778,
+      "from": 1794847075173,
+      "to": 1797439075173,
       "current": {
         "totalLeads": 73,
         "contacted": 0,
@@ -1366,8 +1371,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789661289778,
-      "to": 1797437289778,
+      "from": 1789663075173,
+      "to": 1797439075173,
       "current": {
         "totalLeads": 128,
         "contacted": 0,
@@ -1582,7 +1587,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797437289778,
+      "to": 1797439075173,
       "current": {
         "totalLeads": 47,
         "contacted": 0,
@@ -2046,7 +2051,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797437289778,
+      "to": 1797439075173,
       "current": {
         "totalLeads": 126,
         "contacted": 0,
@@ -2443,7 +2448,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-16T16:08:09.778Z",
+    "checkedAt": "2026-12-16T16:37:55.173Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
