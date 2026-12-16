@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:38:52.358Z",
+  "generatedAt": "2026-12-16T19:07:28.688Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797397200000,
-      "to": 1797446332358,
+      "to": 1797448048688,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -411,7 +411,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797446332358,
+      "to": 1797448048688,
       "current": {
         "totalLeads": 13,
         "contacted": 0,
@@ -884,8 +884,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796841532358,
-      "to": 1797446332358,
+      "from": 1796843248688,
+      "to": 1797448048688,
       "current": {
         "totalLeads": 37,
         "contacted": 0,
@@ -1131,12 +1131,12 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794854332358,
-      "to": 1797446332358,
+      "from": 1794856048688,
+      "to": 1797448048688,
       "current": {
-        "totalLeads": 158,
-        "contacted": 7,
-        "contactRatePct": 4.4,
+        "totalLeads": 112,
+        "contacted": 4,
+        "contactRatePct": 3.6,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1144,19 +1144,14 @@
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 3,
-        "qualified": 4,
-        "qualifiedPct": 57.1,
-        "turnedAway": 3,
-        "turnedAwayReasons": [
-          [
-            "Archived",
-            3
-          ]
-        ],
-        "consultBooked": 4,
+        "qualified": 2,
+        "qualifiedPct": 50,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 2,
         "bookRatePct": 100,
-        "bookedPast": 2,
-        "consultHeld": 2,
+        "bookedPast": 1,
+        "consultHeld": 1,
         "showRatePct": 100,
         "noShows": 0,
         "noShowPct": 0,
@@ -1175,7 +1170,153 @@
           ],
           [
             "Unknown",
-            17,
+            15,
+            0
+          ],
+          [
+            "Referral",
+            3,
+            0
+          ],
+          [
+            "[WILBB] 2027 AI Ready Growth Kit",
+            1,
+            0
+          ],
+          [
+            "Calendly – Mairim – Client Accelerator Call",
+            1,
+            0
+          ],
+          [
+            "AGM Podcast Calendly",
+            1,
+            0
+          ],
+          [
+            "Calendly",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            52,
+            0
+          ],
+          [
+            "Meta Ads",
+            41,
+            0
+          ],
+          [
+            "Other referral",
+            6,
+            0
+          ],
+          [
+            "CRM UI",
+            6,
+            0
+          ],
+          [
+            "Unknown source",
+            5,
+            0
+          ],
+          [
+            "Social media",
+            2,
+            0
+          ]
+        ],
+        "attributedLeads": 107,
+        "stageMoved": 4,
+        "attributionPct": 95.5,
+        "funnel": [
+          [
+            "New leads",
+            112,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            4,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            2,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            2,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            1,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      },
+      "previous": {
+        "totalLeads": 85,
+        "contacted": 14,
+        "contactRatePct": 16.5,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 1,
+        "missedNotReturned": 1,
+        "notInPipeline": 2,
+        "qualified": 12,
+        "qualifiedPct": 85.7,
+        "turnedAway": 3,
+        "turnedAwayReasons": [
+          [
+            "Archived",
+            3
+          ]
+        ],
+        "consultBooked": 10,
+        "bookRatePct": 83.3,
+        "bookedPast": 9,
+        "consultHeld": 9,
+        "showRatePct": 100,
+        "noShows": 0,
+        "noShowPct": 0,
+        "agreementSent": 5,
+        "sentRatePct": 55.6,
+        "signed": 0,
+        "signRatePct": 0,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "Unknown",
+            22,
             0
           ],
           [
@@ -1189,6 +1330,11 @@
             0
           ],
           [
+            "Referral",
+            5,
+            0
+          ],
+          [
             "Direct Traffic",
             4,
             0
@@ -1199,13 +1345,18 @@
             0
           ],
           [
-            "Calendly – Mairim – Client Accelerator Call",
+            "Calendly",
+            4,
+            0
+          ],
+          [
+            "[DLF] 2027 AI Ready Growth Kit",
             3,
             0
           ],
           [
-            "Referral",
-            3,
+            "Calendly – Mairim – Client Accelerator Call",
+            2,
             0
           ],
           [
@@ -1224,18 +1375,8 @@
             0
           ],
           [
-            "[WILBB] 2027 AI Ready Growth Kit",
-            1,
-            0
-          ],
-          [
-            "AGM Podcast Calendly",
-            1,
-            0
-          ],
-          [
-            "Calendly",
-            1,
+            "2027 AI-Ready Marketing Growth Kit DLF",
+            2,
             0
           ],
           [
@@ -1277,147 +1418,6 @@
             "Digital Marketing Position Report & Gap Analysis",
             1,
             0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            52,
-            0
-          ],
-          [
-            "CRM UI",
-            46,
-            0
-          ],
-          [
-            "Meta Ads",
-            41,
-            0
-          ],
-          [
-            "Unknown source",
-            10,
-            0
-          ],
-          [
-            "Other referral",
-            6,
-            0
-          ],
-          [
-            "Social media",
-            2,
-            0
-          ],
-          [
-            "CRM Workflows",
-            1,
-            0
-          ]
-        ],
-        "attributedLeads": 148,
-        "stageMoved": 10,
-        "attributionPct": 93.7,
-        "funnel": [
-          [
-            "New leads",
-            158,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            7,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            4,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            4,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            2,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
-        "totalLeads": 39,
-        "contacted": 11,
-        "contactRatePct": 28.2,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 1,
-        "missedNotReturned": 1,
-        "notInPipeline": 2,
-        "qualified": 10,
-        "qualifiedPct": 90.9,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 8,
-        "bookRatePct": 80,
-        "bookedPast": 8,
-        "consultHeld": 8,
-        "showRatePct": 100,
-        "noShows": 0,
-        "noShowPct": 0,
-        "agreementSent": 5,
-        "sentRatePct": 62.5,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Unknown",
-            20,
-            0
-          ],
-          [
-            "Referral",
-            5,
-            0
-          ],
-          [
-            "Calendly",
-            4,
-            0
-          ],
-          [
-            "[DLF] 2027 AI Ready Growth Kit",
-            3,
-            0
-          ],
-          [
-            "2027 AI-Ready Marketing Growth Kit DLF",
-            2,
-            0
           ],
           [
             "Calendly – Mairim – Digital Marketing Gap Analysis Review",
@@ -1447,23 +1447,28 @@
         ],
         "byChannel": [
           [
+            "CRM UI",
+            49,
+            0
+          ],
+          [
             "Third Party",
             18,
             0
           ],
           [
-            "CRM UI",
-            9,
-            0
-          ],
-          [
             "Unknown source",
-            8,
+            13,
             0
           ],
           [
             "Meta Ads",
             2,
+            0
+          ],
+          [
+            "CRM Workflows",
+            1,
             0
           ],
           [
@@ -1477,37 +1482,37 @@
             0
           ]
         ],
-        "attributedLeads": 31,
-        "stageMoved": 11,
-        "attributionPct": 79.5,
+        "attributedLeads": 72,
+        "stageMoved": 17,
+        "attributionPct": 84.7,
         "funnel": [
           [
             "New leads",
-            39,
+            85,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            11,
+            14,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            10,
+            12,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            8,
+            10,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            8,
+            9,
             "consultHeld",
             "of booked"
           ],
@@ -1528,8 +1533,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789670332358,
-      "to": 1797446332358,
+      "from": 1789672048688,
+      "to": 1797448048688,
       "current": {
         "totalLeads": 199,
         "contacted": 18,
@@ -1891,7 +1896,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797446332358,
+      "to": 1797448048688,
       "current": {
         "totalLeads": 73,
         "contacted": 3,
@@ -2024,9 +2029,9 @@
         ]
       },
       "previous": {
-        "totalLeads": 37,
-        "contacted": 11,
-        "contactRatePct": 29.7,
+        "totalLeads": 83,
+        "contacted": 14,
+        "contactRatePct": 16.9,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -2034,19 +2039,24 @@
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 1,
-        "qualified": 10,
-        "qualifiedPct": 90.9,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 8,
-        "bookRatePct": 80,
-        "bookedPast": 8,
-        "consultHeld": 8,
+        "qualified": 12,
+        "qualifiedPct": 85.7,
+        "turnedAway": 3,
+        "turnedAwayReasons": [
+          [
+            "Archived",
+            3
+          ]
+        ],
+        "consultBooked": 10,
+        "bookRatePct": 83.3,
+        "bookedPast": 9,
+        "consultHeld": 9,
         "showRatePct": 100,
         "noShows": 0,
         "noShowPct": 0,
         "agreementSent": 5,
-        "sentRatePct": 62.5,
+        "sentRatePct": 55.6,
         "signed": 0,
         "signRatePct": 0,
         "leadToSignedPct": 0,
@@ -2055,7 +2065,17 @@
         "bySource": [
           [
             "Unknown",
-            20,
+            22,
+            0
+          ],
+          [
+            "8FF Atlanta 2025",
+            11,
+            0
+          ],
+          [
+            "AGM Workshop",
+            9,
             0
           ],
           [
@@ -2064,8 +2084,38 @@
             0
           ],
           [
+            "Direct Traffic",
+            4,
+            0
+          ],
+          [
+            "Digital MKT Performance Assessment - DLF",
+            4,
+            0
+          ],
+          [
             "[DLF] 2027 AI Ready Growth Kit",
             3,
+            0
+          ],
+          [
+            "Calendly – Mairim – Client Accelerator Call",
+            2,
+            0
+          ],
+          [
+            "Digital MKT Performance Assessment DLF",
+            2,
+            0
+          ],
+          [
+            "Calendly – Mairim – Discovery Call",
+            2,
+            0
+          ],
+          [
+            "Cold Outreach",
+            2,
             0
           ],
           [
@@ -2076,6 +2126,46 @@
           [
             "Calendly",
             2,
+            0
+          ],
+          [
+            "8FF Denver Conference",
+            1,
+            0
+          ],
+          [
+            "Calendly – Josh – AGM Attorney Podcast",
+            1,
+            0
+          ],
+          [
+            "Priscilla Castlebary",
+            1,
+            0
+          ],
+          [
+            "AGM Workshop Attendee",
+            1,
+            0
+          ],
+          [
+            "MDB Small and Solo Firms Summit",
+            1,
+            0
+          ],
+          [
+            "Reputation Scorecard DLF",
+            1,
+            0
+          ],
+          [
+            "Marketing Plan 2023 LinkedIn",
+            1,
+            0
+          ],
+          [
+            "Digital Marketing Position Report & Gap Analysis",
+            1,
             0
           ],
           [
@@ -2106,23 +2196,28 @@
         ],
         "byChannel": [
           [
+            "CRM UI",
+            49,
+            0
+          ],
+          [
             "Third Party",
             18,
             0
           ],
           [
-            "CRM UI",
-            9,
-            0
-          ],
-          [
             "Unknown source",
-            6,
+            11,
             0
           ],
           [
             "Meta Ads",
             2,
+            0
+          ],
+          [
+            "CRM Workflows",
+            1,
             0
           ],
           [
@@ -2136,37 +2231,37 @@
             0
           ]
         ],
-        "attributedLeads": 31,
-        "stageMoved": 11,
-        "attributionPct": 83.8,
+        "attributedLeads": 72,
+        "stageMoved": 17,
+        "attributionPct": 86.7,
         "funnel": [
           [
             "New leads",
-            37,
+            83,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            11,
+            14,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            10,
+            12,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            8,
+            10,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            8,
+            9,
             "consultHeld",
             "of booked"
           ],
@@ -2540,7 +2635,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797446332358,
+      "to": 1797448048688,
       "current": {
         "totalLeads": 199,
         "contacted": 18,
@@ -3084,7 +3179,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-16T18:38:52.358Z",
+    "checkedAt": "2026-12-16T19:07:28.688Z",
     "counts": {
       "Call": 63,
       "SMS": 1,
