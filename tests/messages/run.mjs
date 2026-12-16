@@ -269,7 +269,7 @@ const ago = ms => new Date(Date.now() - ms).toISOString();
 test('Big channel: first sync reads everything, later syncs only the recent days, same numbers', async tmp => {
   const w = bigWorld(), h1 = exporter(w), h2 = exporter(w), h3 = exporter(w);
   const a = await sync(tmp, h1, { pass: PASS });
-  eq(a.kpis.sync.counts.Email, 60, 'replies, full'); eq([emailAsks(h1)[0].limit, emailAsks(h1).at(-1).limit, emailAsks(h1).some(x => x.from)], [100, 500, false], 'full: 100 a page, then 500, no start date');
+  eq(a.kpis.sync.counts.Email, 60, 'replies, full'); eq([emailAsks(h1).filter(x => x.limit === 100).length, emailAsks(h1).filter(x => x.limit === 500).length, emailAsks(h1).some(x => x.from)], [10, 10, false], 'full: 10 small pages show it is big, then two whole pulls of 5 pages of 500, no start date');
   const b = await sync(tmp, h2, { pass: PASS });
   const asks = emailAsks(h2); eq([asks.length, asks.every(x => x.from), asks.every(x => x.page === 0)], [2, true, true], 'recent: one page per pull, from a start date');
   eq(Math.round((Date.now() - Date.parse(asks[0].from)) / 36e5), 48, 'overlap in hours');

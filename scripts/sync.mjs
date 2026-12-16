@@ -412,7 +412,7 @@ const diag = {};
 // One pull of one channel. Stops once a whole page is older than the window. An error before the
 // pull reaches the window's edge makes it "incomplete" (what it got is still used); a 4xx on the
 // first page means the channel isn't available to this token or sub-account.
-async function pullOnce(channel, { limit = 100, from = null } = {}) {
+async function pullOnce(channel, { limit = 100, from = null, stopAtBig = false } = {}) {
   const got = new Map();
   const edge = Math.max(since, from || 0);   // a "recent" read stops at `from`; nothing older is asked for
   let cursor, pastEdge = false;
@@ -436,15 +436,17 @@ async function pullOnce(channel, { limit = 100, from = null } = {}) {
       if (t < edge) pastEdge = true;
     }
     if (!r.nextCursor || !batch.length || newest < edge) return { state: 'complete', got };
+    if (stopAtBig && got.size >= BIG) return { big: true, got };
     cursor = r.nextCursor;
   }
   return { state: pastEdge ? 'complete' : 'incomplete', reason: `stopped after ${MAX_PAGES} pages`, got };
 }
 async function pullChannel(channel, plan) {
   let opts = { limit: plan.limit, from: plan.from };
-  const first = await pullOnce(channel, opts);
+  // A channel that turns out to be big on small pages (the very first time) starts over at once with bigger pages.
+  let first = await pullOnce(channel, { ...opts, stopAtBig: plan.mode === 'full' && plan.limit < BIG_PAGE });
+  if (first.big) { opts = { ...opts, limit: BIG_PAGE }; first = await pullOnce(channel, opts); }
   if (first.state === 'unavailable') return { state: 'unavailable', reason: first.reason, got: new Map(), sizes: [] };
-  if (first.got.size >= BIG) opts = { ...opts, limit: BIG_PAGE };   // same messages, fewer and bigger pages
   const pulls = [first, await pullOnce(channel, opts)];
   const ids = p => [...p.got.keys()].sort().join('\n');
   if (ids(pulls[0]) !== ids(pulls[1]) || pulls.some(p => p.state !== 'complete')) pulls.push(await pullOnce(channel, opts));
