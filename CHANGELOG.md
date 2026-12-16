@@ -5,6 +5,9 @@ Versions follow semantic versioning: MAJOR for changes that break existing firms
 Every line is tagged **[client]** (shows on the dashboards, and in their "What's new") or **[internal]** (admin page, scripts, workflows).
 Syncs and firm add/edit actions are not listed.
 
+## v1.49.1 — 17 Dec 2026
+- **[internal]** A sync that waited in the queue now starts from the latest files, not the ones from when it was requested. Otherwise it didn't see what the sync before it had saved, and LFMP did its long once-a-day read again (seen live 16 Dec, run 49867632723; numbers were right, only slow).
+
 ## v1.49.0 — 16 Dec 2026
 - **[internal]** LFMP's sync reads far less (Builder queue item 25). A message channel with 1,000+ messages in the window (today only LFMP's Email, ~9,900, nearly all outbound campaigns) is read in full **once a day**, with 500 messages a page (the very first time it finds out after 10 small pages and starts over). In between, only messages since the last good read minus 2 days are read; the message log of the previous sync supplies the rest (new `scripts/pull-plan.mjs`; state in `details.enc.json` → `messageLog.pulls`, times and a count only). Still pulled twice and combined, same counting, same hold rule. Every client firm is under 1,000, so its requests and files are unchanged.
 - **[internal]** Each sync logs how long every part took ("Time: …"), and stops itself a little before GitHub's job limit so the bell can say "Sync took too long" instead of "unknown error". Limits: clients 15 minutes as before, LFMP 30 (`scripts/plan-matrix.mjs`).

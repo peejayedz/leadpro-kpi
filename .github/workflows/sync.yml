@@ -36,7 +36,10 @@ jobs:
       count: ${{ steps.plan.outputs.count }}
       problems: ${{ steps.plan.outputs.problems }}
     steps:
+      # v1.49.1: the LATEST files, not the ones from when the run was requested (it may have waited in the queue)
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v5
         with:
           node-version: "20"
@@ -62,7 +65,10 @@ jobs:
     # The firm's name in the job title, so GitHub's failure emails and run pages say which firm.
     name: "Sync · ${{ matrix.firm.name || matrix.firm.slug }}"
     steps:
+      # v1.49.1: the LATEST files, not the ones from when the run was requested (it may have waited in the queue)
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v5
         with:
           node-version: "20"
