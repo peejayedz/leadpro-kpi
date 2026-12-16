@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:52:55.272Z",
+  "updatedAt": "2026-12-16T18:09:56.605Z",
   "lastRun": {
-    "at": "2026-12-16T17:52:55.272Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49861361262",
+    "at": "2026-12-16T18:09:56.605Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49864877323",
     "event": "workflow_dispatch",
-    "chained": true
+    "chained": false
   },
   "syncChain": {
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-16T17:52:55.272Z",
+  "lastAnySuccessAt": "2026-12-16T18:09:56.605Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
@@ -49,11 +49,11 @@
       }
     },
     "lfmp": {
-      "status": "failed",
-      "lastAttemptAt": "2026-12-16T17:52:55.272Z",
-      "lastSuccessAt": "2026-12-16T15:52:04.816Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49861361262",
-      "failStreak": 4,
+      "status": "ok",
+      "lastAttemptAt": "2026-12-16T18:09:56.605Z",
+      "lastSuccessAt": "2026-12-16T18:09:56.605Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49864877323",
+      "failStreak": 0,
       "notInPipeline": {
         "last30": {
           "form": 2,
@@ -79,7 +79,7 @@
           "other": 0,
           "bulk": 9,
           "notLeadType": 3,
-          "noInboundSignal": 21
+          "noInboundSignal": 20
         }
       }
     },
@@ -476,7 +476,8 @@
       }
     }
   },
-  "open": [
+  "open": [],
+  "resolved": [
     {
       "id": "lfmp:failed",
       "slug": "lfmp",
@@ -486,10 +487,10 @@
       "firstSeen": "2026-12-16T16:22:56.721Z",
       "lastSeen": "2026-12-16T17:52:55.272Z",
       "count": 4,
-      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49861361262"
-    }
-  ],
-  "resolved": [
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49861361262",
+      "resolvedAt": "2026-12-16T18:09:56.605Z",
+      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/49864877323"
+    },
     {
       "id": "lfmp:failed",
       "slug": "lfmp",
@@ -1116,17 +1117,6 @@
     {
       "id": "lfmp:stale",
       "slug": "lfmp",
-      "kind": "stale",
-      "firstSeen": "2026-12-07T20:05:15.913Z",
-      "lastSeen": "2026-12-08T00:07:49.173Z",
-      "count": 9,
-      "runUrl": null,
-      "resolvedAt": "2026-12-08T00:07:49.173Z",
-      "resolvedRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/47949634256"
-    },
-    {
-      "id": "mahdavi:stale",
-      "slug": "mahdavi",
       "kind": "stale",
       "firstSeen": "2026-12-07T20:05:15.913Z",
       "lastSeen": "2026-12-08T00:07:49.173Z",
