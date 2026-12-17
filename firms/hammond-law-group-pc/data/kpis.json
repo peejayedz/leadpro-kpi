@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:38:35.583Z",
+  "generatedAt": "2026-12-17T19:08:53.337Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797490800000,
-      "to": 1797532715583,
+      "to": 1797534533337,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,12 +55,12 @@
         "bySource": [
           [
             "GMB Colorado Springs",
-            1,
+            2,
             0
           ],
           [
             "LSA - Colorado Springs",
-            1,
+            2,
             0
           ],
           [
@@ -72,17 +72,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            5,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            5,
             "newLeads",
             null
           ],
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 7,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -155,8 +155,18 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Website - Colorado Springs",
+            2,
+            0
+          ],
+          [
             "VA Only",
             2,
+            0
+          ],
+          [
+            "LSA - Denver",
+            1,
             0
           ],
           [
@@ -166,11 +176,6 @@
           ],
           [
             "LSA - Colorado Springs",
-            1,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
             1,
             0
           ],
@@ -188,17 +193,17 @@
         "byChannel": [
           [
             "Third Party",
-            7,
+            9,
             0
           ]
         ],
-        "attributedLeads": 7,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            7,
+            9,
             "newLeads",
             null
           ],
@@ -496,9 +501,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797231600000,
-      "to": 1797532715583,
+      "to": 1797534533337,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -534,7 +539,7 @@
           ],
           [
             "GMB Colorado Springs",
-            9,
+            10,
             0
           ],
           [
@@ -544,7 +549,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -586,17 +591,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            50,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            50,
             "newLeads",
             null
           ],
@@ -919,10 +924,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796927915583,
-      "to": 1797532715583,
+      "from": 1796929733337,
+      "to": 1797534533337,
       "current": {
-        "totalLeads": 49,
+        "totalLeads": 51,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -958,7 +963,7 @@
           ],
           [
             "GMB Colorado Springs",
-            9,
+            10,
             0
           ],
           [
@@ -968,7 +973,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -1015,17 +1020,17 @@
         "byChannel": [
           [
             "Third Party",
-            49,
+            51,
             0
           ]
         ],
-        "attributedLeads": 49,
+        "attributedLeads": 51,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            49,
+            51,
             "newLeads",
             null
           ],
@@ -1161,10 +1166,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794940715583,
-      "to": 1797532715583,
+      "from": 1794942533337,
+      "to": 1797534533337,
       "current": {
-        "totalLeads": 58,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1199,13 +1204,13 @@
             0
           ],
           [
-            "Google My Business - Denver",
+            "GMB Colorado Springs",
             10,
             0
           ],
           [
-            "GMB Colorado Springs",
-            9,
+            "Google My Business - Denver",
+            10,
             0
           ],
           [
@@ -1215,7 +1220,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -1257,17 +1262,17 @@
         "byChannel": [
           [
             "Third Party",
-            58,
+            60,
             0
           ]
         ],
-        "attributedLeads": 58,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            58,
+            60,
             "newLeads",
             null
           ],
@@ -1391,10 +1396,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789756715583,
-      "to": 1797532715583,
+      "from": 1789758533337,
+      "to": 1797534533337,
       "current": {
-        "totalLeads": 58,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1429,13 +1434,13 @@
             0
           ],
           [
-            "Google My Business - Denver",
+            "GMB Colorado Springs",
             10,
             0
           ],
           [
-            "GMB Colorado Springs",
-            9,
+            "Google My Business - Denver",
+            10,
             0
           ],
           [
@@ -1445,7 +1450,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -1487,17 +1492,17 @@
         "byChannel": [
           [
             "Third Party",
-            58,
+            60,
             0
           ]
         ],
-        "attributedLeads": 58,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            58,
+            60,
             "newLeads",
             null
           ],
@@ -1622,9 +1627,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1797532715583,
+      "to": 1797534533337,
       "current": {
-        "totalLeads": 52,
+        "totalLeads": 54,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1660,7 +1665,7 @@
           ],
           [
             "GMB Colorado Springs",
-            9,
+            10,
             0
           ],
           [
@@ -1670,7 +1675,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -1717,17 +1722,17 @@
         "byChannel": [
           [
             "Third Party",
-            52,
+            54,
             0
           ]
         ],
-        "attributedLeads": 52,
+        "attributedLeads": 54,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            52,
+            54,
             "newLeads",
             null
           ],
@@ -2027,9 +2032,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1797532715583,
+      "to": 1797534533337,
       "current": {
-        "totalLeads": 58,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2064,13 +2069,13 @@
             0
           ],
           [
-            "Google My Business - Denver",
+            "GMB Colorado Springs",
             10,
             0
           ],
           [
-            "GMB Colorado Springs",
-            9,
+            "Google My Business - Denver",
+            10,
             0
           ],
           [
@@ -2080,7 +2085,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -2122,17 +2127,17 @@
         "byChannel": [
           [
             "Third Party",
-            58,
+            60,
             0
           ]
         ],
-        "attributedLeads": 58,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            58,
+            60,
             "newLeads",
             null
           ],
@@ -2422,7 +2427,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T18:38:35.583Z",
+    "checkedAt": "2026-12-17T19:08:53.337Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
