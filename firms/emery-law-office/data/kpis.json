@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:37:27.539Z",
+  "generatedAt": "2026-12-17T18:07:25.673Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797529047539,
+      "to": 1797530845673,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -406,7 +406,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797529047539,
+      "to": 1797530845673,
       "current": {
         "totalLeads": 13,
         "contacted": 0,
@@ -509,7 +509,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 8,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -544,30 +544,30 @@
             0
           ],
           [
-            "Website Number Pool",
+            "Google Ads Extension Number",
             2,
             0
           ],
           [
-            "Google Ads Extension Number",
-            1,
+            "Website Number Pool",
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            8,
+            9,
             0
           ]
         ],
-        "attributedLeads": 8,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            9,
             "newLeads",
             null
           ],
@@ -829,10 +829,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796924247539,
-      "to": 1797529047539,
+      "from": 1796926045673,
+      "to": 1797530845673,
       "current": {
-        "totalLeads": 19,
+        "totalLeads": 18,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -867,12 +867,12 @@
             0
           ],
           [
-            "Google Ads Extension Number",
-            4,
+            "(direct)",
+            3,
             0
           ],
           [
-            "(direct)",
+            "Google Ads Extension Number",
             3,
             0
           ],
@@ -885,17 +885,17 @@
         "byChannel": [
           [
             "Third Party",
-            19,
+            18,
             0
           ]
         ],
-        "attributedLeads": 19,
+        "attributedLeads": 18,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            19,
+            18,
             "newLeads",
             null
           ],
@@ -969,12 +969,12 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            8,
+            7,
             0
           ],
           [
             "Google Ads Extension Number",
-            2,
+            3,
             0
           ],
           [
@@ -1041,8 +1041,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794937047539,
-      "to": 1797529047539,
+      "from": 1794938845673,
+      "to": 1797530845673,
       "current": {
         "totalLeads": 61,
         "contacted": 0,
@@ -1241,8 +1241,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789753047539,
-      "to": 1797529047539,
+      "from": 1789754845673,
+      "to": 1797530845673,
       "current": {
         "totalLeads": 61,
         "contacted": 0,
@@ -1442,7 +1442,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797529047539,
+      "to": 1797530845673,
       "current": {
         "totalLeads": 39,
         "contacted": 0,
@@ -1827,7 +1827,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797529047539,
+      "to": 1797530845673,
       "current": {
         "totalLeads": 61,
         "contacted": 0,
@@ -2192,7 +2192,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T17:37:27.539Z",
+    "checkedAt": "2026-12-17T18:07:25.673Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
