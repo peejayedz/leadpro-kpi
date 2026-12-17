@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:09:02.764Z",
+  "generatedAt": "2026-12-17T20:33:18.359Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797538142764,
+      "to": 1797539598359,
       "current": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -53,6 +53,11 @@
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
+          [
+            "Google Ads Assets - PMAX Only",
+            2,
+            0
+          ],
           [
             "GBP - Davenport",
             2,
@@ -84,11 +89,6 @@
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            1,
-            0
-          ],
-          [
             "GBP - Tampa",
             1,
             0
@@ -102,17 +102,17 @@
         "byChannel": [
           [
             "Third Party",
-            13,
+            14,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -155,7 +155,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 14,
+        "totalLeads": 16,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -185,6 +185,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Kissimmee",
+            3,
+            0
+          ],
+          [
             "GBP - Orlando",
             3,
             0
@@ -210,11 +215,6 @@
             0
           ],
           [
-            "GBP - Kissimmee",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
             1,
             0
@@ -228,17 +228,17 @@
         "byChannel": [
           [
             "Third Party",
-            14,
+            16,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 16,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            16,
             "newLeads",
             null
           ],
@@ -511,9 +511,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797538142764,
+      "to": 1797539598359,
       "current": {
-        "totalLeads": 34,
+        "totalLeads": 35,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -553,17 +553,17 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Only",
+            4,
+            0
+          ],
+          [
             "GBP - Deltona",
             4,
             0
           ],
           [
             "(direct)",
-            3,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
             3,
             0
           ],
@@ -601,17 +601,17 @@
         "byChannel": [
           [
             "Third Party",
-            34,
+            35,
             0
           ]
         ],
-        "attributedLeads": 34,
+        "attributedLeads": 35,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            34,
+            35,
             "newLeads",
             null
           ],
@@ -898,10 +898,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796933342764,
-      "to": 1797538142764,
+      "from": 1796934798359,
+      "to": 1797539598359,
       "current": {
-        "totalLeads": 34,
+        "totalLeads": 35,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -941,17 +941,17 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Only",
+            4,
+            0
+          ],
+          [
             "GBP - Deltona",
             4,
             0
           ],
           [
             "(direct)",
-            3,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
             3,
             0
           ],
@@ -989,17 +989,17 @@
         "byChannel": [
           [
             "Third Party",
-            34,
+            35,
             0
           ]
         ],
-        "attributedLeads": 34,
+        "attributedLeads": 35,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            34,
+            35,
             "newLeads",
             null
           ],
@@ -1123,10 +1123,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794946142764,
-      "to": 1797538142764,
+      "from": 1794947598359,
+      "to": 1797539598359,
       "current": {
-        "totalLeads": 34,
+        "totalLeads": 35,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1166,17 +1166,17 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Only",
+            4,
+            0
+          ],
+          [
             "GBP - Deltona",
             4,
             0
           ],
           [
             "(direct)",
-            3,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
             3,
             0
           ],
@@ -1214,17 +1214,17 @@
         "byChannel": [
           [
             "Third Party",
-            34,
+            35,
             0
           ]
         ],
-        "attributedLeads": 34,
+        "attributedLeads": 35,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            34,
+            35,
             "newLeads",
             null
           ],
@@ -1348,10 +1348,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789762142764,
-      "to": 1797538142764,
+      "from": 1789763598359,
+      "to": 1797539598359,
       "current": {
-        "totalLeads": 34,
+        "totalLeads": 35,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1391,17 +1391,17 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Only",
+            4,
+            0
+          ],
+          [
             "GBP - Deltona",
             4,
             0
           ],
           [
             "(direct)",
-            3,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
             3,
             0
           ],
@@ -1439,17 +1439,17 @@
         "byChannel": [
           [
             "Third Party",
-            34,
+            35,
             0
           ]
         ],
-        "attributedLeads": 34,
+        "attributedLeads": 35,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            34,
+            35,
             "newLeads",
             null
           ],
@@ -1574,9 +1574,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797538142764,
+      "to": 1797539598359,
       "current": {
-        "totalLeads": 34,
+        "totalLeads": 35,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1616,17 +1616,17 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Only",
+            4,
+            0
+          ],
+          [
             "GBP - Deltona",
             4,
             0
           ],
           [
             "(direct)",
-            3,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
             3,
             0
           ],
@@ -1664,17 +1664,17 @@
         "byChannel": [
           [
             "Third Party",
-            34,
+            35,
             0
           ]
         ],
-        "attributedLeads": 34,
+        "attributedLeads": 35,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            34,
+            35,
             "newLeads",
             null
           ],
@@ -1962,9 +1962,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797538142764,
+      "to": 1797539598359,
       "current": {
-        "totalLeads": 34,
+        "totalLeads": 35,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2004,17 +2004,17 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Only",
+            4,
+            0
+          ],
+          [
             "GBP - Deltona",
             4,
             0
           ],
           [
             "(direct)",
-            3,
-            0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
             3,
             0
           ],
@@ -2052,17 +2052,17 @@
         "byChannel": [
           [
             "Third Party",
-            34,
+            35,
             0
           ]
         ],
-        "attributedLeads": 34,
+        "attributedLeads": 35,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            34,
+            35,
             "newLeads",
             null
           ],
@@ -2352,7 +2352,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T20:09:02.764Z",
+    "checkedAt": "2026-12-17T20:33:18.359Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
