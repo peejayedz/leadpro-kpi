@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:37:34.674Z",
+  "generatedAt": "2026-12-17T20:07:25.439Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797536254674,
+      "to": 1797538045439,
       "current": {
         "totalLeads": 2,
         "contacted": 1,
@@ -47,16 +47,16 @@
         "noShowPct": 0,
         "agreementSent": 1,
         "sentRatePct": 100,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signed": 1,
+        "signRatePct": 100,
+        "leadToSignedPct": 50,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
           [
             "Unknown",
             1,
-            0
+            1
           ],
           [
             "[DLF] 2027 AI Ready Growth Kit",
@@ -68,7 +68,7 @@
           [
             "Unknown source",
             1,
-            0
+            1
           ],
           [
             "Other referral",
@@ -118,7 +118,7 @@
           ],
           [
             "Signed",
-            0,
+            1,
             "signed",
             "of sent"
           ]
@@ -426,7 +426,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797536254674,
+      "to": 1797538045439,
       "current": {
         "totalLeads": 19,
         "contacted": 1,
@@ -451,9 +451,9 @@
         "noShowPct": 0,
         "agreementSent": 1,
         "sentRatePct": 100,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signed": 1,
+        "signRatePct": 100,
+        "leadToSignedPct": 5.3,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
@@ -465,7 +465,7 @@
           [
             "Unknown",
             1,
-            0
+            1
           ]
         ],
         "byChannel": [
@@ -487,7 +487,7 @@
           [
             "Unknown source",
             1,
-            0
+            1
           ]
         ],
         "attributedLeads": 18,
@@ -532,7 +532,7 @@
           ],
           [
             "Signed",
-            0,
+            1,
             "signed",
             "of sent"
           ]
@@ -914,8 +914,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796931454674,
-      "to": 1797536254674,
+      "from": 1796933245439,
+      "to": 1797538045439,
       "current": {
         "totalLeads": 37,
         "contacted": 1,
@@ -940,9 +940,9 @@
         "noShowPct": 0,
         "agreementSent": 1,
         "sentRatePct": 100,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signed": 1,
+        "signRatePct": 100,
+        "leadToSignedPct": 2.7,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
@@ -954,7 +954,7 @@
           [
             "Unknown",
             1,
-            0
+            1
           ],
           [
             "[WILBB] 2027 AI Ready Growth Kit",
@@ -981,7 +981,7 @@
           [
             "Unknown source",
             1,
-            0
+            1
           ]
         ],
         "attributedLeads": 36,
@@ -1026,7 +1026,7 @@
           ],
           [
             "Signed",
-            0,
+            1,
             "signed",
             "of sent"
           ]
@@ -1161,8 +1161,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794944254674,
-      "to": 1797536254674,
+      "from": 1794946045439,
+      "to": 1797538045439,
       "current": {
         "totalLeads": 117,
         "contacted": 5,
@@ -1187,9 +1187,9 @@
         "noShowPct": 0,
         "agreementSent": 1,
         "sentRatePct": 50,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signed": 1,
+        "signRatePct": 100,
+        "leadToSignedPct": 0.9,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
@@ -1201,7 +1201,7 @@
           [
             "Unknown",
             15,
-            0
+            1
           ],
           [
             "Referral",
@@ -1248,7 +1248,7 @@
           [
             "Unknown source",
             6,
-            0
+            1
           ],
           [
             "CRM UI",
@@ -1303,7 +1303,7 @@
           ],
           [
             "Signed",
-            0,
+            1,
             "signed",
             "of sent"
           ]
@@ -1563,8 +1563,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789760254674,
-      "to": 1797536254674,
+      "from": 1789762045439,
+      "to": 1797538045439,
       "current": {
         "totalLeads": 205,
         "contacted": 19,
@@ -1594,9 +1594,9 @@
         "noShowPct": 0,
         "agreementSent": 6,
         "sentRatePct": 54.5,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signed": 1,
+        "signRatePct": 16.7,
+        "leadToSignedPct": 0.5,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
@@ -1608,7 +1608,7 @@
           [
             "Unknown",
             38,
-            0
+            1
           ],
           [
             "8FF Atlanta 2025",
@@ -1760,7 +1760,7 @@
           [
             "Unknown source",
             21,
-            0
+            1
           ],
           [
             "Other referral",
@@ -1820,7 +1820,7 @@
           ],
           [
             "Signed",
-            0,
+            1,
             "signed",
             "of sent"
           ]
@@ -1926,7 +1926,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797536254674,
+      "to": 1797538045439,
       "current": {
         "totalLeads": 79,
         "contacted": 4,
@@ -1951,9 +1951,9 @@
         "noShowPct": 0,
         "agreementSent": 1,
         "sentRatePct": 50,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signed": 1,
+        "signRatePct": 100,
+        "leadToSignedPct": 1.3,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
@@ -1965,7 +1965,7 @@
           [
             "Unknown",
             6,
-            0
+            1
           ],
           [
             "Referral",
@@ -2007,7 +2007,7 @@
           [
             "Unknown source",
             4,
-            0
+            1
           ]
         ],
         "attributedLeads": 75,
@@ -2052,7 +2052,7 @@
           ],
           [
             "Signed",
-            0,
+            1,
             "signed",
             "of sent"
           ]
@@ -2665,7 +2665,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797536254674,
+      "to": 1797538045439,
       "current": {
         "totalLeads": 205,
         "contacted": 19,
@@ -2695,9 +2695,9 @@
         "noShowPct": 0,
         "agreementSent": 6,
         "sentRatePct": 54.5,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signed": 1,
+        "signRatePct": 16.7,
+        "leadToSignedPct": 0.5,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
@@ -2709,7 +2709,7 @@
           [
             "Unknown",
             38,
-            0
+            1
           ],
           [
             "8FF Atlanta 2025",
@@ -2861,7 +2861,7 @@
           [
             "Unknown source",
             21,
-            0
+            1
           ],
           [
             "Other referral",
@@ -2921,7 +2921,7 @@
           ],
           [
             "Signed",
-            0,
+            1,
             "signed",
             "of sent"
           ]
@@ -3209,7 +3209,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T19:37:34.674Z",
+    "checkedAt": "2026-12-17T20:07:25.439Z",
     "counts": {
       "Call": 63,
       "SMS": 1,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:39:04.029Z",
+  "generatedAt": "2026-12-17T20:09:02.764Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797536344029,
+      "to": 1797538142764,
       "current": {
-        "totalLeads": 12,
+        "totalLeads": 13,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Lakeland",
             2,
             0
@@ -66,11 +71,6 @@
           [
             "GBP - Orlando",
             2,
-            0
-          ],
-          [
-            "GBP - Davenport",
-            1,
             0
           ],
           [
@@ -102,17 +102,17 @@
         "byChannel": [
           [
             "Third Party",
-            12,
+            13,
             0
           ]
         ],
-        "attributedLeads": 12,
+        "attributedLeads": 13,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            12,
+            13,
             "newLeads",
             null
           ],
@@ -155,7 +155,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 12,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -190,6 +190,16 @@
             0
           ],
           [
+            "GBP - Deltona",
+            2,
+            0
+          ],
+          [
+            "GBP - Poinciana",
+            2,
+            0
+          ],
+          [
             "Website Pool - New English",
             2,
             0
@@ -197,11 +207,6 @@
           [
             "Google Ads Assets - PMAX Only",
             2,
-            0
-          ],
-          [
-            "GBP - Poinciana",
-            1,
             0
           ],
           [
@@ -215,11 +220,6 @@
             0
           ],
           [
-            "GBP - Deltona",
-            1,
-            0
-          ],
-          [
             "(direct)",
             1,
             0
@@ -228,17 +228,17 @@
         "byChannel": [
           [
             "Third Party",
-            12,
+            14,
             0
           ]
         ],
-        "attributedLeads": 12,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            12,
+            14,
             "newLeads",
             null
           ],
@@ -511,9 +511,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797536344029,
+      "to": 1797538142764,
       "current": {
-        "totalLeads": 33,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -573,6 +573,11 @@
             0
           ],
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Lakeland",
             2,
             0
@@ -591,27 +596,22 @@
             "GBP - Poinciana",
             2,
             0
-          ],
-          [
-            "GBP - Davenport",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            34,
             0
           ]
         ],
-        "attributedLeads": 33,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            33,
+            34,
             "newLeads",
             null
           ],
@@ -898,10 +898,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796931544029,
-      "to": 1797536344029,
+      "from": 1796933342764,
+      "to": 1797538142764,
       "current": {
-        "totalLeads": 33,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -961,6 +961,11 @@
             0
           ],
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Lakeland",
             2,
             0
@@ -979,27 +984,22 @@
             "GBP - Poinciana",
             2,
             0
-          ],
-          [
-            "GBP - Davenport",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            34,
             0
           ]
         ],
-        "attributedLeads": 33,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            33,
+            34,
             "newLeads",
             null
           ],
@@ -1123,10 +1123,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794944344029,
-      "to": 1797536344029,
+      "from": 1794946142764,
+      "to": 1797538142764,
       "current": {
-        "totalLeads": 33,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1186,6 +1186,11 @@
             0
           ],
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Lakeland",
             2,
             0
@@ -1204,27 +1209,22 @@
             "GBP - Poinciana",
             2,
             0
-          ],
-          [
-            "GBP - Davenport",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            34,
             0
           ]
         ],
-        "attributedLeads": 33,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            33,
+            34,
             "newLeads",
             null
           ],
@@ -1348,10 +1348,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789760344029,
-      "to": 1797536344029,
+      "from": 1789762142764,
+      "to": 1797538142764,
       "current": {
-        "totalLeads": 33,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1411,6 +1411,11 @@
             0
           ],
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Lakeland",
             2,
             0
@@ -1429,27 +1434,22 @@
             "GBP - Poinciana",
             2,
             0
-          ],
-          [
-            "GBP - Davenport",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            34,
             0
           ]
         ],
-        "attributedLeads": 33,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            33,
+            34,
             "newLeads",
             null
           ],
@@ -1574,9 +1574,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797536344029,
+      "to": 1797538142764,
       "current": {
-        "totalLeads": 33,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1636,6 +1636,11 @@
             0
           ],
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Lakeland",
             2,
             0
@@ -1654,27 +1659,22 @@
             "GBP - Poinciana",
             2,
             0
-          ],
-          [
-            "GBP - Davenport",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            34,
             0
           ]
         ],
-        "attributedLeads": 33,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            33,
+            34,
             "newLeads",
             null
           ],
@@ -1962,9 +1962,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797536344029,
+      "to": 1797538142764,
       "current": {
-        "totalLeads": 33,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2024,6 +2024,11 @@
             0
           ],
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Lakeland",
             2,
             0
@@ -2042,27 +2047,22 @@
             "GBP - Poinciana",
             2,
             0
-          ],
-          [
-            "GBP - Davenport",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            34,
             0
           ]
         ],
-        "attributedLeads": 33,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            33,
+            34,
             "newLeads",
             null
           ],
@@ -2352,7 +2352,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T19:39:04.029Z",
+    "checkedAt": "2026-12-17T20:09:02.764Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
