@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:13:16.873Z",
+  "updatedAt": "2026-12-17T18:35:41.027Z",
   "lastRun": {
-    "at": "2026-12-17T18:13:16.873Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50122008061",
+    "at": "2026-12-17T18:35:41.027Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50124877615",
     "event": "workflow_dispatch",
-    "chained": true
+    "chained": false
   },
   "syncChain": {
     "value": "on",
@@ -474,9 +474,28 @@
           "noInboundSignal": 1
         }
       }
+    },
+    "mccarthy-and-akers-plc": {
+      "status": "failed",
+      "lastAttemptAt": "2026-12-17T18:35:41.027Z",
+      "lastSuccessAt": null,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50124877615",
+      "failStreak": 1
     }
   },
-  "open": [],
+  "open": [
+    {
+      "id": "mccarthy-and-akers-plc:failed",
+      "slug": "mccarthy-and-akers-plc",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "timeout",
+      "firstSeen": "2026-12-17T18:35:41.027Z",
+      "lastSeen": "2026-12-17T18:35:41.027Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50124877615"
+    }
+  ],
   "resolved": [
     {
       "id": "lfmp:failed",
