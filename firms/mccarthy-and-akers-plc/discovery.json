@@ -1,0 +1,200 @@
+{
+  "generatedAt": "2026-12-17T18:20:27.919Z",
+  "slug": "mccarthy-and-akers-plc",
+  "locationId": "EQf1udPIwmCSZX2C0Czh",
+  "locationName": "McCarthy & Akers, PLC",
+  "scopes": {
+    "checkedAt": "2026-12-17T18:20:17.136Z",
+    "ok": [
+      "opportunities.readonly",
+      "contacts.readonly",
+      "users.readonly",
+      "locations.readonly",
+      "locations/customFields.readonly",
+      "calendars.readonly",
+      "calendars/events.readonly",
+      "conversations.readonly",
+      "conversations/message.readonly"
+    ],
+    "missing": [],
+    "unchecked": [],
+    "tokenRejected": false
+  },
+  "pipelines": [
+    {
+      "id": "CyDJdOxI8UfuR4pIAb8G",
+      "name": "Leads",
+      "stages": [
+        {
+          "id": "8dd98b25-4a3c-45e9-94c0-771822c606dd",
+          "name": "Phone Lead",
+          "position": 0
+        },
+        {
+          "id": "e2ea04c3-305b-4338-867d-e9285160f4ae",
+          "name": "Web Lead",
+          "position": 1
+        },
+        {
+          "id": "0e99dfe2-2122-485f-8b5e-f7c954fc8c67",
+          "name": "Lead Referred",
+          "position": 2
+        },
+        {
+          "id": "4b56a306-b993-484a-866b-2d29f06f8001",
+          "name": "Follow-up Needed",
+          "position": 3
+        },
+        {
+          "id": "ffce0907-ae59-461d-9e02-14a609d47ee8",
+          "name": "Consultation Scheduled",
+          "position": 4
+        },
+        {
+          "id": "ae2d3abf-b4ac-452a-819f-91357a70be9d",
+          "name": "Showed - LOE sent",
+          "position": 5
+        },
+        {
+          "id": "b46ab5d6-00a6-49fd-9c62-67d27989bfc4",
+          "name": "Showed - Did not engage",
+          "position": 6
+        },
+        {
+          "id": "68c737d9-2df4-4980-954e-755438a38d48",
+          "name": "Showed - Referred",
+          "position": 7
+        },
+        {
+          "id": "2b366c4d-c69c-4e00-8d5d-dd694ece8546",
+          "name": "Showed - Waiting on decision",
+          "position": 8
+        },
+        {
+          "id": "d18b194c-9446-4418-ae96-7f79ed0e873b",
+          "name": "No Show",
+          "position": 9
+        },
+        {
+          "id": "e6003c3a-e13b-4eee-a038-abc6a41420b6",
+          "name": "Engaged",
+          "position": 10
+        },
+        {
+          "id": "a5025065-84fd-4953-b9e5-59abd05431ac",
+          "name": "Consultation Cancelled",
+          "position": 11
+        }
+      ]
+    },
+    {
+      "id": "uoHsdwOPIF1fNurUOP55",
+      "name": "Pipelien (Main)",
+      "stages": [
+        {
+          "id": "5e99bfcc-bdc7-44e7-b3b4-783d966c170e",
+          "name": "Stage 1: Web Lead",
+          "position": 0
+        },
+        {
+          "id": "5090423e-92bd-4750-9bd8-315ace3b31af",
+          "name": "Stage 2: Phone lead",
+          "position": 1
+        },
+        {
+          "id": "58932c98-d134-4680-b828-ee60839cbb4d",
+          "name": "Stage 3: Lead Contacted?",
+          "position": 2
+        },
+        {
+          "id": "d143fa4c-4635-4ee2-9aa0-5b5739f28633",
+          "name": "Stage 4: Lead Qualified?",
+          "position": 3
+        },
+        {
+          "id": "10fe9bd3-f471-4067-8afc-db0f863be5cd",
+          "name": "Stage 5: Booked Consultation",
+          "position": 4
+        },
+        {
+          "id": "e02895e2-b1f3-4548-b9a6-4aa23f4d1b64",
+          "name": "Stage 6: Consultation Showed - Agreement Sent",
+          "position": 5
+        },
+        {
+          "id": "38904080-1ae6-44d8-ae05-7f74e9899995",
+          "name": "Stage 7: Consultation Showed - Lead Rejected",
+          "position": 6
+        },
+        {
+          "id": "1bf9e8ab-bd44-4be5-907b-cfebf6cb2e9a",
+          "name": "Stage 8: Consultation Showed - Lead Referred",
+          "position": 7
+        },
+        {
+          "id": "c4f88edf-7574-4f2e-9c97-fbe1b961c396",
+          "name": "Stage 9: Consultation Showed - Lead Thinking",
+          "position": 8
+        },
+        {
+          "id": "f970ea64-3d59-41b4-9bea-27cf0e63bf7b",
+          "name": "Stage 10: Consultation No Show",
+          "position": 9
+        },
+        {
+          "id": "80b1cbcf-25fb-4c21-a136-5a317f2e9673",
+          "name": "Stage 11: Agreement Signed",
+          "position": 10
+        },
+        {
+          "id": "21cb8e9b-046d-4ce6-bfd9-dc2faf51d607",
+          "name": "Stage 12: Referred Lead Accepted?",
+          "position": 11
+        }
+      ]
+    }
+  ],
+  "calendars": [
+    {
+      "id": "CpqDtnHHQUTAqVYDsqWa",
+      "name": "Dan Mitchell's Personal Calendar",
+      "active": true
+    },
+    {
+      "id": "N6wINX6Ft6fsytMP1f0X",
+      "name": "Josh Petersen's Personal Calendar",
+      "active": true
+    },
+    {
+      "id": "NknOQcBQxfOTncHEkEHl",
+      "name": "Maria Cook's Personal Calendar",
+      "active": true
+    },
+    {
+      "id": "Vsd70zv29Y0k54NStiOS",
+      "name": "Christina Cole's Personal Calendar",
+      "active": true
+    },
+    {
+      "id": "XD6Ap4vKImmdlEWV7PXf",
+      "name": "Matteo Stocco's Personal Calendar",
+      "active": true
+    },
+    {
+      "id": "XPiMR4VexN5F0uByG5YY",
+      "name": "Claire Dotson's Personal Calendar",
+      "active": true
+    }
+  ],
+  "customFields": {
+    "contact": [],
+    "opportunity": [
+      {
+        "id": "UAj6TTNRXpCtqKyw6VAG",
+        "name": "Lead Qualification",
+        "fieldKey": "opportunity.lead_qualification",
+        "dataType": "SINGLE_OPTIONS"
+      }
+    ]
+  }
+}
