@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:08:55.210Z",
+  "generatedAt": "2026-12-17T15:38:50.201Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797520135210,
+      "to": 1797521930201,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,12 +54,17 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "GBP - Deltona",
+            "GBP - Orlando",
+            2,
+            0
+          ],
+          [
+            "GBP - Tampa",
             1,
             0
           ],
           [
-            "GBP - Orlando",
+            "GBP - Deltona",
             1,
             0
           ],
@@ -72,17 +77,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            5,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            5,
             "newLeads",
             null
           ],
@@ -446,9 +451,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797520135210,
+      "to": 1797521930201,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 26,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -479,7 +484,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            5,
+            6,
             0
           ],
           [
@@ -498,6 +503,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             2,
             0
@@ -513,11 +523,6 @@
             0
           ],
           [
-            "GBP - Tampa",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
             1,
             0
@@ -526,17 +531,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            26,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 26,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            26,
             "newLeads",
             null
           ],
@@ -823,10 +828,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796915335210,
-      "to": 1797520135210,
+      "from": 1796917130201,
+      "to": 1797521930201,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 26,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -857,7 +862,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            5,
+            6,
             0
           ],
           [
@@ -876,6 +881,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             2,
             0
@@ -891,11 +901,6 @@
             0
           ],
           [
-            "GBP - Tampa",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
             1,
             0
@@ -904,17 +909,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            26,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 26,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            26,
             "newLeads",
             null
           ],
@@ -1038,10 +1043,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794928135210,
-      "to": 1797520135210,
+      "from": 1794929930201,
+      "to": 1797521930201,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 26,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1072,7 +1077,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            5,
+            6,
             0
           ],
           [
@@ -1091,6 +1096,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             2,
             0
@@ -1106,11 +1116,6 @@
             0
           ],
           [
-            "GBP - Tampa",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
             1,
             0
@@ -1119,17 +1124,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            26,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 26,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            26,
             "newLeads",
             null
           ],
@@ -1253,10 +1258,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789744135210,
-      "to": 1797520135210,
+      "from": 1789745930201,
+      "to": 1797521930201,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 26,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1287,7 +1292,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            5,
+            6,
             0
           ],
           [
@@ -1306,6 +1311,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             2,
             0
@@ -1321,11 +1331,6 @@
             0
           ],
           [
-            "GBP - Tampa",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
             1,
             0
@@ -1334,17 +1339,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            26,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 26,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            26,
             "newLeads",
             null
           ],
@@ -1469,9 +1474,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797520135210,
+      "to": 1797521930201,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 26,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1502,7 +1507,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            5,
+            6,
             0
           ],
           [
@@ -1521,6 +1526,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             2,
             0
@@ -1536,11 +1546,6 @@
             0
           ],
           [
-            "GBP - Tampa",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
             1,
             0
@@ -1549,17 +1554,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            26,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 26,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            26,
             "newLeads",
             null
           ],
@@ -1847,9 +1852,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797520135210,
+      "to": 1797521930201,
       "current": {
-        "totalLeads": 24,
+        "totalLeads": 26,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1880,7 +1885,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            5,
+            6,
             0
           ],
           [
@@ -1899,6 +1904,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             2,
             0
@@ -1914,11 +1924,6 @@
             0
           ],
           [
-            "GBP - Tampa",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
             1,
             0
@@ -1927,17 +1932,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            26,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 26,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            26,
             "newLeads",
             null
           ],
@@ -2227,7 +2232,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T15:08:55.210Z",
+    "checkedAt": "2026-12-17T15:38:50.201Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
