@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:09:02.790Z",
+  "generatedAt": "2026-12-17T17:39:02.087Z",
   "location": "Sralla Family Law, PLLC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797527342790,
+      "to": 1797529142087,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -441,7 +441,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797527342790,
+      "to": 1797529142087,
       "current": {
         "totalLeads": 35,
         "contacted": 0,
@@ -564,7 +564,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 17,
+        "totalLeads": 18,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -607,22 +607,27 @@
             "Google Local Services Ads",
             4,
             0
+          ],
+          [
+            "Google Ads Extension Number",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            17,
+            18,
             0
           ]
         ],
-        "attributedLeads": 17,
+        "attributedLeads": 18,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            17,
+            18,
             "newLeads",
             null
           ],
@@ -889,10 +894,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796922542790,
-      "to": 1797527342790,
+      "from": 1796924342087,
+      "to": 1797529142087,
       "current": {
-        "totalLeads": 45,
+        "totalLeads": 44,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -938,7 +943,7 @@
           ],
           [
             "Google Ads Extension Number",
-            6,
+            5,
             0
           ],
           [
@@ -960,17 +965,17 @@
         "byChannel": [
           [
             "Third Party",
-            45,
+            44,
             0
           ]
         ],
-        "attributedLeads": 45,
+        "attributedLeads": 44,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            45,
+            44,
             "newLeads",
             null
           ],
@@ -1013,7 +1018,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 28,
+        "totalLeads": 29,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1059,24 +1064,24 @@
           ],
           [
             "Google Ads Extension Number",
-            2,
+            3,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            28,
+            29,
             0
           ]
         ],
-        "attributedLeads": 28,
+        "attributedLeads": 29,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            28,
+            29,
             "newLeads",
             null
           ],
@@ -1121,8 +1126,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794935342790,
-      "to": 1797527342790,
+      "from": 1794937142087,
+      "to": 1797529142087,
       "current": {
         "totalLeads": 133,
         "contacted": 0,
@@ -1353,8 +1358,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789751342790,
-      "to": 1797527342790,
+      "from": 1789753142087,
+      "to": 1797529142087,
       "current": {
         "totalLeads": 324,
         "contacted": 0,
@@ -1574,7 +1579,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797527342790,
+      "to": 1797529142087,
       "current": {
         "totalLeads": 87,
         "contacted": 0,
@@ -2028,7 +2033,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797527342790,
+      "to": 1797529142087,
       "current": {
         "totalLeads": 308,
         "contacted": 0,
@@ -2435,7 +2440,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T17:09:02.790Z",
+    "checkedAt": "2026-12-17T17:39:02.087Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
