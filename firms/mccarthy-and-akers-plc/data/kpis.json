@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:09:28.994Z",
+  "generatedAt": "2026-12-17T19:39:13.074Z",
   "location": "McCarthy & Akers, PLC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797534568994,
+      "to": 1797536353074,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -348,7 +348,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797534568994,
+      "to": 1797536353074,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -673,8 +673,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796929768994,
-      "to": 1797534568994,
+      "from": 1796931553074,
+      "to": 1797536353074,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -836,8 +836,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794942568994,
-      "to": 1797534568994,
+      "from": 1794944353074,
+      "to": 1797536353074,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -999,8 +999,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789758568994,
-      "to": 1797534568994,
+      "from": 1789760353074,
+      "to": 1797536353074,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -1011,7 +1011,7 @@
         "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 16,
+        "notInPipeline": 15,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1090,7 +1090,7 @@
         "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 18,
+        "notInPipeline": 19,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1163,7 +1163,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797534568994,
+      "to": 1797536353074,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -1489,7 +1489,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797534568994,
+      "to": 1797536353074,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -1817,7 +1817,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T19:09:28.994Z",
+    "checkedAt": "2026-12-17T19:39:13.074Z",
     "counts": {
       "Call": 0,
       "SMS": 3,

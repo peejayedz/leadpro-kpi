@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:07:26.212Z",
+  "generatedAt": "2026-12-17T19:37:34.674Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797483600000,
-      "to": 1797534446212,
+      "to": 1797536254674,
       "current": {
         "totalLeads": 2,
         "contacted": 1,
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -156,24 +156,29 @@
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
+          [
+            "Meta Ads",
+            1,
+            0
+          ],
           [
             "Third Party",
             1,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -421,7 +426,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797534446212,
+      "to": 1797536254674,
       "current": {
         "totalLeads": 19,
         "contacted": 1,
@@ -534,7 +539,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 11,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -569,12 +574,12 @@
             0
           ],
           [
-            "Calendly – Mairim – Client Accelerator Call",
-            1,
+            "Unknown",
+            2,
             0
           ],
           [
-            "Unknown",
+            "Calendly – Mairim – Client Accelerator Call",
             1,
             0
           ]
@@ -587,7 +592,7 @@
           ],
           [
             "CRM UI",
-            2,
+            3,
             0
           ],
           [
@@ -601,13 +606,13 @@
             0
           ]
         ],
-        "attributedLeads": 9,
+        "attributedLeads": 10,
         "stageMoved": 0,
-        "attributionPct": 81.8,
+        "attributionPct": 83.3,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
@@ -909,12 +914,12 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796929646212,
-      "to": 1797534446212,
+      "from": 1796931454674,
+      "to": 1797536254674,
       "current": {
-        "totalLeads": 38,
+        "totalLeads": 37,
         "contacted": 1,
-        "contactRatePct": 2.6,
+        "contactRatePct": 2.7,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -948,7 +953,7 @@
           ],
           [
             "Unknown",
-            2,
+            1,
             0
           ],
           [
@@ -977,20 +982,15 @@
             "Unknown source",
             1,
             0
-          ],
-          [
-            "CRM UI",
-            1,
-            0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 36,
         "stageMoved": 1,
-        "attributionPct": 97.4,
+        "attributionPct": 97.3,
         "funnel": [
           [
             "New leads",
-            38,
+            37,
             "newLeads",
             null
           ],
@@ -1033,9 +1033,9 @@
         ]
       },
       "previous": {
-        "totalLeads": 30,
+        "totalLeads": 31,
         "contacted": 3,
-        "contactRatePct": 10,
+        "contactRatePct": 9.7,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1073,12 +1073,12 @@
             0
           ],
           [
-            "Calendly – Mairim – Client Accelerator Call",
-            1,
+            "Unknown",
+            2,
             0
           ],
           [
-            "Unknown",
+            "Calendly – Mairim – Client Accelerator Call",
             1,
             0
           ]
@@ -1096,7 +1096,7 @@
           ],
           [
             "CRM UI",
-            4,
+            5,
             0
           ],
           [
@@ -1110,13 +1110,13 @@
             0
           ]
         ],
-        "attributedLeads": 27,
+        "attributedLeads": 28,
         "stageMoved": 3,
-        "attributionPct": 90,
+        "attributionPct": 90.3,
         "funnel": [
           [
             "New leads",
-            30,
+            31,
             "newLeads",
             null
           ],
@@ -1161,8 +1161,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1794942446212,
-      "to": 1797534446212,
+      "from": 1794944254674,
+      "to": 1797536254674,
       "current": {
         "totalLeads": 117,
         "contacted": 5,
@@ -1563,8 +1563,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789758446212,
-      "to": 1797534446212,
+      "from": 1789760254674,
+      "to": 1797536254674,
       "current": {
         "totalLeads": 205,
         "contacted": 19,
@@ -1926,7 +1926,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797534446212,
+      "to": 1797536254674,
       "current": {
         "totalLeads": 79,
         "contacted": 4,
@@ -2665,7 +2665,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797534446212,
+      "to": 1797536254674,
       "current": {
         "totalLeads": 205,
         "contacted": 19,
@@ -3209,7 +3209,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-17T19:07:26.212Z",
+    "checkedAt": "2026-12-17T19:37:34.674Z",
     "counts": {
       "Call": 63,
       "SMS": 1,
