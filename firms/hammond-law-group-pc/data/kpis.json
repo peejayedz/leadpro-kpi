@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:38:52.049Z",
+  "generatedAt": "2026-12-18T18:08:42.330Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797577200000,
-      "to": 1797615532049,
+      "to": 1797617322330,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -54,12 +54,17 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "VA Only",
-            2,
+            "GMB Colorado Springs",
+            1,
             0
           ],
           [
             "Website - Colorado Springs",
+            1,
+            0
+          ],
+          [
+            "VA Only",
             1,
             0
           ]
@@ -120,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -150,6 +155,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GMB Colorado Springs",
+            1,
+            0
+          ],
+          [
             "LSA - Colorado Springs",
             1,
             0
@@ -163,17 +173,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -476,7 +486,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797231600000,
-      "to": 1797615532049,
+      "to": 1797617322330,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -509,16 +519,16 @@
         "bySource": [
           [
             "VA Only",
-            18,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            10,
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
+            11,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             10,
             0
           ],
@@ -909,8 +919,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797010732049,
-      "to": 1797615532049,
+      "from": 1797012522330,
+      "to": 1797617322330,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -943,16 +953,16 @@
         "bySource": [
           [
             "VA Only",
-            18,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            10,
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
+            11,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             10,
             0
           ],
@@ -1156,8 +1166,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795023532049,
-      "to": 1797615532049,
+      "from": 1795025322330,
+      "to": 1797617322330,
       "current": {
         "totalLeads": 75,
         "contacted": 0,
@@ -1190,16 +1200,16 @@
         "bySource": [
           [
             "VA Only",
-            18,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            10,
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
+            11,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             10,
             0
           ],
@@ -1396,8 +1406,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789839532049,
-      "to": 1797615532049,
+      "from": 1789841322330,
+      "to": 1797617322330,
       "current": {
         "totalLeads": 75,
         "contacted": 0,
@@ -1430,16 +1440,16 @@
         "bySource": [
           [
             "VA Only",
-            18,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            10,
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
+            11,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             10,
             0
           ],
@@ -1637,7 +1647,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1797615532049,
+      "to": 1797617322330,
       "current": {
         "totalLeads": 69,
         "contacted": 0,
@@ -1670,16 +1680,16 @@
         "bySource": [
           [
             "VA Only",
-            18,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            10,
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
+            11,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             10,
             0
           ],
@@ -2052,7 +2062,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1797615532049,
+      "to": 1797617322330,
       "current": {
         "totalLeads": 75,
         "contacted": 0,
@@ -2085,16 +2095,16 @@
         "bySource": [
           [
             "VA Only",
-            18,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            10,
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
+            11,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             10,
             0
           ],
@@ -2457,7 +2467,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-18T17:38:52.049Z",
+    "checkedAt": "2026-12-18T18:08:42.330Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
