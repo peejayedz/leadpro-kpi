@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:41:11.454Z",
+  "updatedAt": "2026-12-18T20:12:35.780Z",
   "lastRun": {
-    "at": "2026-12-18T19:41:11.454Z",
-    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
+    "at": "2026-12-18T20:12:35.780Z",
+    "url": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
     "event": "workflow_dispatch",
     "chained": true
   },
@@ -11,13 +11,13 @@
     "value": "on",
     "offSince": null
   },
-  "lastAnySuccessAt": "2026-12-18T19:41:11.454Z",
+  "lastAnySuccessAt": "2026-12-18T20:12:35.780Z",
   "firms": {
     "mahdavi": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
-      "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
+      "lastSuccessAt": "2026-12-18T20:12:35.780Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -49,11 +49,11 @@
       }
     },
     "lfmp": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 1,
@@ -84,11 +84,11 @@
       }
     },
     "hedayati-law-group-p-c": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -119,11 +119,11 @@
       }
     },
     "emery-law-office": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -155,9 +155,9 @@
     },
     "zz-test-2": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
-      "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
+      "lastSuccessAt": "2026-12-18T20:12:35.780Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -189,11 +189,11 @@
       }
     },
     "boca-dental": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -224,11 +224,11 @@
       }
     },
     "dumas-and-sanclemente": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -259,11 +259,11 @@
       }
     },
     "asghar-law": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -294,11 +294,11 @@
       }
     },
     "the-law-office-of-polly-tatum": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -329,11 +329,11 @@
       }
     },
     "hammond-law-group-pc": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0,
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1,
       "notInPipeline": {
         "last30": {
           "form": 0,
@@ -364,17 +364,17 @@
       }
     },
     "palm-beach-plastic-and-cosmetic-surgery": {
-      "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
+      "status": "failed",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
       "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
-      "failStreak": 0
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
+      "failStreak": 1
     },
     "key-west-criminal-defense": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
-      "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
+      "lastSuccessAt": "2026-12-18T20:12:35.780Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -407,9 +407,9 @@
     },
     "pardy-and-rodriguez-p-a": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
-      "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
+      "lastSuccessAt": "2026-12-18T20:12:35.780Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -442,9 +442,9 @@
     },
     "sralla-family-law-pllc": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
-      "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
+      "lastSuccessAt": "2026-12-18T20:12:35.780Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -477,9 +477,9 @@
     },
     "mccarthy-and-akers-plc": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T19:41:11.454Z",
-      "lastSuccessAt": "2026-12-18T19:41:11.454Z",
-      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50373223844",
+      "lastAttemptAt": "2026-12-18T20:12:35.780Z",
+      "lastSuccessAt": "2026-12-18T20:12:35.780Z",
+      "lastRunUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171",
       "failStreak": 0,
       "notInPipeline": {
         "last30": {
@@ -511,7 +511,107 @@
       }
     }
   },
-  "open": [],
+  "open": [
+    {
+      "id": "lfmp:failed",
+      "slug": "lfmp",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "hedayati-law-group-p-c:failed",
+      "slug": "hedayati-law-group-p-c",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "emery-law-office:failed",
+      "slug": "emery-law-office",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "dumas-and-sanclemente:failed",
+      "slug": "dumas-and-sanclemente",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "boca-dental:failed",
+      "slug": "boca-dental",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "asghar-law:failed",
+      "slug": "asghar-law",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "the-law-office-of-polly-tatum:failed",
+      "slug": "the-law-office-of-polly-tatum",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "hammond-law-group-pc:failed",
+      "slug": "hammond-law-group-pc",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    },
+    {
+      "id": "palm-beach-plastic-and-cosmetic-surgery:failed",
+      "slug": "palm-beach-plastic-and-cosmetic-surgery",
+      "kind": "failed",
+      "category": "unknown",
+      "detail": "no-result",
+      "firstSeen": "2026-12-18T20:12:35.780Z",
+      "lastSeen": "2026-12-18T20:12:35.780Z",
+      "count": 1,
+      "runUrl": "https://github.com/peejayedz/leadpro-kpi/actions/runs/50378368171"
+    }
+  ],
   "resolved": [
     {
       "id": "mccarthy-and-akers-plc:failed",
