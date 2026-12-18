@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:37:34.269Z",
+  "generatedAt": "2026-12-18T14:07:35.656Z",
   "location": "Hedayati Law Group, P.C",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1797570000000,
-      "to": 1797601054269,
+      "to": 1797602855656,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 2,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,35 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "facebook / cpc",
+            1,
+            0
+          ],
+          [
+            "google / cpc",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            2,
+            0
+          ]
+        ],
+        "attributedLeads": 2,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            2,
             "newLeads",
             null
           ],
@@ -439,9 +456,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797601054269,
+      "to": 1797602855656,
       "current": {
-        "totalLeads": 29,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -477,7 +494,7 @@
           ],
           [
             "facebook / cpc",
-            3,
+            4,
             0
           ],
           [
@@ -486,13 +503,13 @@
             0
           ],
           [
-            "GBP - Garden City 516",
+            "google / cpc",
             2,
             0
           ],
           [
-            "google / cpc",
-            1,
+            "GBP - Garden City 516",
+            2,
             0
           ],
           [
@@ -534,17 +551,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            31,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            31,
             "newLeads",
             null
           ],
@@ -831,10 +848,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1796996254269,
-      "to": 1797601054269,
+      "from": 1796998055656,
+      "to": 1797602855656,
       "current": {
-        "totalLeads": 29,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -870,7 +887,7 @@
           ],
           [
             "facebook / cpc",
-            3,
+            4,
             0
           ],
           [
@@ -879,13 +896,13 @@
             0
           ],
           [
-            "GBP - Garden City 516",
+            "google / cpc",
             2,
             0
           ],
           [
-            "google / cpc",
-            1,
+            "GBP - Garden City 516",
+            2,
             0
           ],
           [
@@ -927,17 +944,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            31,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            31,
             "newLeads",
             null
           ],
@@ -1061,10 +1078,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795009054269,
-      "to": 1797601054269,
+      "from": 1795010855656,
+      "to": 1797602855656,
       "current": {
-        "totalLeads": 29,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1100,7 +1117,7 @@
           ],
           [
             "facebook / cpc",
-            3,
+            4,
             0
           ],
           [
@@ -1109,13 +1126,13 @@
             0
           ],
           [
-            "GBP - Garden City 516",
+            "google / cpc",
             2,
             0
           ],
           [
-            "google / cpc",
-            1,
+            "GBP - Garden City 516",
+            2,
             0
           ],
           [
@@ -1157,17 +1174,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            31,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            31,
             "newLeads",
             null
           ],
@@ -1291,10 +1308,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789825054269,
-      "to": 1797601054269,
+      "from": 1789826855656,
+      "to": 1797602855656,
       "current": {
-        "totalLeads": 29,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1330,7 +1347,7 @@
           ],
           [
             "facebook / cpc",
-            3,
+            4,
             0
           ],
           [
@@ -1339,13 +1356,13 @@
             0
           ],
           [
-            "GBP - Garden City 516",
+            "google / cpc",
             2,
             0
           ],
           [
-            "google / cpc",
-            1,
+            "GBP - Garden City 516",
+            2,
             0
           ],
           [
@@ -1387,17 +1404,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            31,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            31,
             "newLeads",
             null
           ],
@@ -1522,9 +1539,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797601054269,
+      "to": 1797602855656,
       "current": {
-        "totalLeads": 29,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1560,7 +1577,7 @@
           ],
           [
             "facebook / cpc",
-            3,
+            4,
             0
           ],
           [
@@ -1569,13 +1586,13 @@
             0
           ],
           [
-            "GBP - Garden City 516",
+            "google / cpc",
             2,
             0
           ],
           [
-            "google / cpc",
-            1,
+            "GBP - Garden City 516",
+            2,
             0
           ],
           [
@@ -1617,17 +1634,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            31,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            31,
             "newLeads",
             null
           ],
@@ -1915,9 +1932,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797601054269,
+      "to": 1797602855656,
       "current": {
-        "totalLeads": 29,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1953,7 +1970,7 @@
           ],
           [
             "facebook / cpc",
-            3,
+            4,
             0
           ],
           [
@@ -1962,13 +1979,13 @@
             0
           ],
           [
-            "GBP - Garden City 516",
+            "google / cpc",
             2,
             0
           ],
           [
-            "google / cpc",
-            1,
+            "GBP - Garden City 516",
+            2,
             0
           ],
           [
@@ -2010,17 +2027,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            31,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            31,
             "newLeads",
             null
           ],
@@ -2310,7 +2327,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-18T13:37:34.269Z",
+    "checkedAt": "2026-12-18T14:07:35.656Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
