@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:09:22.088Z",
+  "generatedAt": "2026-12-18T22:39:10.531Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797570000000,
-      "to": 1797631762088,
+      "to": 1797633550531,
       "current": {
-        "totalLeads": 21,
+        "totalLeads": 22,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -59,17 +59,17 @@
             0
           ],
           [
+            "GBP - Poinciana",
+            3,
+            0
+          ],
+          [
             "GBP - Lakeland",
             3,
             0
           ],
           [
             "Google Ads Assets - Toll Free 866",
-            2,
-            0
-          ],
-          [
-            "GBP - Poinciana",
             2,
             0
           ],
@@ -107,17 +107,17 @@
         "byChannel": [
           [
             "Third Party",
-            21,
+            22,
             0
           ]
         ],
-        "attributedLeads": 21,
+        "attributedLeads": 22,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            21,
+            22,
             "newLeads",
             null
           ],
@@ -160,7 +160,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 19,
+        "totalLeads": 20,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -220,6 +220,11 @@
             0
           ],
           [
+            "Website Pool - New English",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -238,17 +243,17 @@
         "byChannel": [
           [
             "Third Party",
-            19,
+            20,
             0
           ]
         ],
-        "attributedLeads": 19,
+        "attributedLeads": 20,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            19,
+            20,
             "newLeads",
             null
           ],
@@ -566,9 +571,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797631762088,
+      "to": 1797633550531,
       "current": {
-        "totalLeads": 64,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -623,13 +628,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Poinciana",
             5,
             0
           ],
           [
-            "GBP - Poinciana",
-            4,
+            "GBP - Lakeland",
+            5,
             0
           ],
           [
@@ -666,17 +671,17 @@
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ]
         ],
-        "attributedLeads": 64,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            64,
+            65,
             "newLeads",
             null
           ],
@@ -963,10 +968,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797026962088,
-      "to": 1797631762088,
+      "from": 1797028750531,
+      "to": 1797633550531,
       "current": {
-        "totalLeads": 64,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1021,13 +1026,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Poinciana",
             5,
             0
           ],
           [
-            "GBP - Poinciana",
-            4,
+            "GBP - Lakeland",
+            5,
             0
           ],
           [
@@ -1064,17 +1069,17 @@
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ]
         ],
-        "attributedLeads": 64,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            64,
+            65,
             "newLeads",
             null
           ],
@@ -1198,10 +1203,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795039762088,
-      "to": 1797631762088,
+      "from": 1795041550531,
+      "to": 1797633550531,
       "current": {
-        "totalLeads": 64,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1256,13 +1261,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Poinciana",
             5,
             0
           ],
           [
-            "GBP - Poinciana",
-            4,
+            "GBP - Lakeland",
+            5,
             0
           ],
           [
@@ -1299,17 +1304,17 @@
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ]
         ],
-        "attributedLeads": 64,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            64,
+            65,
             "newLeads",
             null
           ],
@@ -1433,10 +1438,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789855762088,
-      "to": 1797631762088,
+      "from": 1789857550531,
+      "to": 1797633550531,
       "current": {
-        "totalLeads": 64,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1491,13 +1496,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Poinciana",
             5,
             0
           ],
           [
-            "GBP - Poinciana",
-            4,
+            "GBP - Lakeland",
+            5,
             0
           ],
           [
@@ -1534,17 +1539,17 @@
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ]
         ],
-        "attributedLeads": 64,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            64,
+            65,
             "newLeads",
             null
           ],
@@ -1669,9 +1674,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797631762088,
+      "to": 1797633550531,
       "current": {
-        "totalLeads": 64,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1726,13 +1731,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Poinciana",
             5,
             0
           ],
           [
-            "GBP - Poinciana",
-            4,
+            "GBP - Lakeland",
+            5,
             0
           ],
           [
@@ -1769,17 +1774,17 @@
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ]
         ],
-        "attributedLeads": 64,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            64,
+            65,
             "newLeads",
             null
           ],
@@ -2067,9 +2072,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797631762088,
+      "to": 1797633550531,
       "current": {
-        "totalLeads": 64,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2124,13 +2129,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Poinciana",
             5,
             0
           ],
           [
-            "GBP - Poinciana",
-            4,
+            "GBP - Lakeland",
+            5,
             0
           ],
           [
@@ -2167,17 +2172,17 @@
         "byChannel": [
           [
             "Third Party",
-            64,
+            65,
             0
           ]
         ],
-        "attributedLeads": 64,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            64,
+            65,
             "newLeads",
             null
           ],
@@ -2467,7 +2472,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-18T22:09:22.088Z",
+    "checkedAt": "2026-12-18T22:39:10.531Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
