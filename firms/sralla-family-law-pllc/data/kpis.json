@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:09:59.867Z",
+  "generatedAt": "2026-12-18T20:39:24.697Z",
   "location": "Sralla Family Law, PLLC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797570000000,
-      "to": 1797624599867,
+      "to": 1797626364697,
       "current": {
         "totalLeads": 5,
         "contacted": 0,
@@ -120,7 +120,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 4,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -151,7 +151,12 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            3,
+            4,
+            0
+          ],
+          [
+            "Google Local Services Ads",
+            1,
             0
           ],
           [
@@ -163,17 +168,17 @@
         "byChannel": [
           [
             "Third Party",
-            4,
+            6,
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            6,
             "newLeads",
             null
           ],
@@ -436,7 +441,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797624599867,
+      "to": 1797626364697,
       "current": {
         "totalLeads": 43,
         "contacted": 0,
@@ -884,8 +889,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797019799867,
-      "to": 1797624599867,
+      "from": 1797021564697,
+      "to": 1797626364697,
       "current": {
         "totalLeads": 46,
         "contacted": 0,
@@ -1008,7 +1013,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 29,
+        "totalLeads": 28,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1049,7 +1054,7 @@
           ],
           [
             "Google Local Services Ads",
-            7,
+            6,
             0
           ],
           [
@@ -1061,17 +1066,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            28,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 28,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            28,
             "newLeads",
             null
           ],
@@ -1116,8 +1121,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795032599867,
-      "to": 1797624599867,
+      "from": 1795034364697,
+      "to": 1797626364697,
       "current": {
         "totalLeads": 136,
         "contacted": 0,
@@ -1348,8 +1353,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789848599867,
-      "to": 1797624599867,
+      "from": 1789850364697,
+      "to": 1797626364697,
       "current": {
         "totalLeads": 332,
         "contacted": 0,
@@ -1564,7 +1569,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797624599867,
+      "to": 1797626364697,
       "current": {
         "totalLeads": 95,
         "contacted": 0,
@@ -2018,7 +2023,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797624599867,
+      "to": 1797626364697,
       "current": {
         "totalLeads": 316,
         "contacted": 0,
@@ -2420,7 +2425,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-18T20:09:59.867Z",
+    "checkedAt": "2026-12-18T20:39:24.697Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

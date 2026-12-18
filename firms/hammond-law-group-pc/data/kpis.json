@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:38:46.967Z",
+  "generatedAt": "2026-12-18T20:38:54.097Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797577200000,
-      "to": 1797622726967,
+      "to": 1797626334097,
       "current": {
-        "totalLeads": 6,
+        "totalLeads": 10,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "VA Only",
+            5,
+            0
+          ],
+          [
             "GMB Colorado Springs",
             2,
             0
@@ -72,27 +77,22 @@
             "Website - Colorado Springs",
             1,
             0
-          ],
-          [
-            "VA Only",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            6,
+            10,
             0
           ]
         ],
-        "attributedLeads": 6,
+        "attributedLeads": 10,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            6,
+            10,
             "newLeads",
             null
           ],
@@ -135,7 +135,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 5,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -165,6 +165,16 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Assets - Colorado Springs",
+            2,
+            0
+          ],
+          [
+            "VA Only",
+            2,
+            0
+          ],
+          [
             "GMB Colorado Springs",
             2,
             0
@@ -183,17 +193,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            9,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            9,
             "newLeads",
             null
           ],
@@ -496,9 +506,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797231600000,
-      "to": 1797622726967,
+      "to": 1797626334097,
       "current": {
-        "totalLeads": 68,
+        "totalLeads": 72,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -529,7 +539,7 @@
         "bySource": [
           [
             "VA Only",
-            17,
+            21,
             0
           ],
           [
@@ -601,17 +611,17 @@
         "byChannel": [
           [
             "Third Party",
-            68,
+            72,
             0
           ]
         ],
-        "attributedLeads": 68,
+        "attributedLeads": 72,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            68,
+            72,
             "newLeads",
             null
           ],
@@ -934,10 +944,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797017926967,
-      "to": 1797622726967,
+      "from": 1797021534097,
+      "to": 1797626334097,
       "current": {
-        "totalLeads": 68,
+        "totalLeads": 72,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -968,7 +978,7 @@
         "bySource": [
           [
             "VA Only",
-            17,
+            21,
             0
           ],
           [
@@ -1040,17 +1050,17 @@
         "byChannel": [
           [
             "Third Party",
-            68,
+            72,
             0
           ]
         ],
-        "attributedLeads": 68,
+        "attributedLeads": 72,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            68,
+            72,
             "newLeads",
             null
           ],
@@ -1186,10 +1196,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795030726967,
-      "to": 1797622726967,
+      "from": 1795034334097,
+      "to": 1797626334097,
       "current": {
-        "totalLeads": 78,
+        "totalLeads": 82,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1220,7 +1230,7 @@
         "bySource": [
           [
             "VA Only",
-            17,
+            21,
             0
           ],
           [
@@ -1292,17 +1302,17 @@
         "byChannel": [
           [
             "Third Party",
-            78,
+            82,
             0
           ]
         ],
-        "attributedLeads": 78,
+        "attributedLeads": 82,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            78,
+            82,
             "newLeads",
             null
           ],
@@ -1426,10 +1436,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789846726967,
-      "to": 1797622726967,
+      "from": 1789850334097,
+      "to": 1797626334097,
       "current": {
-        "totalLeads": 78,
+        "totalLeads": 82,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1460,7 +1470,7 @@
         "bySource": [
           [
             "VA Only",
-            17,
+            21,
             0
           ],
           [
@@ -1532,17 +1542,17 @@
         "byChannel": [
           [
             "Third Party",
-            78,
+            82,
             0
           ]
         ],
-        "attributedLeads": 78,
+        "attributedLeads": 82,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            78,
+            82,
             "newLeads",
             null
           ],
@@ -1667,9 +1677,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1797622726967,
+      "to": 1797626334097,
       "current": {
-        "totalLeads": 72,
+        "totalLeads": 76,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1700,7 +1710,7 @@
         "bySource": [
           [
             "VA Only",
-            17,
+            21,
             0
           ],
           [
@@ -1772,17 +1782,17 @@
         "byChannel": [
           [
             "Third Party",
-            72,
+            76,
             0
           ]
         ],
-        "attributedLeads": 72,
+        "attributedLeads": 76,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            72,
+            76,
             "newLeads",
             null
           ],
@@ -2082,9 +2092,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1797622726967,
+      "to": 1797626334097,
       "current": {
-        "totalLeads": 78,
+        "totalLeads": 82,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2115,7 +2125,7 @@
         "bySource": [
           [
             "VA Only",
-            17,
+            21,
             0
           ],
           [
@@ -2187,17 +2197,17 @@
         "byChannel": [
           [
             "Third Party",
-            78,
+            82,
             0
           ]
         ],
-        "attributedLeads": 78,
+        "attributedLeads": 82,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            78,
+            82,
             "newLeads",
             null
           ],
@@ -2487,7 +2497,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-18T19:38:46.967Z",
+    "checkedAt": "2026-12-18T20:38:54.097Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
