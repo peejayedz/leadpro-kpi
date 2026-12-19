@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:07:31.379Z",
+  "generatedAt": "2026-12-19T16:37:45.867Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797660000000,
-      "to": 1797696451379,
+      "to": 1797698265867,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 4,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +133,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Facebook / META ads",
+            2,
+            0
+          ],
+          [
             "Google Business Profile - Houston",
             1,
             0
@@ -146,27 +151,22 @@
             "Website Number Pool - Houston",
             1,
             0
-          ],
-          [
-            "Facebook / META ads",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            4,
+            5,
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            5,
             "newLeads",
             null
           ],
@@ -413,7 +413,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797228000000,
-      "to": 1797696451379,
+      "to": 1797698265867,
       "current": {
         "totalLeads": 56,
         "contacted": 0,
@@ -868,8 +868,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797091651379,
-      "to": 1797696451379,
+      "from": 1797093465867,
+      "to": 1797698265867,
       "current": {
         "totalLeads": 57,
         "contacted": 0,
@@ -1111,8 +1111,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795104451379,
-      "to": 1797696451379,
+      "from": 1795106265867,
+      "to": 1797698265867,
       "current": {
         "totalLeads": 219,
         "contacted": 0,
@@ -1389,8 +1389,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789920451379,
-      "to": 1797696451379,
+      "from": 1789922265867,
+      "to": 1797698265867,
       "current": {
         "totalLeads": 336,
         "contacted": 0,
@@ -1648,7 +1648,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1797696451379,
+      "to": 1797698265867,
       "current": {
         "totalLeads": 142,
         "contacted": 0,
@@ -2134,7 +2134,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1797696451379,
+      "to": 1797698265867,
       "current": {
         "totalLeads": 335,
         "contacted": 0,
@@ -2589,7 +2589,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-19T16:07:31.379Z",
+    "checkedAt": "2026-12-19T16:37:45.867Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
