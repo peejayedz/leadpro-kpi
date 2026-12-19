@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:38:20.559Z",
+  "generatedAt": "2026-12-19T05:08:51.600Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -21,8 +21,171 @@
   "periods": {
     "today": {
       "label": "Today",
+      "from": 1797656400000,
+      "to": 1797656931600,
+      "current": {
+        "totalLeads": 0,
+        "contacted": 0,
+        "contactRatePct": null,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": null,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": null,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
+        "stageMoved": 0,
+        "attributionPct": null,
+        "funnel": [
+          [
+            "New leads",
+            0,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      },
+      "previous": {
+        "totalLeads": 0,
+        "contacted": 0,
+        "contactRatePct": null,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": null,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": null,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
+        "stageMoved": 0,
+        "attributionPct": null,
+        "funnel": [
+          [
+            "New leads",
+            0,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      }
+    },
+    "yesterday": {
+      "label": "Yesterday",
       "from": 1797570000000,
-      "to": 1797655100559,
+      "to": 1797656400000,
       "current": {
         "totalLeads": 10,
         "contacted": 0,
@@ -236,227 +399,10 @@
         ]
       }
     },
-    "yesterday": {
-      "label": "Yesterday",
-      "from": 1797483600000,
-      "to": 1797570000000,
-      "current": {
-        "totalLeads": 8,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Worcester",
-            4,
-            0
-          ],
-          [
-            "Google Ads Extension Number",
-            2,
-            0
-          ],
-          [
-            "google / organic",
-            1,
-            0
-          ],
-          [
-            "Website Pool - Existing Clients (NEW/Active)",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            8,
-            0
-          ]
-        ],
-        "attributedLeads": 8,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            8,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
-        "totalLeads": 15,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - Worcester",
-            9,
-            0
-          ],
-          [
-            "Website Pool - Existing Clients (NEW/Active)",
-            3,
-            0
-          ],
-          [
-            "Website pool - E360 LP",
-            2,
-            0
-          ],
-          [
-            "google / organic",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            15,
-            0
-          ]
-        ],
-        "attributedLeads": 15,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            15,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      }
-    },
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797655100559,
+      "to": 1797656931600,
       "current": {
         "totalLeads": 37,
         "contacted": 0,
@@ -823,8 +769,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797050300559,
-      "to": 1797655100559,
+      "from": 1797052131600,
+      "to": 1797656931600,
       "current": {
         "totalLeads": 37,
         "contacted": 0,
@@ -1028,8 +974,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795063100559,
-      "to": 1797655100559,
+      "from": 1795064931600,
+      "to": 1797656931600,
       "current": {
         "totalLeads": 37,
         "contacted": 0,
@@ -1233,8 +1179,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789879100559,
-      "to": 1797655100559,
+      "from": 1789880931600,
+      "to": 1797656931600,
       "current": {
         "totalLeads": 37,
         "contacted": 0,
@@ -1439,7 +1385,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797655100559,
+      "to": 1797656931600,
       "current": {
         "totalLeads": 37,
         "contacted": 0,
@@ -1807,7 +1753,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797655100559,
+      "to": 1797656931600,
       "current": {
         "totalLeads": 37,
         "contacted": 0,
@@ -2189,7 +2135,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-19T04:38:20.559Z",
+    "checkedAt": "2026-12-19T05:08:51.600Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
