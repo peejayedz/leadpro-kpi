@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:08:21.377Z",
+  "generatedAt": "2026-12-19T12:38:27.772Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797656400000,
-      "to": 1797682101377,
+      "to": 1797683907772,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,13 +103,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -128,18 +128,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Website Pool - 561",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -392,7 +404,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797682101377,
+      "to": 1797683907772,
       "current": {
         "totalLeads": 84,
         "contacted": 0,
@@ -500,7 +512,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 37,
+        "totalLeads": 39,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -531,7 +543,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            29,
+            30,
             0
           ],
           [
@@ -541,24 +553,24 @@
           ],
           [
             "Google Ads location extensions phone for GBP",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            37,
+            39,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 39,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            39,
             "newLeads",
             null
           ],
@@ -788,10 +800,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797077301377,
-      "to": 1797682101377,
+      "from": 1797079107772,
+      "to": 1797683907772,
       "current": {
-        "totalLeads": 88,
+        "totalLeads": 86,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -822,7 +834,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            63,
+            62,
             0
           ],
           [
@@ -839,27 +851,22 @@
             "Website Test",
             1,
             0
-          ],
-          [
-            "Google Ads location extensions phone for GBP",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            88,
+            86,
             0
           ]
         ],
-        "attributedLeads": 88,
+        "attributedLeads": 86,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            88,
+            86,
             "newLeads",
             null
           ],
@@ -902,7 +909,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 37,
+        "totalLeads": 39,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -933,7 +940,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            29,
+            30,
             0
           ],
           [
@@ -943,24 +950,24 @@
           ],
           [
             "Google Ads location extensions phone for GBP",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            37,
+            39,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 39,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            39,
             "newLeads",
             null
           ],
@@ -1005,8 +1012,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795090101377,
-      "to": 1797682101377,
+      "from": 1795091907772,
+      "to": 1797683907772,
       "current": {
         "totalLeads": 125,
         "contacted": 0,
@@ -1200,8 +1207,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789906101377,
-      "to": 1797682101377,
+      "from": 1789907907772,
+      "to": 1797683907772,
       "current": {
         "totalLeads": 125,
         "contacted": 0,
@@ -1396,7 +1403,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797682101377,
+      "to": 1797683907772,
       "current": {
         "totalLeads": 125,
         "contacted": 0,
@@ -1754,7 +1761,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797682101377,
+      "to": 1797683907772,
       "current": {
         "totalLeads": 125,
         "contacted": 0,
@@ -2126,7 +2133,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-19T12:08:21.377Z",
+    "checkedAt": "2026-12-19T12:38:27.772Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
