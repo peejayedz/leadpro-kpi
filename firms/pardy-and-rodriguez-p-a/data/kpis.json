@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:09:30.023Z",
+  "generatedAt": "2026-12-19T14:39:33.006Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797656400000,
-      "to": 1797689370023,
+      "to": 1797691173006,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +133,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Orlando",
+            1,
+            0
+          ],
+          [
             "GBP - Davenport",
             1,
             0
@@ -141,17 +146,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -474,7 +479,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797689370023,
+      "to": 1797691173006,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -871,8 +876,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797084570023,
-      "to": 1797689370023,
+      "from": 1797086373006,
+      "to": 1797691173006,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -1106,8 +1111,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795097370023,
-      "to": 1797689370023,
+      "from": 1795099173006,
+      "to": 1797691173006,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -1341,8 +1346,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789913370023,
-      "to": 1797689370023,
+      "from": 1789915173006,
+      "to": 1797691173006,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -1577,7 +1582,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797689370023,
+      "to": 1797691173006,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -1975,7 +1980,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797689370023,
+      "to": 1797691173006,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -2375,7 +2380,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-19T14:09:30.023Z",
+    "checkedAt": "2026-12-19T14:39:33.006Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
