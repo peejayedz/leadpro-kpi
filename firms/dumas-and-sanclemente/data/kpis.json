@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:38:00.503Z",
+  "generatedAt": "2026-12-19T18:07:57.023Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797656400000,
-      "to": 1797701880503,
+      "to": 1797703677023,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -414,7 +414,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797224400000,
-      "to": 1797701880503,
+      "to": 1797703677023,
       "current": {
         "totalLeads": 20,
         "contacted": 0,
@@ -897,8 +897,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797097080503,
-      "to": 1797701880503,
+      "from": 1797098877023,
+      "to": 1797703677023,
       "current": {
         "totalLeads": 24,
         "contacted": 0,
@@ -1144,10 +1144,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795109880503,
-      "to": 1797701880503,
+      "from": 1795111677023,
+      "to": 1797703677023,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 75,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1193,7 +1193,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            9,
+            8,
             0
           ],
           [
@@ -1220,17 +1220,17 @@
         "byChannel": [
           [
             "Third Party",
-            76,
+            75,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 75,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            75,
             "newLeads",
             null
           ],
@@ -1273,7 +1273,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 40,
+        "totalLeads": 41,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1318,6 +1318,11 @@
             0
           ],
           [
+            "PMAX- Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Google Ads Extension Number",
             1,
             0
@@ -1331,17 +1336,17 @@
         "byChannel": [
           [
             "Third Party",
-            40,
+            41,
             0
           ]
         ],
-        "attributedLeads": 40,
+        "attributedLeads": 41,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            40,
+            41,
             "newLeads",
             null
           ],
@@ -1386,8 +1391,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1789925880503,
-      "to": 1797701880503,
+      "from": 1789927677023,
+      "to": 1797703677023,
       "current": {
         "totalLeads": 139,
         "contacted": 0,
@@ -1602,7 +1607,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797701880503,
+      "to": 1797703677023,
       "current": {
         "totalLeads": 58,
         "contacted": 0,
@@ -1730,7 +1735,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 21,
+        "totalLeads": 22,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1775,6 +1780,11 @@
             0
           ],
           [
+            "PMAX- Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Google Ads Extension Number",
             1,
             0
@@ -1783,17 +1793,17 @@
         "byChannel": [
           [
             "Third Party",
-            21,
+            22,
             0
           ]
         ],
-        "attributedLeads": 21,
+        "attributedLeads": 22,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            21,
+            22,
             "newLeads",
             null
           ],
@@ -2066,7 +2076,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797701880503,
+      "to": 1797703677023,
       "current": {
         "totalLeads": 137,
         "contacted": 0,
@@ -2463,7 +2473,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-19T17:38:00.503Z",
+    "checkedAt": "2026-12-19T18:07:57.023Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
