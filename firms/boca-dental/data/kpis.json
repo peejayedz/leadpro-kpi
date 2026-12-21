@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:08:10.420Z",
+  "generatedAt": "2026-12-21T14:38:15.889Z",
   "location": "Boca Dental",
   "targets": {
     "leadToSignedPct": 8,
@@ -34,10 +34,10 @@
     "today": {
       "label": "Today",
       "from": 1797829200000,
-      "to": 1797862090420,
+      "to": 1797863895889,
       "current": {
-        "totalLeads": 5,
-        "enquiries": 5,
+        "totalLeads": 7,
+        "enquiries": 7,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -108,10 +108,10 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797862090420,
+      "to": 1797863895889,
       "current": {
-        "totalLeads": 5,
-        "enquiries": 5,
+        "totalLeads": 7,
+        "enquiries": 7,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -126,8 +126,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 0,
-        "enquiries": 0,
+        "totalLeads": 2,
+        "enquiries": 2,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -138,7 +138,7 @@
         "showRatePct": null,
         "noShows": null,
         "noShowPct": null,
-        "yesPct": null,
+        "yesPct": 0,
         "stageMoved": 0
       }
     },
@@ -181,8 +181,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797257290420,
-      "to": 1797862090420,
+      "from": 1797259095889,
+      "to": 1797863895889,
       "current": {
         "totalLeads": 77,
         "enquiries": 77,
@@ -200,8 +200,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 74,
-        "enquiries": 74,
+        "totalLeads": 75,
+        "enquiries": 75,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -218,11 +218,11 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795270090420,
-      "to": 1797862090420,
+      "from": 1795271895889,
+      "to": 1797863895889,
       "current": {
-        "totalLeads": 274,
-        "enquiries": 274,
+        "totalLeads": 276,
+        "enquiries": 276,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -255,11 +255,11 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790086090420,
-      "to": 1797862090420,
+      "from": 1790087895889,
+      "to": 1797863895889,
       "current": {
-        "totalLeads": 769,
-        "enquiries": 769,
+        "totalLeads": 770,
+        "enquiries": 770,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -274,8 +274,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 628,
-        "enquiries": 628,
+        "totalLeads": 629,
+        "enquiries": 629,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -293,10 +293,10 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797862090420,
+      "to": 1797863895889,
       "current": {
-        "totalLeads": 217,
-        "enquiries": 217,
+        "totalLeads": 219,
+        "enquiries": 219,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -367,10 +367,10 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797862090420,
+      "to": 1797863895889,
       "current": {
-        "totalLeads": 700,
-        "enquiries": 700,
+        "totalLeads": 702,
+        "enquiries": 702,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -385,8 +385,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 614,
-        "enquiries": 614,
+        "totalLeads": 615,
+        "enquiries": 615,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -443,7 +443,7 @@
     "graduatedAt": "2026-11-20T14:25:38.635Z"
   },
   "sync": {
-    "checkedAt": "2026-12-21T14:08:10.420Z",
+    "checkedAt": "2026-12-21T14:38:15.889Z",
     "holds": 0,
     "heldSince": null,
     "incomplete": false
