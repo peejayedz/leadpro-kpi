@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:09:32.243Z",
+  "generatedAt": "2026-12-21T21:39:22.482Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797829200000,
-      "to": 1797887372243,
+      "to": 1797889162482,
       "current": {
-        "totalLeads": 20,
+        "totalLeads": 24,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,7 +55,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            4,
+            5,
+            0
+          ],
+          [
+            "GBP - Kissimmee",
+            2,
+            0
+          ],
+          [
+            "GBP - Tampa",
+            2,
             0
           ],
           [
@@ -79,7 +89,7 @@
             0
           ],
           [
-            "GBP - Tampa",
+            "Website Pool - New English",
             1,
             0
           ],
@@ -90,11 +100,6 @@
           ],
           [
             "GBP - Lakeland",
-            1,
-            0
-          ],
-          [
-            "GBP - Kissimmee",
             1,
             0
           ],
@@ -122,17 +127,17 @@
         "byChannel": [
           [
             "Third Party",
-            20,
+            24,
             0
           ]
         ],
-        "attributedLeads": 20,
+        "attributedLeads": 24,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            20,
+            24,
             "newLeads",
             null
           ],
@@ -481,9 +486,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797887372243,
+      "to": 1797889162482,
       "current": {
-        "totalLeads": 20,
+        "totalLeads": 24,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -514,7 +519,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            4,
+            5,
+            0
+          ],
+          [
+            "GBP - Kissimmee",
+            2,
+            0
+          ],
+          [
+            "GBP - Tampa",
+            2,
             0
           ],
           [
@@ -538,7 +553,7 @@
             0
           ],
           [
-            "GBP - Tampa",
+            "Website Pool - New English",
             1,
             0
           ],
@@ -549,11 +564,6 @@
           ],
           [
             "GBP - Lakeland",
-            1,
-            0
-          ],
-          [
-            "GBP - Kissimmee",
             1,
             0
           ],
@@ -581,17 +591,17 @@
         "byChannel": [
           [
             "Third Party",
-            20,
+            24,
             0
           ]
         ],
-        "attributedLeads": 20,
+        "attributedLeads": 24,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            20,
+            24,
             "newLeads",
             null
           ],
@@ -955,10 +965,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797282572243,
-      "to": 1797887372243,
+      "from": 1797284362482,
+      "to": 1797889162482,
       "current": {
-        "totalLeads": 91,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -989,17 +999,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            13,
+            14,
             0
           ],
           [
             "GBP - Kissimmee",
-            11,
+            12,
             0
           ],
           [
             "Website Pool - New English",
-            11,
+            12,
             0
           ],
           [
@@ -1028,6 +1038,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             5,
             0
@@ -1035,11 +1050,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "GBP - Tampa",
-            4,
             0
           ],
           [
@@ -1076,17 +1086,17 @@
         "byChannel": [
           [
             "Third Party",
-            91,
+            95,
             0
           ]
         ],
-        "attributedLeads": 91,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            91,
+            95,
             "newLeads",
             null
           ],
@@ -1210,10 +1220,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795295372243,
-      "to": 1797887372243,
+      "from": 1795297162482,
+      "to": 1797889162482,
       "current": {
-        "totalLeads": 91,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1244,17 +1254,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            13,
+            14,
             0
           ],
           [
             "GBP - Kissimmee",
-            11,
+            12,
             0
           ],
           [
             "Website Pool - New English",
-            11,
+            12,
             0
           ],
           [
@@ -1283,6 +1293,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             5,
             0
@@ -1290,11 +1305,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "GBP - Tampa",
-            4,
             0
           ],
           [
@@ -1331,17 +1341,17 @@
         "byChannel": [
           [
             "Third Party",
-            91,
+            95,
             0
           ]
         ],
-        "attributedLeads": 91,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            91,
+            95,
             "newLeads",
             null
           ],
@@ -1465,10 +1475,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790111372243,
-      "to": 1797887372243,
+      "from": 1790113162482,
+      "to": 1797889162482,
       "current": {
-        "totalLeads": 91,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1499,17 +1509,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            13,
+            14,
             0
           ],
           [
             "GBP - Kissimmee",
-            11,
+            12,
             0
           ],
           [
             "Website Pool - New English",
-            11,
+            12,
             0
           ],
           [
@@ -1538,6 +1548,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             5,
             0
@@ -1545,11 +1560,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "GBP - Tampa",
-            4,
             0
           ],
           [
@@ -1586,17 +1596,17 @@
         "byChannel": [
           [
             "Third Party",
-            91,
+            95,
             0
           ]
         ],
-        "attributedLeads": 91,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            91,
+            95,
             "newLeads",
             null
           ],
@@ -1721,9 +1731,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797887372243,
+      "to": 1797889162482,
       "current": {
-        "totalLeads": 91,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1754,17 +1764,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            13,
+            14,
             0
           ],
           [
             "GBP - Kissimmee",
-            11,
+            12,
             0
           ],
           [
             "Website Pool - New English",
-            11,
+            12,
             0
           ],
           [
@@ -1793,6 +1803,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             5,
             0
@@ -1800,11 +1815,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "GBP - Tampa",
-            4,
             0
           ],
           [
@@ -1841,17 +1851,17 @@
         "byChannel": [
           [
             "Third Party",
-            91,
+            95,
             0
           ]
         ],
-        "attributedLeads": 91,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            91,
+            95,
             "newLeads",
             null
           ],
@@ -2139,9 +2149,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797887372243,
+      "to": 1797889162482,
       "current": {
-        "totalLeads": 91,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2172,17 +2182,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            13,
+            14,
             0
           ],
           [
             "GBP - Kissimmee",
-            11,
+            12,
             0
           ],
           [
             "Website Pool - New English",
-            11,
+            12,
             0
           ],
           [
@@ -2211,6 +2221,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             5,
             0
@@ -2218,11 +2233,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "GBP - Tampa",
-            4,
             0
           ],
           [
@@ -2259,17 +2269,17 @@
         "byChannel": [
           [
             "Third Party",
-            91,
+            95,
             0
           ]
         ],
-        "attributedLeads": 91,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            91,
+            95,
             "newLeads",
             null
           ],
@@ -2559,7 +2569,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-21T21:09:32.243Z",
+    "checkedAt": "2026-12-21T21:39:22.482Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
