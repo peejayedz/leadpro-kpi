@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:00:43.916Z",
+  "generatedAt": "2026-12-21T08:47:59.054Z",
   "location": "Sralla Family Law, PLLC",
   "targets": {
     "leadToSignedPct": 8,
@@ -21,8 +21,8 @@
   "periods": {
     "today": {
       "label": "Today",
-      "from": 1797742800000,
-      "to": 1797818443916,
+      "from": 1797829200000,
+      "to": 1797842879054,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -184,8 +184,183 @@
     },
     "yesterday": {
       "label": "Yesterday",
-      "from": 1797656400000,
-      "to": 1797742800000,
+      "from": 1797742800000,
+      "to": 1797829200000,
+      "current": {
+        "totalLeads": 1,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "(direct)",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
+        "stageMoved": 0,
+        "attributionPct": 100,
+        "funnel": [
+          [
+            "New leads",
+            1,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      },
+      "previous": {
+        "totalLeads": 0,
+        "contacted": 0,
+        "contactRatePct": null,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": null,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": null,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
+        "stageMoved": 0,
+        "attributionPct": null,
+        "funnel": [
+          [
+            "New leads",
+            0,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      }
+    },
+    "thisWeek": {
+      "label": "This week",
+      "from": 1797829200000,
+      "to": 1797842879054,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -266,13 +441,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 7,
+        "totalLeads": 0,
         "contacted": 0,
-        "contactRatePct": 0,
+        "contactRatePct": null,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": 0,
+        "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -291,267 +466,18 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": 0,
+        "leadToSignedPct": null,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - San Antonio",
-            5,
-            0
-          ],
-          [
-            "(direct)",
-            2,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            7,
-            0
-          ]
-        ],
-        "attributedLeads": 7,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
         "stageMoved": 0,
-        "attributionPct": 100,
+        "attributionPct": null,
         "funnel": [
           [
             "New leads",
-            7,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
             0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      }
-    },
-    "thisWeek": {
-      "label": "This week",
-      "from": 1797224400000,
-      "to": 1797818443916,
-      "current": {
-        "totalLeads": 45,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - San Antonio",
-            19,
-            0
-          ],
-          [
-            "(direct)",
-            12,
-            0
-          ],
-          [
-            "Website Number Pool",
-            5,
-            0
-          ],
-          [
-            "Google Local Services Ads",
-            4,
-            0
-          ],
-          [
-            "Google Ads Extension Number",
-            3,
-            0
-          ],
-          [
-            "google / cpc",
-            1,
-            0
-          ],
-          [
-            "google / organic",
-            1,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            45,
-            0
-          ]
-        ],
-        "attributedLeads": 45,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            45,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
-        "totalLeads": 27,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Website Number Pool",
-            11,
-            0
-          ],
-          [
-            "Google Business Profile - San Antonio",
-            9,
-            0
-          ],
-          [
-            "Google Local Services Ads",
-            4,
-            0
-          ],
-          [
-            "Google Ads Extension Number",
-            3,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            27,
-            0
-          ]
-        ],
-        "attributedLeads": 27,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            27,
             "newLeads",
             null
           ],
@@ -596,9 +522,130 @@
     },
     "lastWeek": {
       "label": "Last week",
-      "from": 1796619600000,
-      "to": 1797224400000,
+      "from": 1797224400000,
+      "to": 1797829200000,
       "current": {
+        "totalLeads": 46,
+        "contacted": 0,
+        "contactRatePct": 0,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": 0,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": 0,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [
+          [
+            "Google Business Profile - San Antonio",
+            19,
+            0
+          ],
+          [
+            "(direct)",
+            13,
+            0
+          ],
+          [
+            "Website Number Pool",
+            5,
+            0
+          ],
+          [
+            "Google Local Services Ads",
+            4,
+            0
+          ],
+          [
+            "Google Ads Extension Number",
+            3,
+            0
+          ],
+          [
+            "google / cpc",
+            1,
+            0
+          ],
+          [
+            "google / organic",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            46,
+            0
+          ]
+        ],
+        "attributedLeads": 46,
+        "stageMoved": 0,
+        "attributionPct": 100,
+        "funnel": [
+          [
+            "New leads",
+            46,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      },
+      "previous": {
         "totalLeads": 27,
         "contacted": 0,
         "contactRatePct": 0,
@@ -703,120 +750,14 @@
             "of sent"
           ]
         ]
-      },
-      "previous": {
-        "totalLeads": 34,
-        "contacted": 0,
-        "contactRatePct": 0,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
-        "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
-        "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Google Business Profile - San Antonio",
-            18,
-            0
-          ],
-          [
-            "Google Local Services Ads",
-            6,
-            0
-          ],
-          [
-            "Website Number Pool",
-            6,
-            0
-          ],
-          [
-            "Google Ads Extension Number",
-            4,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "Third Party",
-            34,
-            0
-          ]
-        ],
-        "attributedLeads": 34,
-        "stageMoved": 0,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            34,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            0,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            0,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            0,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            0,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            0,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
       }
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797213643916,
-      "to": 1797818443916,
+      "from": 1797238079054,
+      "to": 1797842879054,
       "current": {
-        "totalLeads": 45,
+        "totalLeads": 46,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -852,7 +793,7 @@
           ],
           [
             "(direct)",
-            12,
+            13,
             0
           ],
           [
@@ -884,17 +825,17 @@
         "byChannel": [
           [
             "Third Party",
-            45,
+            46,
             0
           ]
         ],
-        "attributedLeads": 45,
+        "attributedLeads": 46,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            45,
+            46,
             "newLeads",
             null
           ],
@@ -1045,10 +986,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795226443916,
-      "to": 1797818443916,
+      "from": 1795250879054,
+      "to": 1797842879054,
       "current": {
-        "totalLeads": 129,
+        "totalLeads": 130,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1093,13 +1034,13 @@
             0
           ],
           [
-            "Google Ads Extension Number",
+            "(direct)",
             13,
             0
           ],
           [
-            "(direct)",
-            12,
+            "Google Ads Extension Number",
+            13,
             0
           ],
           [
@@ -1116,17 +1057,17 @@
         "byChannel": [
           [
             "Third Party",
-            129,
+            130,
             0
           ]
         ],
-        "attributedLeads": 129,
+        "attributedLeads": 130,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            129,
+            130,
             "newLeads",
             null
           ],
@@ -1277,10 +1218,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790042443916,
-      "to": 1797818443916,
+      "from": 1790066879054,
+      "to": 1797842879054,
       "current": {
-        "totalLeads": 334,
+        "totalLeads": 335,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1331,7 +1272,7 @@
           ],
           [
             "(direct)",
-            12,
+            13,
             0
           ],
           [
@@ -1358,17 +1299,17 @@
         "byChannel": [
           [
             "Third Party",
-            334,
+            335,
             0
           ]
         ],
-        "attributedLeads": 334,
+        "attributedLeads": 335,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            334,
+            335,
             "newLeads",
             null
           ],
@@ -1493,9 +1434,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797818443916,
+      "to": 1797842879054,
       "current": {
-        "totalLeads": 97,
+        "totalLeads": 98,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1541,7 +1482,7 @@
           ],
           [
             "(direct)",
-            12,
+            13,
             0
           ],
           [
@@ -1563,17 +1504,17 @@
         "byChannel": [
           [
             "Third Party",
-            97,
+            98,
             0
           ]
         ],
-        "attributedLeads": 97,
+        "attributedLeads": 98,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            97,
+            98,
             "newLeads",
             null
           ],
@@ -1947,9 +1888,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797818443916,
+      "to": 1797842879054,
       "current": {
-        "totalLeads": 318,
+        "totalLeads": 319,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2000,7 +1941,7 @@
           ],
           [
             "(direct)",
-            12,
+            13,
             0
           ],
           [
@@ -2027,17 +1968,17 @@
         "byChannel": [
           [
             "Third Party",
-            318,
+            319,
             0
           ]
         ],
-        "attributedLeads": 318,
+        "attributedLeads": 319,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            318,
+            319,
             "newLeads",
             null
           ],
@@ -2349,7 +2290,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-21T02:00:43.916Z",
+    "checkedAt": "2026-12-21T08:47:59.054Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
