@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:08:19.116Z",
+  "generatedAt": "2026-12-21T22:38:07.786Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797829200000,
-      "to": 1797890899116,
+      "to": 1797892687786,
       "current": {
-        "totalLeads": 17,
+        "totalLeads": 20,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,7 +55,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            8,
+            10,
             0
           ],
           [
@@ -67,22 +67,27 @@
             "Google Ads Extension Number",
             3,
             0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            17,
+            20,
             0
           ]
         ],
-        "attributedLeads": 17,
+        "attributedLeads": 20,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            17,
+            20,
             "newLeads",
             null
           ],
@@ -411,9 +416,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797890899116,
+      "to": 1797892687786,
       "current": {
-        "totalLeads": 17,
+        "totalLeads": 20,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -444,7 +449,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            8,
+            10,
             0
           ],
           [
@@ -456,22 +461,27 @@
             "Google Ads Extension Number",
             3,
             0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            17,
+            20,
             0
           ]
         ],
-        "attributedLeads": 17,
+        "attributedLeads": 20,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            17,
+            20,
             "newLeads",
             null
           ],
@@ -514,7 +524,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 21,
+        "totalLeads": 22,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -545,7 +555,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            16,
+            17,
             0
           ],
           [
@@ -557,17 +567,17 @@
         "byChannel": [
           [
             "Third Party",
-            21,
+            22,
             0
           ]
         ],
-        "attributedLeads": 21,
+        "attributedLeads": 22,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            21,
+            22,
             "newLeads",
             null
           ],
@@ -824,10 +834,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797286099116,
-      "to": 1797890899116,
+      "from": 1797287887786,
+      "to": 1797892687786,
       "current": {
-        "totalLeads": 84,
+        "totalLeads": 86,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -858,7 +868,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            55,
+            56,
             0
           ],
           [
@@ -872,6 +882,11 @@
             0
           ],
           [
+            "Google Ads location extensions phone for GBP",
+            1,
+            0
+          ],
+          [
             "Website Test",
             1,
             0
@@ -880,17 +895,17 @@
         "byChannel": [
           [
             "Third Party",
-            84,
+            86,
             0
           ]
         ],
-        "attributedLeads": 84,
+        "attributedLeads": 86,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            84,
+            86,
             "newLeads",
             null
           ],
@@ -933,7 +948,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 62,
+        "totalLeads": 63,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -964,7 +979,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            47,
+            48,
             0
           ],
           [
@@ -981,17 +996,17 @@
         "byChannel": [
           [
             "Third Party",
-            62,
+            63,
             0
           ]
         ],
-        "attributedLeads": 62,
+        "attributedLeads": 63,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            62,
+            63,
             "newLeads",
             null
           ],
@@ -1036,10 +1051,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795298899116,
-      "to": 1797890899116,
+      "from": 1795300687786,
+      "to": 1797892687786,
       "current": {
-        "totalLeads": 146,
+        "totalLeads": 149,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1070,7 +1085,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            102,
+            104,
             0
           ],
           [
@@ -1085,7 +1100,7 @@
           ],
           [
             "Google Ads location extensions phone for GBP",
-            2,
+            3,
             0
           ],
           [
@@ -1097,17 +1112,17 @@
         "byChannel": [
           [
             "Third Party",
-            146,
+            149,
             0
           ]
         ],
-        "attributedLeads": 146,
+        "attributedLeads": 149,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            146,
+            149,
             "newLeads",
             null
           ],
@@ -1231,10 +1246,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790114899116,
-      "to": 1797890899116,
+      "from": 1790116687786,
+      "to": 1797892687786,
       "current": {
-        "totalLeads": 146,
+        "totalLeads": 149,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1265,7 +1280,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            102,
+            104,
             0
           ],
           [
@@ -1280,7 +1295,7 @@
           ],
           [
             "Google Ads location extensions phone for GBP",
-            2,
+            3,
             0
           ],
           [
@@ -1292,17 +1307,17 @@
         "byChannel": [
           [
             "Third Party",
-            146,
+            149,
             0
           ]
         ],
-        "attributedLeads": 146,
+        "attributedLeads": 149,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            146,
+            149,
             "newLeads",
             null
           ],
@@ -1427,9 +1442,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797890899116,
+      "to": 1797892687786,
       "current": {
-        "totalLeads": 146,
+        "totalLeads": 149,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1460,7 +1475,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            102,
+            104,
             0
           ],
           [
@@ -1475,7 +1490,7 @@
           ],
           [
             "Google Ads location extensions phone for GBP",
-            2,
+            3,
             0
           ],
           [
@@ -1487,17 +1502,17 @@
         "byChannel": [
           [
             "Third Party",
-            146,
+            149,
             0
           ]
         ],
-        "attributedLeads": 146,
+        "attributedLeads": 149,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            146,
+            149,
             "newLeads",
             null
           ],
@@ -1785,9 +1800,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797890899116,
+      "to": 1797892687786,
       "current": {
-        "totalLeads": 146,
+        "totalLeads": 149,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1818,7 +1833,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            102,
+            104,
             0
           ],
           [
@@ -1833,7 +1848,7 @@
           ],
           [
             "Google Ads location extensions phone for GBP",
-            2,
+            3,
             0
           ],
           [
@@ -1845,17 +1860,17 @@
         "byChannel": [
           [
             "Third Party",
-            146,
+            149,
             0
           ]
         ],
-        "attributedLeads": 146,
+        "attributedLeads": 149,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            146,
+            149,
             "newLeads",
             null
           ],
@@ -2157,7 +2172,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-21T22:08:19.116Z",
+    "checkedAt": "2026-12-21T22:38:07.786Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
