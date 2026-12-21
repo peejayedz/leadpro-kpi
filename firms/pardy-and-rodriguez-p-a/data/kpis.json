@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:39:15.748Z",
+  "generatedAt": "2026-12-21T16:09:40.155Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797829200000,
-      "to": 1797867555748,
+      "to": 1797869380155,
       "current": {
-        "totalLeads": 5,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,7 +55,12 @@
         "bySource": [
           [
             "GBP - Orlando",
-            2,
+            3,
+            0
+          ],
+          [
+            "GBP - Bradenton",
+            1,
             0
           ],
           [
@@ -77,17 +82,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            7,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 7,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            7,
             "newLeads",
             null
           ],
@@ -431,9 +436,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797867555748,
+      "to": 1797869380155,
       "current": {
-        "totalLeads": 5,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -464,7 +469,12 @@
         "bySource": [
           [
             "GBP - Orlando",
-            2,
+            3,
+            0
+          ],
+          [
+            "GBP - Bradenton",
+            1,
             0
           ],
           [
@@ -486,17 +496,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            7,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 7,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            7,
             "newLeads",
             null
           ],
@@ -669,7 +679,7 @@
           ],
           [
             "Google Ads Assets - PMAX Only",
-            8,
+            7,
             0
           ],
           [
@@ -698,13 +708,13 @@
             0
           ],
           [
-            "GBP - Tampa",
+            "Google Ads Assets - Toll Free 866",
             3,
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
-            2,
+            "GBP - Tampa",
+            3,
             0
           ],
           [
@@ -860,10 +870,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797262755748,
-      "to": 1797867555748,
+      "from": 1797264580155,
+      "to": 1797869380155,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 78,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -894,7 +904,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            11,
+            12,
             0
           ],
           [
@@ -909,7 +919,7 @@
           ],
           [
             "Google Ads Assets - PMAX Only",
-            8,
+            7,
             0
           ],
           [
@@ -938,12 +948,17 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            3,
+            0
+          ],
+          [
             "GBP - Tampa",
             3,
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
+            "GBP - Bradenton",
             2,
             0
           ],
@@ -966,27 +981,22 @@
             "martindale.com / referral",
             1,
             0
-          ],
-          [
-            "GBP - Bradenton",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            76,
+            78,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 78,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            78,
             "newLeads",
             null
           ],
@@ -1110,10 +1120,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795275555748,
-      "to": 1797867555748,
+      "from": 1795277380155,
+      "to": 1797869380155,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 78,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1144,7 +1154,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            11,
+            12,
             0
           ],
           [
@@ -1159,7 +1169,7 @@
           ],
           [
             "Google Ads Assets - PMAX Only",
-            8,
+            7,
             0
           ],
           [
@@ -1188,12 +1198,17 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            3,
+            0
+          ],
+          [
             "GBP - Tampa",
             3,
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
+            "GBP - Bradenton",
             2,
             0
           ],
@@ -1216,27 +1231,22 @@
             "martindale.com / referral",
             1,
             0
-          ],
-          [
-            "GBP - Bradenton",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            76,
+            78,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 78,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            78,
             "newLeads",
             null
           ],
@@ -1360,10 +1370,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790091555748,
-      "to": 1797867555748,
+      "from": 1790093380155,
+      "to": 1797869380155,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 78,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1394,7 +1404,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            11,
+            12,
             0
           ],
           [
@@ -1409,7 +1419,7 @@
           ],
           [
             "Google Ads Assets - PMAX Only",
-            8,
+            7,
             0
           ],
           [
@@ -1438,12 +1448,17 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            3,
+            0
+          ],
+          [
             "GBP - Tampa",
             3,
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
+            "GBP - Bradenton",
             2,
             0
           ],
@@ -1466,27 +1481,22 @@
             "martindale.com / referral",
             1,
             0
-          ],
-          [
-            "GBP - Bradenton",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            76,
+            78,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 78,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            78,
             "newLeads",
             null
           ],
@@ -1611,9 +1621,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797867555748,
+      "to": 1797869380155,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 78,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1644,7 +1654,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            11,
+            12,
             0
           ],
           [
@@ -1659,7 +1669,7 @@
           ],
           [
             "Google Ads Assets - PMAX Only",
-            8,
+            7,
             0
           ],
           [
@@ -1688,12 +1698,17 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            3,
+            0
+          ],
+          [
             "GBP - Tampa",
             3,
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
+            "GBP - Bradenton",
             2,
             0
           ],
@@ -1716,27 +1731,22 @@
             "martindale.com / referral",
             1,
             0
-          ],
-          [
-            "GBP - Bradenton",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            76,
+            78,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 78,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            78,
             "newLeads",
             null
           ],
@@ -2024,9 +2034,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797867555748,
+      "to": 1797869380155,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 78,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2057,7 +2067,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            11,
+            12,
             0
           ],
           [
@@ -2072,7 +2082,7 @@
           ],
           [
             "Google Ads Assets - PMAX Only",
-            8,
+            7,
             0
           ],
           [
@@ -2101,12 +2111,17 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            3,
+            0
+          ],
+          [
             "GBP - Tampa",
             3,
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
+            "GBP - Bradenton",
             2,
             0
           ],
@@ -2129,27 +2144,22 @@
             "martindale.com / referral",
             1,
             0
-          ],
-          [
-            "GBP - Bradenton",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            76,
+            78,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 78,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            78,
             "newLeads",
             null
           ],
@@ -2439,7 +2449,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-21T15:39:15.748Z",
+    "checkedAt": "2026-12-21T16:09:40.155Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
