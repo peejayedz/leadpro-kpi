@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:08:11.128Z",
+  "generatedAt": "2026-12-21T20:38:18.588Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797829200000,
-      "to": 1797883691128,
+      "to": 1797885498588,
       "current": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Fort Lauderdale",
+            1,
+            0
+          ],
+          [
             "Website Number Pool",
             1,
             0
@@ -67,17 +72,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -365,9 +370,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797883691128,
+      "to": 1797885498588,
       "current": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -397,6 +402,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Fort Lauderdale",
+            1,
+            0
+          ],
+          [
             "Website Number Pool",
             1,
             0
@@ -410,17 +420,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -463,7 +473,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 4,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -494,7 +504,7 @@
         "bySource": [
           [
             "Google Business Profile - Fort Lauderdale",
-            1,
+            2,
             0
           ],
           [
@@ -516,17 +526,17 @@
         "byChannel": [
           [
             "Third Party",
-            4,
+            5,
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            5,
             "newLeads",
             null
           ],
@@ -818,8 +828,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797278891128,
-      "to": 1797883691128,
+      "from": 1797280698588,
+      "to": 1797885498588,
       "current": {
         "totalLeads": 18,
         "contacted": 0,
@@ -942,7 +952,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 30,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -988,7 +998,7 @@
           ],
           [
             "Google Business Profile - Fort Lauderdale",
-            3,
+            4,
             0
           ],
           [
@@ -1010,17 +1020,17 @@
         "byChannel": [
           [
             "Third Party",
-            30,
+            31,
             0
           ]
         ],
-        "attributedLeads": 30,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            30,
+            31,
             "newLeads",
             null
           ],
@@ -1065,10 +1075,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795291691128,
-      "to": 1797883691128,
+      "from": 1795293498588,
+      "to": 1797885498588,
       "current": {
-        "totalLeads": 75,
+        "totalLeads": 76,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1109,7 +1119,7 @@
           ],
           [
             "Google Business Profile - Fort Lauderdale",
-            9,
+            10,
             0
           ],
           [
@@ -1141,17 +1151,17 @@
         "byChannel": [
           [
             "Third Party",
-            75,
+            76,
             0
           ]
         ],
-        "attributedLeads": 75,
+        "attributedLeads": 76,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            75,
+            76,
             "newLeads",
             null
           ],
@@ -1312,10 +1322,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790107691128,
-      "to": 1797883691128,
+      "from": 1790109498588,
+      "to": 1797885498588,
       "current": {
-        "totalLeads": 141,
+        "totalLeads": 142,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1356,7 +1366,7 @@
           ],
           [
             "Google Business Profile - Fort Lauderdale",
-            26,
+            27,
             0
           ],
           [
@@ -1393,17 +1403,17 @@
         "byChannel": [
           [
             "Third Party",
-            141,
+            142,
             0
           ]
         ],
-        "attributedLeads": 141,
+        "attributedLeads": 142,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            141,
+            142,
             "newLeads",
             null
           ],
@@ -1528,9 +1538,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797883691128,
+      "to": 1797885498588,
       "current": {
-        "totalLeads": 60,
+        "totalLeads": 61,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1571,7 +1581,7 @@
           ],
           [
             "Google Business Profile - Fort Lauderdale",
-            7,
+            8,
             0
           ],
           [
@@ -1603,17 +1613,17 @@
         "byChannel": [
           [
             "Third Party",
-            60,
+            61,
             0
           ]
         ],
-        "attributedLeads": 60,
+        "attributedLeads": 61,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            60,
+            61,
             "newLeads",
             null
           ],
@@ -1997,9 +2007,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797883691128,
+      "to": 1797885498588,
       "current": {
-        "totalLeads": 139,
+        "totalLeads": 140,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2040,7 +2050,7 @@
           ],
           [
             "Google Business Profile - Fort Lauderdale",
-            26,
+            27,
             0
           ],
           [
@@ -2077,17 +2087,17 @@
         "byChannel": [
           [
             "Third Party",
-            139,
+            140,
             0
           ]
         ],
-        "attributedLeads": 139,
+        "attributedLeads": 140,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            139,
+            140,
             "newLeads",
             null
           ],
@@ -2394,7 +2404,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-21T20:08:11.128Z",
+    "checkedAt": "2026-12-21T20:38:18.588Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
