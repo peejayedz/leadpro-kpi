@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:37:53.438Z",
+  "generatedAt": "2026-12-21T17:07:37.855Z",
   "location": "Hedayati Law Group, P.C",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797829200000,
-      "to": 1797871073438,
+      "to": 1797872857855,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Call Extension",
+            1,
+            0
+          ],
+          [
             "facebook / cpc",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -416,9 +421,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797871073438,
+      "to": 1797872857855,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -448,6 +453,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Call Extension",
+            1,
+            0
+          ],
+          [
             "facebook / cpc",
             1,
             0
@@ -456,17 +466,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -509,13 +519,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -534,18 +544,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Website Number Pool",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -820,8 +842,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797266273438,
-      "to": 1797871073438,
+      "from": 1797268057855,
+      "to": 1797872857855,
       "current": {
         "totalLeads": 48,
         "contacted": 0,
@@ -854,7 +876,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            18,
+            17,
             0
           ],
           [
@@ -865,6 +887,11 @@
           [
             "Google Local Services Ads",
             5,
+            0
+          ],
+          [
+            "Google Ads Call Extension",
+            3,
             0
           ],
           [
@@ -880,11 +907,6 @@
           [
             "google / cpc",
             3,
-            0
-          ],
-          [
-            "Google Ads Call Extension",
-            2,
             0
           ],
           [
@@ -969,13 +991,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -994,18 +1016,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Website Number Pool",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -1050,10 +1084,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795279073438,
-      "to": 1797871073438,
+      "from": 1795280857855,
+      "to": 1797872857855,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 49,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1098,6 +1132,11 @@
             0
           ],
           [
+            "Google Ads Call Extension",
+            3,
+            0
+          ],
+          [
             "(direct)",
             3,
             0
@@ -1110,11 +1149,6 @@
           [
             "google / cpc",
             3,
-            0
-          ],
-          [
-            "Google Ads Call Extension",
-            2,
             0
           ],
           [
@@ -1146,17 +1180,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            49,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 49,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            49,
             "newLeads",
             null
           ],
@@ -1280,10 +1314,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790095073438,
-      "to": 1797871073438,
+      "from": 1790096857855,
+      "to": 1797872857855,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 49,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1328,6 +1362,11 @@
             0
           ],
           [
+            "Google Ads Call Extension",
+            3,
+            0
+          ],
+          [
             "(direct)",
             3,
             0
@@ -1340,11 +1379,6 @@
           [
             "google / cpc",
             3,
-            0
-          ],
-          [
-            "Google Ads Call Extension",
-            2,
             0
           ],
           [
@@ -1376,17 +1410,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            49,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 49,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            49,
             "newLeads",
             null
           ],
@@ -1511,9 +1545,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797871073438,
+      "to": 1797872857855,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 49,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1558,6 +1592,11 @@
             0
           ],
           [
+            "Google Ads Call Extension",
+            3,
+            0
+          ],
+          [
             "(direct)",
             3,
             0
@@ -1570,11 +1609,6 @@
           [
             "google / cpc",
             3,
-            0
-          ],
-          [
-            "Google Ads Call Extension",
-            2,
             0
           ],
           [
@@ -1606,17 +1640,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            49,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 49,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            49,
             "newLeads",
             null
           ],
@@ -1904,9 +1938,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797871073438,
+      "to": 1797872857855,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 49,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1951,6 +1985,11 @@
             0
           ],
           [
+            "Google Ads Call Extension",
+            3,
+            0
+          ],
+          [
             "(direct)",
             3,
             0
@@ -1963,11 +2002,6 @@
           [
             "google / cpc",
             3,
-            0
-          ],
-          [
-            "Google Ads Call Extension",
-            2,
             0
           ],
           [
@@ -1999,17 +2033,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            49,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 49,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            49,
             "newLeads",
             null
           ],
@@ -2299,7 +2333,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-21T16:37:53.438Z",
+    "checkedAt": "2026-12-21T17:07:37.855Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
