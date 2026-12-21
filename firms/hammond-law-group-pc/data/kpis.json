@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:09:13.214Z",
+  "generatedAt": "2026-12-21T15:38:53.258Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797836400000,
-      "to": 1797865753214,
+      "to": 1797867533258,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Ads Assets - Colorado Springs",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -377,9 +382,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797836400000,
-      "to": 1797865753214,
+      "to": 1797867533258,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -409,6 +414,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Ads Assets - Colorado Springs",
             1,
             0
@@ -417,17 +427,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -808,10 +818,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797260953214,
-      "to": 1797865753214,
+      "from": 1797262733258,
+      "to": 1797867533258,
       "current": {
-        "totalLeads": 85,
+        "totalLeads": 86,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -871,6 +881,11 @@
             0
           ],
           [
+            "(direct)",
+            3,
+            0
+          ],
+          [
             "Direct Mail",
             3,
             0
@@ -882,11 +897,6 @@
           ],
           [
             "google / organic",
-            2,
-            0
-          ],
-          [
-            "(direct)",
             2,
             0
           ],
@@ -919,17 +929,17 @@
         "byChannel": [
           [
             "Third Party",
-            85,
+            86,
             0
           ]
         ],
-        "attributedLeads": 85,
+        "attributedLeads": 86,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            85,
+            86,
             "newLeads",
             null
           ],
@@ -1065,10 +1075,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795273753214,
-      "to": 1797865753214,
+      "from": 1795275533258,
+      "to": 1797867533258,
       "current": {
-        "totalLeads": 93,
+        "totalLeads": 94,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1133,6 +1143,11 @@
             0
           ],
           [
+            "(direct)",
+            3,
+            0
+          ],
+          [
             "Direct Mail",
             3,
             0
@@ -1144,11 +1159,6 @@
           ],
           [
             "google / organic",
-            2,
-            0
-          ],
-          [
-            "(direct)",
             2,
             0
           ],
@@ -1176,17 +1186,17 @@
         "byChannel": [
           [
             "Third Party",
-            93,
+            94,
             0
           ]
         ],
-        "attributedLeads": 93,
+        "attributedLeads": 94,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            93,
+            94,
             "newLeads",
             null
           ],
@@ -1322,10 +1332,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790089753214,
-      "to": 1797865753214,
+      "from": 1790091533258,
+      "to": 1797867533258,
       "current": {
-        "totalLeads": 95,
+        "totalLeads": 96,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1390,6 +1400,11 @@
             0
           ],
           [
+            "(direct)",
+            3,
+            0
+          ],
+          [
             "Direct Mail",
             3,
             0
@@ -1401,11 +1416,6 @@
           ],
           [
             "google / organic",
-            2,
-            0
-          ],
-          [
-            "(direct)",
             2,
             0
           ],
@@ -1433,17 +1443,17 @@
         "byChannel": [
           [
             "Third Party",
-            95,
+            96,
             0
           ]
         ],
-        "attributedLeads": 95,
+        "attributedLeads": 96,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            95,
+            96,
             "newLeads",
             null
           ],
@@ -1568,9 +1578,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1797865753214,
+      "to": 1797867533258,
       "current": {
-        "totalLeads": 89,
+        "totalLeads": 90,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1635,6 +1645,11 @@
             0
           ],
           [
+            "(direct)",
+            3,
+            0
+          ],
+          [
             "Direct Mail",
             3,
             0
@@ -1646,11 +1661,6 @@
           ],
           [
             "google / organic",
-            2,
-            0
-          ],
-          [
-            "(direct)",
             2,
             0
           ],
@@ -1678,17 +1688,17 @@
         "byChannel": [
           [
             "Third Party",
-            89,
+            90,
             0
           ]
         ],
-        "attributedLeads": 89,
+        "attributedLeads": 90,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            89,
+            90,
             "newLeads",
             null
           ],
@@ -2005,9 +2015,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1797865753214,
+      "to": 1797867533258,
       "current": {
-        "totalLeads": 95,
+        "totalLeads": 96,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2072,6 +2082,11 @@
             0
           ],
           [
+            "(direct)",
+            3,
+            0
+          ],
+          [
             "Direct Mail",
             3,
             0
@@ -2083,11 +2098,6 @@
           ],
           [
             "google / organic",
-            2,
-            0
-          ],
-          [
-            "(direct)",
             2,
             0
           ],
@@ -2115,17 +2125,17 @@
         "byChannel": [
           [
             "Third Party",
-            95,
+            96,
             0
           ]
         ],
-        "attributedLeads": 95,
+        "attributedLeads": 96,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            95,
+            96,
             "newLeads",
             null
           ],
@@ -2415,7 +2425,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-21T15:09:13.214Z",
+    "checkedAt": "2026-12-21T15:38:53.258Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
