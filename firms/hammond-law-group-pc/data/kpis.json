@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:39:10.789Z",
+  "generatedAt": "2026-12-22T18:09:06.492Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797922800000,
-      "to": 1797961150789,
+      "to": 1797962946492,
       "current": {
-        "totalLeads": 7,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,7 +55,12 @@
         "bySource": [
           [
             "VA Only",
-            3,
+            4,
+            0
+          ],
+          [
+            "Google Ads Assets - Colorado Springs",
+            1,
             0
           ],
           [
@@ -82,17 +87,17 @@
         "byChannel": [
           [
             "Third Party",
-            7,
+            9,
             0
           ]
         ],
-        "attributedLeads": 7,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            7,
+            9,
             "newLeads",
             null
           ],
@@ -135,7 +140,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 9,
+        "totalLeads": 10,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -166,7 +171,7 @@
         "bySource": [
           [
             "VA Only",
-            3,
+            4,
             0
           ],
           [
@@ -198,17 +203,17 @@
         "byChannel": [
           [
             "Third Party",
-            9,
+            10,
             0
           ]
         ],
-        "attributedLeads": 9,
+        "attributedLeads": 10,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            9,
+            10,
             "newLeads",
             null
           ],
@@ -469,9 +474,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797836400000,
-      "to": 1797961150789,
+      "to": 1797962946492,
       "current": {
-        "totalLeads": 32,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -502,7 +507,7 @@
         "bySource": [
           [
             "VA Only",
-            10,
+            11,
             0
           ],
           [
@@ -513,6 +518,11 @@
           [
             "Website - Colorado Springs",
             4,
+            0
+          ],
+          [
+            "Google Ads Assets - Colorado Springs",
+            3,
             0
           ],
           [
@@ -527,11 +537,6 @@
           ],
           [
             "(direct)",
-            2,
-            0
-          ],
-          [
-            "Google Ads Assets - Colorado Springs",
             2,
             0
           ],
@@ -554,17 +559,17 @@
         "byChannel": [
           [
             "Third Party",
-            32,
+            34,
             0
           ]
         ],
-        "attributedLeads": 32,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            32,
+            34,
             "newLeads",
             null
           ],
@@ -992,10 +997,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797356350789,
-      "to": 1797961150789,
+      "from": 1797358146492,
+      "to": 1797962946492,
       "current": {
-        "totalLeads": 98,
+        "totalLeads": 100,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1026,7 +1031,7 @@
         "bySource": [
           [
             "VA Only",
-            29,
+            30,
             0
           ],
           [
@@ -1046,7 +1051,7 @@
           ],
           [
             "Google Ads Assets - Colorado Springs",
-            8,
+            9,
             0
           ],
           [
@@ -1108,17 +1113,17 @@
         "byChannel": [
           [
             "Third Party",
-            98,
+            100,
             0
           ]
         ],
-        "attributedLeads": 98,
+        "attributedLeads": 100,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            98,
+            100,
             "newLeads",
             null
           ],
@@ -1294,10 +1299,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795369150789,
-      "to": 1797961150789,
+      "from": 1795370946492,
+      "to": 1797962946492,
       "current": {
-        "totalLeads": 124,
+        "totalLeads": 126,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1328,7 +1333,7 @@
         "bySource": [
           [
             "VA Only",
-            35,
+            36,
             0
           ],
           [
@@ -1348,7 +1353,7 @@
           ],
           [
             "Google Ads Assets - Colorado Springs",
-            9,
+            10,
             0
           ],
           [
@@ -1410,17 +1415,17 @@
         "byChannel": [
           [
             "Third Party",
-            124,
+            126,
             0
           ]
         ],
-        "attributedLeads": 124,
+        "attributedLeads": 126,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            124,
+            126,
             "newLeads",
             null
           ],
@@ -1556,10 +1561,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790185150789,
-      "to": 1797961150789,
+      "from": 1790186946492,
+      "to": 1797962946492,
       "current": {
-        "totalLeads": 126,
+        "totalLeads": 128,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1590,7 +1595,7 @@
         "bySource": [
           [
             "VA Only",
-            35,
+            36,
             0
           ],
           [
@@ -1609,13 +1614,13 @@
             0
           ],
           [
-            "Google My Business - Denver",
+            "Google Ads Assets - Colorado Springs",
             10,
             0
           ],
           [
-            "Google Ads Assets - Colorado Springs",
-            9,
+            "Google My Business - Denver",
+            10,
             0
           ],
           [
@@ -1672,17 +1677,17 @@
         "byChannel": [
           [
             "Third Party",
-            126,
+            128,
             0
           ]
         ],
-        "attributedLeads": 126,
+        "attributedLeads": 128,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            126,
+            128,
             "newLeads",
             null
           ],
@@ -1807,9 +1812,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1797961150789,
+      "to": 1797962946492,
       "current": {
-        "totalLeads": 120,
+        "totalLeads": 122,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1840,7 +1845,7 @@
         "bySource": [
           [
             "VA Only",
-            35,
+            36,
             0
           ],
           [
@@ -1860,7 +1865,7 @@
           ],
           [
             "Google Ads Assets - Colorado Springs",
-            9,
+            10,
             0
           ],
           [
@@ -1922,17 +1927,17 @@
         "byChannel": [
           [
             "Third Party",
-            120,
+            122,
             0
           ]
         ],
-        "attributedLeads": 120,
+        "attributedLeads": 122,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            120,
+            122,
             "newLeads",
             null
           ],
@@ -2249,9 +2254,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1797961150789,
+      "to": 1797962946492,
       "current": {
-        "totalLeads": 126,
+        "totalLeads": 128,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2282,7 +2287,7 @@
         "bySource": [
           [
             "VA Only",
-            35,
+            36,
             0
           ],
           [
@@ -2301,13 +2306,13 @@
             0
           ],
           [
-            "Google My Business - Denver",
+            "Google Ads Assets - Colorado Springs",
             10,
             0
           ],
           [
-            "Google Ads Assets - Colorado Springs",
-            9,
+            "Google My Business - Denver",
+            10,
             0
           ],
           [
@@ -2364,17 +2369,17 @@
         "byChannel": [
           [
             "Third Party",
-            126,
+            128,
             0
           ]
         ],
-        "attributedLeads": 126,
+        "attributedLeads": 128,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            126,
+            128,
             "newLeads",
             null
           ],
@@ -2664,7 +2669,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T17:39:10.789Z",
+    "checkedAt": "2026-12-22T18:09:06.492Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
