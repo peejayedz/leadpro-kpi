@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:50:48.719Z",
+  "generatedAt": "2026-12-22T16:09:12.497Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1797922800000,
-      "to": 1797954648719,
+      "to": 1797955752497,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 2,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,35 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Professional Referral Life Well Lived",
+            1,
+            0
+          ],
+          [
+            "LSA - Colorado Springs",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            2,
+            0
+          ]
+        ],
+        "attributedLeads": 2,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            2,
             "newLeads",
             null
           ],
@@ -422,9 +439,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797836400000,
-      "to": 1797954648719,
+      "to": 1797955752497,
       "current": {
-        "totalLeads": 25,
+        "totalLeads": 27,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -460,7 +477,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -484,6 +501,11 @@
             0
           ],
           [
+            "Professional Referral Life Well Lived",
+            1,
+            0
+          ],
+          [
             "google / organic",
             1,
             0
@@ -502,17 +524,17 @@
         "byChannel": [
           [
             "Third Party",
-            25,
+            27,
             0
           ]
         ],
-        "attributedLeads": 25,
+        "attributedLeads": 27,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            25,
+            27,
             "newLeads",
             null
           ],
@@ -555,7 +577,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -590,12 +612,12 @@
             0
           ],
           [
-            "Website Pool - Denver, CO",
-            2,
+            "GMB Colorado Springs",
+            3,
             0
           ],
           [
-            "GMB Colorado Springs",
+            "Website Pool - Denver, CO",
             2,
             0
           ],
@@ -618,17 +640,17 @@
         "byChannel": [
           [
             "Third Party",
-            13,
+            14,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -930,10 +952,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797349848719,
-      "to": 1797954648719,
+      "from": 1797350952497,
+      "to": 1797955752497,
       "current": {
-        "totalLeads": 96,
+        "totalLeads": 97,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -968,13 +990,13 @@
             0
           ],
           [
-            "GMB Colorado Springs",
-            14,
+            "LSA - Colorado Springs",
+            13,
             0
           ],
           [
-            "LSA - Colorado Springs",
-            12,
+            "GMB Colorado Springs",
+            13,
             0
           ],
           [
@@ -1023,6 +1045,11 @@
             0
           ],
           [
+            "Professional Referral Life Well Lived",
+            1,
+            0
+          ],
+          [
             "Google My Business - Denver",
             1,
             0
@@ -1041,17 +1068,17 @@
         "byChannel": [
           [
             "Third Party",
-            96,
+            97,
             0
           ]
         ],
-        "attributedLeads": 96,
+        "attributedLeads": 97,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            96,
+            97,
             "newLeads",
             null
           ],
@@ -1094,7 +1121,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 16,
+        "totalLeads": 17,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1129,17 +1156,17 @@
             0
           ],
           [
+            "GMB Colorado Springs",
+            3,
+            0
+          ],
+          [
             "Google My Business - Denver",
             3,
             0
           ],
           [
             "Website Pool - Denver, CO",
-            2,
-            0
-          ],
-          [
-            "GMB Colorado Springs",
             2,
             0
           ],
@@ -1162,17 +1189,17 @@
         "byChannel": [
           [
             "Third Party",
-            16,
+            17,
             0
           ]
         ],
-        "attributedLeads": 16,
+        "attributedLeads": 17,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            16,
+            17,
             "newLeads",
             null
           ],
@@ -1217,10 +1244,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795362648719,
-      "to": 1797954648719,
+      "from": 1795363752497,
+      "to": 1797955752497,
       "current": {
-        "totalLeads": 117,
+        "totalLeads": 119,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1260,13 +1287,13 @@
             0
           ],
           [
-            "Website - Colorado Springs",
+            "LSA - Colorado Springs",
             14,
             0
           ],
           [
-            "LSA - Colorado Springs",
-            13,
+            "Website - Colorado Springs",
+            14,
             0
           ],
           [
@@ -1315,6 +1342,11 @@
             0
           ],
           [
+            "Professional Referral Life Well Lived",
+            1,
+            0
+          ],
+          [
             "bing / organic",
             1,
             0
@@ -1328,17 +1360,17 @@
         "byChannel": [
           [
             "Third Party",
-            117,
+            119,
             0
           ]
         ],
-        "attributedLeads": 117,
+        "attributedLeads": 119,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            117,
+            119,
             "newLeads",
             null
           ],
@@ -1474,10 +1506,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790178648719,
-      "to": 1797954648719,
+      "from": 1790179752497,
+      "to": 1797955752497,
       "current": {
-        "totalLeads": 119,
+        "totalLeads": 121,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1517,13 +1549,13 @@
             0
           ],
           [
-            "Website - Colorado Springs",
+            "LSA - Colorado Springs",
             14,
             0
           ],
           [
-            "LSA - Colorado Springs",
-            13,
+            "Website - Colorado Springs",
+            14,
             0
           ],
           [
@@ -1572,6 +1604,11 @@
             0
           ],
           [
+            "Professional Referral Life Well Lived",
+            1,
+            0
+          ],
+          [
             "bing / organic",
             1,
             0
@@ -1585,17 +1622,17 @@
         "byChannel": [
           [
             "Third Party",
-            119,
+            121,
             0
           ]
         ],
-        "attributedLeads": 119,
+        "attributedLeads": 121,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            119,
+            121,
             "newLeads",
             null
           ],
@@ -1720,9 +1757,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1797954648719,
+      "to": 1797955752497,
       "current": {
-        "totalLeads": 113,
+        "totalLeads": 115,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1762,13 +1799,13 @@
             0
           ],
           [
-            "Website - Colorado Springs",
+            "LSA - Colorado Springs",
             14,
             0
           ],
           [
-            "LSA - Colorado Springs",
-            13,
+            "Website - Colorado Springs",
+            14,
             0
           ],
           [
@@ -1817,6 +1854,11 @@
             0
           ],
           [
+            "Professional Referral Life Well Lived",
+            1,
+            0
+          ],
+          [
             "bing / organic",
             1,
             0
@@ -1830,17 +1872,17 @@
         "byChannel": [
           [
             "Third Party",
-            113,
+            115,
             0
           ]
         ],
-        "attributedLeads": 113,
+        "attributedLeads": 115,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            113,
+            115,
             "newLeads",
             null
           ],
@@ -2157,9 +2199,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1797954648719,
+      "to": 1797955752497,
       "current": {
-        "totalLeads": 119,
+        "totalLeads": 121,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2199,13 +2241,13 @@
             0
           ],
           [
-            "Website - Colorado Springs",
+            "LSA - Colorado Springs",
             14,
             0
           ],
           [
-            "LSA - Colorado Springs",
-            13,
+            "Website - Colorado Springs",
+            14,
             0
           ],
           [
@@ -2254,6 +2296,11 @@
             0
           ],
           [
+            "Professional Referral Life Well Lived",
+            1,
+            0
+          ],
+          [
             "bing / organic",
             1,
             0
@@ -2267,17 +2314,17 @@
         "byChannel": [
           [
             "Third Party",
-            119,
+            121,
             0
           ]
         ],
-        "attributedLeads": 119,
+        "attributedLeads": 121,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            119,
+            121,
             "newLeads",
             null
           ],
@@ -2567,7 +2614,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T15:50:48.719Z",
+    "checkedAt": "2026-12-22T16:09:12.497Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

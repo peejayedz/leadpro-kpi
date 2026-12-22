@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:49:07.324Z",
+  "generatedAt": "2026-12-22T16:07:36.235Z",
   "location": "Hedayati Law Group, P.C",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797915600000,
-      "to": 1797954547324,
+      "to": 1797955656235,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Local Services Ads",
+            1,
+            0
+          ],
+          [
             "Website Number Pool",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -436,9 +441,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797954547324,
+      "to": 1797955656235,
       "current": {
-        "totalLeads": 14,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -479,7 +484,7 @@
           ],
           [
             "Google Local Services Ads",
-            2,
+            3,
             0
           ],
           [
@@ -501,17 +506,17 @@
         "byChannel": [
           [
             "Third Party",
-            14,
+            15,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            15,
             "newLeads",
             null
           ],
@@ -554,7 +559,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 8,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -585,7 +590,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            6,
+            7,
             0
           ],
           [
@@ -602,17 +607,17 @@
         "byChannel": [
           [
             "Third Party",
-            8,
+            9,
             0
           ]
         ],
-        "attributedLeads": 8,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            9,
             "newLeads",
             null
           ],
@@ -887,8 +892,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797349747324,
-      "to": 1797954547324,
+      "from": 1797350856235,
+      "to": 1797955656235,
       "current": {
         "totalLeads": 53,
         "contacted": 0,
@@ -921,7 +926,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            16,
+            15,
             0
           ],
           [
@@ -931,7 +936,7 @@
           ],
           [
             "Google Local Services Ads",
-            6,
+            7,
             0
           ],
           [
@@ -1036,7 +1041,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 8,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1067,7 +1072,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            6,
+            7,
             0
           ],
           [
@@ -1084,17 +1089,17 @@
         "byChannel": [
           [
             "Third Party",
-            8,
+            9,
             0
           ]
         ],
-        "attributedLeads": 8,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            9,
             "newLeads",
             null
           ],
@@ -1139,10 +1144,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795362547324,
-      "to": 1797954547324,
+      "from": 1795363656235,
+      "to": 1797955656235,
       "current": {
-        "totalLeads": 61,
+        "totalLeads": 62,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1183,7 +1188,7 @@
           ],
           [
             "Google Local Services Ads",
-            7,
+            8,
             0
           ],
           [
@@ -1235,17 +1240,17 @@
         "byChannel": [
           [
             "Third Party",
-            61,
+            62,
             0
           ]
         ],
-        "attributedLeads": 61,
+        "attributedLeads": 62,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            61,
+            62,
             "newLeads",
             null
           ],
@@ -1369,10 +1374,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790178547324,
-      "to": 1797954547324,
+      "from": 1790179656235,
+      "to": 1797955656235,
       "current": {
-        "totalLeads": 61,
+        "totalLeads": 62,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1413,7 +1418,7 @@
           ],
           [
             "Google Local Services Ads",
-            7,
+            8,
             0
           ],
           [
@@ -1465,17 +1470,17 @@
         "byChannel": [
           [
             "Third Party",
-            61,
+            62,
             0
           ]
         ],
-        "attributedLeads": 61,
+        "attributedLeads": 62,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            61,
+            62,
             "newLeads",
             null
           ],
@@ -1600,9 +1605,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797954547324,
+      "to": 1797955656235,
       "current": {
-        "totalLeads": 61,
+        "totalLeads": 62,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1643,7 +1648,7 @@
           ],
           [
             "Google Local Services Ads",
-            7,
+            8,
             0
           ],
           [
@@ -1695,17 +1700,17 @@
         "byChannel": [
           [
             "Third Party",
-            61,
+            62,
             0
           ]
         ],
-        "attributedLeads": 61,
+        "attributedLeads": 62,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            61,
+            62,
             "newLeads",
             null
           ],
@@ -1993,9 +1998,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797954547324,
+      "to": 1797955656235,
       "current": {
-        "totalLeads": 61,
+        "totalLeads": 62,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2036,7 +2041,7 @@
           ],
           [
             "Google Local Services Ads",
-            7,
+            8,
             0
           ],
           [
@@ -2088,17 +2093,17 @@
         "byChannel": [
           [
             "Third Party",
-            61,
+            62,
             0
           ]
         ],
-        "attributedLeads": 61,
+        "attributedLeads": 62,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            61,
+            62,
             "newLeads",
             null
           ],
@@ -2388,7 +2393,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T15:49:07.324Z",
+    "checkedAt": "2026-12-22T16:07:36.235Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
