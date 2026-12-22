@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:37:40.710Z",
+  "generatedAt": "2026-12-22T23:07:38.028Z",
   "location": "Hedayati Law Group, P.C",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797915600000,
-      "to": 1797979060710,
+      "to": 1797980858028,
       "current": {
         "totalLeads": 11,
         "contacted": 0,
@@ -150,7 +150,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 11,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -180,17 +180,17 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Website Number Pool",
+            3,
+            0
+          ],
+          [
             "facebook / cpc",
             3,
             0
           ],
           [
             "Google Local Services Ads",
-            2,
-            0
-          ],
-          [
-            "Website Number Pool",
             2,
             0
           ],
@@ -213,17 +213,17 @@
         "byChannel": [
           [
             "Third Party",
-            11,
+            12,
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 12,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
@@ -496,7 +496,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797979060710,
+      "to": 1797980858028,
       "current": {
         "totalLeads": 24,
         "contacted": 0,
@@ -967,8 +967,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797374260710,
-      "to": 1797979060710,
+      "from": 1797376058028,
+      "to": 1797980858028,
       "current": {
         "totalLeads": 59,
         "contacted": 0,
@@ -1234,8 +1234,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795387060710,
-      "to": 1797979060710,
+      "from": 1795388858028,
+      "to": 1797980858028,
       "current": {
         "totalLeads": 71,
         "contacted": 0,
@@ -1469,8 +1469,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790203060710,
-      "to": 1797979060710,
+      "from": 1790204858028,
+      "to": 1797980858028,
       "current": {
         "totalLeads": 71,
         "contacted": 0,
@@ -1705,7 +1705,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797979060710,
+      "to": 1797980858028,
       "current": {
         "totalLeads": 71,
         "contacted": 0,
@@ -2103,7 +2103,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797979060710,
+      "to": 1797980858028,
       "current": {
         "totalLeads": 71,
         "contacted": 0,
@@ -2503,7 +2503,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T22:37:40.710Z",
+    "checkedAt": "2026-12-22T23:07:38.028Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
