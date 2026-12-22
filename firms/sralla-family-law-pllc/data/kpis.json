@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:09:29.699Z",
+  "generatedAt": "2026-12-22T17:39:37.668Z",
   "location": "Sralla Family Law, PLLC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797915600000,
-      "to": 1797959369699,
+      "to": 1797961177668,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -115,13 +115,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -140,18 +140,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Website Number Pool",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -394,7 +406,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797959369699,
+      "to": 1797961177668,
       "current": {
         "totalLeads": 9,
         "contacted": 0,
@@ -832,8 +844,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797354569699,
-      "to": 1797959369699,
+      "from": 1797356377668,
+      "to": 1797961177668,
       "current": {
         "totalLeads": 43,
         "contacted": 0,
@@ -956,7 +968,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 29,
+        "totalLeads": 28,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -992,7 +1004,7 @@
           ],
           [
             "Website Number Pool",
-            11,
+            10,
             0
           ],
           [
@@ -1009,17 +1021,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            28,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 28,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            28,
             "newLeads",
             null
           ],
@@ -1064,8 +1076,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795367369699,
-      "to": 1797959369699,
+      "from": 1795369177668,
+      "to": 1797961177668,
       "current": {
         "totalLeads": 139,
         "contacted": 0,
@@ -1296,8 +1308,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790183369699,
-      "to": 1797959369699,
+      "from": 1790185177668,
+      "to": 1797961177668,
       "current": {
         "totalLeads": 344,
         "contacted": 0,
@@ -1512,7 +1524,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797959369699,
+      "to": 1797961177668,
       "current": {
         "totalLeads": 107,
         "contacted": 0,
@@ -1966,7 +1978,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797959369699,
+      "to": 1797961177668,
       "current": {
         "totalLeads": 328,
         "contacted": 0,
@@ -2368,7 +2380,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T17:09:29.699Z",
+    "checkedAt": "2026-12-22T17:39:37.668Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
