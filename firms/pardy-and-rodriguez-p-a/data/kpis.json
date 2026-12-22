@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:09:54.953Z",
+  "generatedAt": "2026-12-22T15:39:17.691Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797915600000,
-      "to": 1797952194953,
+      "to": 1797953957691,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -160,6 +160,16 @@
             0
           ],
           [
+            "Google Ads location extensions phone for GBP - Bradenton",
+            1,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP - Davenport/Lakeland",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -168,17 +178,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            5,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            5,
             "newLeads",
             null
           ],
@@ -486,7 +496,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797952194953,
+      "to": 1797953957691,
       "current": {
         "totalLeads": 30,
         "contacted": 0,
@@ -644,7 +654,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -674,6 +684,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Deltona",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -682,17 +697,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -977,10 +992,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797347394953,
-      "to": 1797952194953,
+      "from": 1797349157691,
+      "to": 1797953957691,
       "current": {
-        "totalLeads": 100,
+        "totalLeads": 99,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1026,7 +1041,7 @@
           ],
           [
             "GBP - Deltona",
-            8,
+            7,
             0
           ],
           [
@@ -1098,17 +1113,17 @@
         "byChannel": [
           [
             "Third Party",
-            100,
+            99,
             0
           ]
         ],
-        "attributedLeads": 100,
+        "attributedLeads": 99,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            100,
+            99,
             "newLeads",
             null
           ],
@@ -1151,7 +1166,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1181,6 +1196,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Deltona",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -1189,17 +1209,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -1244,8 +1264,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795360194953,
-      "to": 1797952194953,
+      "from": 1795361957691,
+      "to": 1797953957691,
       "current": {
         "totalLeads": 101,
         "contacted": 0,
@@ -1499,8 +1519,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790176194953,
-      "to": 1797952194953,
+      "from": 1790177957691,
+      "to": 1797953957691,
       "current": {
         "totalLeads": 101,
         "contacted": 0,
@@ -1755,7 +1775,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797952194953,
+      "to": 1797953957691,
       "current": {
         "totalLeads": 101,
         "contacted": 0,
@@ -2173,7 +2193,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797952194953,
+      "to": 1797953957691,
       "current": {
         "totalLeads": 101,
         "contacted": 0,
@@ -2593,7 +2613,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T15:09:54.953Z",
+    "checkedAt": "2026-12-22T15:39:17.691Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
