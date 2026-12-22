@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:39:17.691Z",
+  "generatedAt": "2026-12-22T15:51:33.551Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797915600000,
-      "to": 1797953957691,
+      "to": 1797954693551,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,16 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Assets - Toll Free 866",
+            1,
+            0
+          ],
+          [
+            "GBP - Bradenton",
+            1,
+            0
+          ],
+          [
             "Website Pool - New English",
             1,
             0
@@ -72,17 +82,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            5,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            5,
             "newLeads",
             null
           ],
@@ -125,7 +135,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 5,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -156,7 +166,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            2,
+            3,
             0
           ],
           [
@@ -178,17 +188,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            6,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            6,
             "newLeads",
             null
           ],
@@ -496,9 +506,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797953957691,
+      "to": 1797954693551,
       "current": {
-        "totalLeads": 30,
+        "totalLeads": 32,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -538,6 +548,16 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            3,
+            0
+          ],
+          [
+            "GBP - Bradenton",
+            3,
+            0
+          ],
+          [
             "Website Pool - New English",
             3,
             0
@@ -558,17 +578,7 @@
             0
           ],
           [
-            "GBP - Bradenton",
-            2,
-            0
-          ],
-          [
             "GBP - Davenport",
-            2,
-            0
-          ],
-          [
-            "Google Ads Assets - Toll Free 866",
             2,
             0
           ],
@@ -601,17 +611,17 @@
         "byChannel": [
           [
             "Third Party",
-            30,
+            32,
             0
           ]
         ],
-        "attributedLeads": 30,
+        "attributedLeads": 32,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            30,
+            32,
             "newLeads",
             null
           ],
@@ -992,10 +1002,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797349157691,
-      "to": 1797953957691,
+      "from": 1797349893551,
+      "to": 1797954693551,
       "current": {
-        "totalLeads": 99,
+        "totalLeads": 101,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1055,6 +1065,11 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            6,
+            0
+          ],
+          [
             "GBP - Davenport",
             6,
             0
@@ -1070,18 +1085,13 @@
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
-            5,
+            "GBP - Bradenton",
+            4,
             0
           ],
           [
             "(direct)",
             4,
-            0
-          ],
-          [
-            "GBP - Bradenton",
-            3,
             0
           ],
           [
@@ -1113,17 +1123,17 @@
         "byChannel": [
           [
             "Third Party",
-            99,
+            101,
             0
           ]
         ],
-        "attributedLeads": 99,
+        "attributedLeads": 101,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            99,
+            101,
             "newLeads",
             null
           ],
@@ -1264,10 +1274,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795361957691,
-      "to": 1797953957691,
+      "from": 1795362693551,
+      "to": 1797954693551,
       "current": {
-        "totalLeads": 101,
+        "totalLeads": 103,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1327,6 +1337,11 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            6,
+            0
+          ],
+          [
             "GBP - Davenport",
             6,
             0
@@ -1342,18 +1357,13 @@
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
-            5,
-            0
-          ],
-          [
             "(direct)",
             5,
             0
           ],
           [
             "GBP - Bradenton",
-            3,
+            4,
             0
           ],
           [
@@ -1385,17 +1395,17 @@
         "byChannel": [
           [
             "Third Party",
-            101,
+            103,
             0
           ]
         ],
-        "attributedLeads": 101,
+        "attributedLeads": 103,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            101,
+            103,
             "newLeads",
             null
           ],
@@ -1519,10 +1529,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790177957691,
-      "to": 1797953957691,
+      "from": 1790178693551,
+      "to": 1797954693551,
       "current": {
-        "totalLeads": 101,
+        "totalLeads": 103,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1582,6 +1592,11 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            6,
+            0
+          ],
+          [
             "GBP - Davenport",
             6,
             0
@@ -1597,18 +1612,13 @@
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
-            5,
-            0
-          ],
-          [
             "(direct)",
             5,
             0
           ],
           [
             "GBP - Bradenton",
-            3,
+            4,
             0
           ],
           [
@@ -1640,17 +1650,17 @@
         "byChannel": [
           [
             "Third Party",
-            101,
+            103,
             0
           ]
         ],
-        "attributedLeads": 101,
+        "attributedLeads": 103,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            101,
+            103,
             "newLeads",
             null
           ],
@@ -1775,9 +1785,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797953957691,
+      "to": 1797954693551,
       "current": {
-        "totalLeads": 101,
+        "totalLeads": 103,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1837,6 +1847,11 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            6,
+            0
+          ],
+          [
             "GBP - Davenport",
             6,
             0
@@ -1852,18 +1867,13 @@
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
-            5,
-            0
-          ],
-          [
             "(direct)",
             5,
             0
           ],
           [
             "GBP - Bradenton",
-            3,
+            4,
             0
           ],
           [
@@ -1895,17 +1905,17 @@
         "byChannel": [
           [
             "Third Party",
-            101,
+            103,
             0
           ]
         ],
-        "attributedLeads": 101,
+        "attributedLeads": 103,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            101,
+            103,
             "newLeads",
             null
           ],
@@ -2193,9 +2203,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797953957691,
+      "to": 1797954693551,
       "current": {
-        "totalLeads": 101,
+        "totalLeads": 103,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2255,6 +2265,11 @@
             0
           ],
           [
+            "Google Ads Assets - Toll Free 866",
+            6,
+            0
+          ],
+          [
             "GBP - Davenport",
             6,
             0
@@ -2270,18 +2285,13 @@
             0
           ],
           [
-            "Google Ads Assets - Toll Free 866",
-            5,
-            0
-          ],
-          [
             "(direct)",
             5,
             0
           ],
           [
             "GBP - Bradenton",
-            3,
+            4,
             0
           ],
           [
@@ -2313,17 +2323,17 @@
         "byChannel": [
           [
             "Third Party",
-            101,
+            103,
             0
           ]
         ],
-        "attributedLeads": 101,
+        "attributedLeads": 103,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            101,
+            103,
             "newLeads",
             null
           ],
@@ -2613,7 +2623,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T15:39:17.691Z",
+    "checkedAt": "2026-12-22T15:51:33.551Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
