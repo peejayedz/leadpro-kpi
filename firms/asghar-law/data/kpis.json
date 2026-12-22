@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:08:39.405Z",
+  "generatedAt": "2026-12-22T11:38:26.850Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1797915600000,
-      "to": 1797937719405,
+      "to": 1797939506850,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,13 +103,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -128,18 +128,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Google Ads Extension Number",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -392,7 +404,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797937719405,
+      "to": 1797939506850,
       "current": {
         "totalLeads": 20,
         "contacted": 0,
@@ -815,8 +827,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797332919405,
-      "to": 1797937719405,
+      "from": 1797334706850,
+      "to": 1797939506850,
       "current": {
         "totalLeads": 85,
         "contacted": 0,
@@ -1032,8 +1044,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795345719405,
-      "to": 1797937719405,
+      "from": 1795347506850,
+      "to": 1797939506850,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -1227,8 +1239,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790161719405,
-      "to": 1797937719405,
+      "from": 1790163506850,
+      "to": 1797939506850,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -1423,7 +1435,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797937719405,
+      "to": 1797939506850,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -1781,7 +1793,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797937719405,
+      "to": 1797939506850,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -2153,7 +2165,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T11:08:39.405Z",
+    "checkedAt": "2026-12-22T11:38:26.850Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
