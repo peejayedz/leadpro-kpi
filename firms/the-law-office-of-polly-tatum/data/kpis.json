@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:38:46.735Z",
+  "generatedAt": "2026-12-22T17:08:43.308Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1797915600000,
-      "to": 1797957526735,
+      "to": 1797959323308,
       "current": {
-        "totalLeads": 4,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Website Pool - Existing Clients (NEW/Active)",
+            2,
+            0
+          ],
+          [
             "Google Ads location extensions phone for GBP",
             1,
             0
@@ -67,27 +72,22 @@
             "Google Ads Extension Number",
             1,
             0
-          ],
-          [
-            "Website Pool - Existing Clients (NEW/Active)",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            4,
+            5,
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            5,
             "newLeads",
             null
           ],
@@ -130,7 +130,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 5,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -161,7 +161,7 @@
         "bySource": [
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            2,
+            3,
             0
           ],
           [
@@ -183,17 +183,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            6,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            6,
             "newLeads",
             null
           ],
@@ -456,9 +456,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1797957526735,
+      "to": 1797959323308,
       "current": {
-        "totalLeads": 20,
+        "totalLeads": 21,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -488,12 +488,12 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "Google Business Profile - Worcester",
-            5,
+            "Website Pool - Existing Clients (NEW/Active)",
+            6,
             0
           ],
           [
-            "Website Pool - Existing Clients (NEW/Active)",
+            "Google Business Profile - Worcester",
             5,
             0
           ],
@@ -526,17 +526,17 @@
         "byChannel": [
           [
             "Third Party",
-            20,
+            21,
             0
           ]
         ],
-        "attributedLeads": 20,
+        "attributedLeads": 21,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            20,
+            21,
             "newLeads",
             null
           ],
@@ -882,10 +882,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797352726735,
-      "to": 1797957526735,
+      "from": 1797354523308,
+      "to": 1797959323308,
       "current": {
-        "totalLeads": 58,
+        "totalLeads": 59,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -921,7 +921,7 @@
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            11,
+            12,
             0
           ],
           [
@@ -963,17 +963,17 @@
         "byChannel": [
           [
             "Third Party",
-            58,
+            59,
             0
           ]
         ],
-        "attributedLeads": 58,
+        "attributedLeads": 59,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            58,
+            59,
             "newLeads",
             null
           ],
@@ -1109,10 +1109,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795365526735,
-      "to": 1797957526735,
+      "from": 1795367323308,
+      "to": 1797959323308,
       "current": {
-        "totalLeads": 59,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1148,7 +1148,7 @@
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            11,
+            12,
             0
           ],
           [
@@ -1195,17 +1195,17 @@
         "byChannel": [
           [
             "Third Party",
-            59,
+            60,
             0
           ]
         ],
-        "attributedLeads": 59,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            59,
+            60,
             "newLeads",
             null
           ],
@@ -1329,10 +1329,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790181526735,
-      "to": 1797957526735,
+      "from": 1790183323308,
+      "to": 1797959323308,
       "current": {
-        "totalLeads": 59,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1368,7 +1368,7 @@
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            11,
+            12,
             0
           ],
           [
@@ -1415,17 +1415,17 @@
         "byChannel": [
           [
             "Third Party",
-            59,
+            60,
             0
           ]
         ],
-        "attributedLeads": 59,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            59,
+            60,
             "newLeads",
             null
           ],
@@ -1550,9 +1550,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1797957526735,
+      "to": 1797959323308,
       "current": {
-        "totalLeads": 59,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1588,7 +1588,7 @@
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            11,
+            12,
             0
           ],
           [
@@ -1635,17 +1635,17 @@
         "byChannel": [
           [
             "Third Party",
-            59,
+            60,
             0
           ]
         ],
-        "attributedLeads": 59,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            59,
+            60,
             "newLeads",
             null
           ],
@@ -1933,9 +1933,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1797957526735,
+      "to": 1797959323308,
       "current": {
-        "totalLeads": 59,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1971,7 +1971,7 @@
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            11,
+            12,
             0
           ],
           [
@@ -2018,17 +2018,17 @@
         "byChannel": [
           [
             "Third Party",
-            59,
+            60,
             0
           ]
         ],
-        "attributedLeads": 59,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            59,
+            60,
             "newLeads",
             null
           ],
@@ -2330,7 +2330,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-22T16:38:46.735Z",
+    "checkedAt": "2026-12-22T17:08:43.308Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
