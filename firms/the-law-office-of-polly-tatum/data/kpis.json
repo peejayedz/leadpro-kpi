@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:38:26.702Z",
+  "generatedAt": "2026-12-23T14:08:34.816Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1798002000000,
-      "to": 1798033106702,
+      "to": 1798034914816,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "(direct)",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -432,9 +444,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798033106702,
+      "to": 1798034914816,
       "current": {
-        "totalLeads": 28,
+        "totalLeads": 29,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -484,6 +496,11 @@
             0
           ],
           [
+            "(direct)",
+            2,
+            0
+          ],
+          [
             "Justia",
             2,
             0
@@ -497,27 +514,22 @@
             "ziprecruiter.com / referral",
             1,
             0
-          ],
-          [
-            "(direct)",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            28,
+            29,
             0
           ]
         ],
-        "attributedLeads": 28,
+        "attributedLeads": 29,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            28,
+            29,
             "newLeads",
             null
           ],
@@ -878,10 +890,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797428306702,
-      "to": 1798033106702,
+      "from": 1797430114816,
+      "to": 1798034914816,
       "current": {
-        "totalLeads": 62,
+        "totalLeads": 63,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -931,12 +943,12 @@
             0
           ],
           [
-            "Justia",
-            3,
+            "(direct)",
+            4,
             0
           ],
           [
-            "(direct)",
+            "Justia",
             3,
             0
           ],
@@ -964,17 +976,17 @@
         "byChannel": [
           [
             "Third Party",
-            62,
+            63,
             0
           ]
         ],
-        "attributedLeads": 62,
+        "attributedLeads": 63,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            62,
+            63,
             "newLeads",
             null
           ],
@@ -1125,10 +1137,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795441106702,
-      "to": 1798033106702,
+      "from": 1795442914816,
+      "to": 1798034914816,
       "current": {
-        "totalLeads": 67,
+        "totalLeads": 68,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1178,12 +1190,12 @@
             0
           ],
           [
-            "Justia",
-            3,
+            "(direct)",
+            4,
             0
           ],
           [
-            "(direct)",
+            "Justia",
             3,
             0
           ],
@@ -1216,17 +1228,17 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            68,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 68,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            68,
             "newLeads",
             null
           ],
@@ -1350,10 +1362,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790257106702,
-      "to": 1798033106702,
+      "from": 1790258914816,
+      "to": 1798034914816,
       "current": {
-        "totalLeads": 67,
+        "totalLeads": 68,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1403,12 +1415,12 @@
             0
           ],
           [
-            "Justia",
-            3,
+            "(direct)",
+            4,
             0
           ],
           [
-            "(direct)",
+            "Justia",
             3,
             0
           ],
@@ -1441,17 +1453,17 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            68,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 68,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            68,
             "newLeads",
             null
           ],
@@ -1576,9 +1588,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798033106702,
+      "to": 1798034914816,
       "current": {
-        "totalLeads": 67,
+        "totalLeads": 68,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1628,12 +1640,12 @@
             0
           ],
           [
-            "Justia",
-            3,
+            "(direct)",
+            4,
             0
           ],
           [
-            "(direct)",
+            "Justia",
             3,
             0
           ],
@@ -1666,17 +1678,17 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            68,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 68,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            68,
             "newLeads",
             null
           ],
@@ -1964,9 +1976,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798033106702,
+      "to": 1798034914816,
       "current": {
-        "totalLeads": 67,
+        "totalLeads": 68,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2016,12 +2028,12 @@
             0
           ],
           [
-            "Justia",
-            3,
+            "(direct)",
+            4,
             0
           ],
           [
-            "(direct)",
+            "Justia",
             3,
             0
           ],
@@ -2054,17 +2066,17 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            68,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 68,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            68,
             "newLeads",
             null
           ],
@@ -2366,7 +2378,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-23T13:38:26.702Z",
+    "checkedAt": "2026-12-23T14:08:34.816Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
