@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:38:38.218Z",
+  "generatedAt": "2026-12-23T23:08:51.904Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798009200000,
-      "to": 1798065518218,
+      "to": 1798067331904,
       "current": {
-        "totalLeads": 14,
+        "totalLeads": 16,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,7 +55,12 @@
         "bySource": [
           [
             "VA Only",
-            7,
+            8,
+            0
+          ],
+          [
+            "Direct Mail",
+            2,
             0
           ],
           [
@@ -74,11 +79,6 @@
             0
           ],
           [
-            "Direct Mail",
-            1,
-            0
-          ],
-          [
             "Website Pool - Denver, CO",
             1,
             0
@@ -87,17 +87,17 @@
         "byChannel": [
           [
             "Third Party",
-            14,
+            16,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 16,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            16,
             "newLeads",
             null
           ],
@@ -531,9 +531,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797836400000,
-      "to": 1798065518218,
+      "to": 1798067331904,
       "current": {
-        "totalLeads": 53,
+        "totalLeads": 55,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -564,7 +564,7 @@
         "bySource": [
           [
             "VA Only",
-            19,
+            20,
             0
           ],
           [
@@ -598,17 +598,17 @@
             0
           ],
           [
+            "Direct Mail",
+            2,
+            0
+          ],
+          [
             "LFMP Newsletter",
             2,
             0
           ],
           [
             "Google Ads Assets - Denver",
-            1,
-            0
-          ],
-          [
-            "Direct Mail",
             1,
             0
           ],
@@ -631,17 +631,17 @@
         "byChannel": [
           [
             "Third Party",
-            53,
+            55,
             0
           ]
         ],
-        "attributedLeads": 53,
+        "attributedLeads": 55,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            53,
+            55,
             "newLeads",
             null
           ],
@@ -684,7 +684,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 43,
+        "totalLeads": 44,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -719,12 +719,12 @@
             0
           ],
           [
-            "Website - Colorado Springs",
-            7,
+            "GMB Colorado Springs",
+            8,
             0
           ],
           [
-            "GMB Colorado Springs",
+            "Website - Colorado Springs",
             7,
             0
           ],
@@ -767,17 +767,17 @@
         "byChannel": [
           [
             "Third Party",
-            43,
+            44,
             0
           ]
         ],
-        "attributedLeads": 43,
+        "attributedLeads": 44,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            43,
+            44,
             "newLeads",
             null
           ],
@@ -1079,10 +1079,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797460718218,
-      "to": 1798065518218,
+      "from": 1797462531904,
+      "to": 1798067331904,
       "current": {
-        "totalLeads": 94,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1113,7 +1113,7 @@
         "bySource": [
           [
             "VA Only",
-            32,
+            33,
             0
           ],
           [
@@ -1122,13 +1122,13 @@
             0
           ],
           [
-            "GMB Colorado Springs",
+            "Website - Colorado Springs",
             10,
             0
           ],
           [
-            "Website - Colorado Springs",
-            10,
+            "GMB Colorado Springs",
+            9,
             0
           ],
           [
@@ -1138,7 +1138,7 @@
           ],
           [
             "Direct Mail",
-            4,
+            5,
             0
           ],
           [
@@ -1190,17 +1190,17 @@
         "byChannel": [
           [
             "Third Party",
-            94,
+            95,
             0
           ]
         ],
-        "attributedLeads": 94,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            94,
+            95,
             "newLeads",
             null
           ],
@@ -1243,7 +1243,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 44,
+        "totalLeads": 45,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1278,12 +1278,12 @@
             0
           ],
           [
-            "Website - Colorado Springs",
-            7,
+            "GMB Colorado Springs",
+            8,
             0
           ],
           [
-            "GMB Colorado Springs",
+            "Website - Colorado Springs",
             7,
             0
           ],
@@ -1331,17 +1331,17 @@
         "byChannel": [
           [
             "Third Party",
-            44,
+            45,
             0
           ]
         ],
-        "attributedLeads": 44,
+        "attributedLeads": 45,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            44,
+            45,
             "newLeads",
             null
           ],
@@ -1386,10 +1386,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795473518218,
-      "to": 1798065518218,
+      "from": 1795475331904,
+      "to": 1798067331904,
       "current": {
-        "totalLeads": 145,
+        "totalLeads": 147,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1420,7 +1420,7 @@
         "bySource": [
           [
             "VA Only",
-            45,
+            46,
             0
           ],
           [
@@ -1454,6 +1454,11 @@
             0
           ],
           [
+            "Direct Mail",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Denver",
             5,
             0
@@ -1461,11 +1466,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "Direct Mail",
-            4,
             0
           ],
           [
@@ -1502,17 +1502,17 @@
         "byChannel": [
           [
             "Third Party",
-            145,
+            147,
             0
           ]
         ],
-        "attributedLeads": 145,
+        "attributedLeads": 147,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            145,
+            147,
             "newLeads",
             null
           ],
@@ -1648,10 +1648,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790289518218,
-      "to": 1798065518218,
+      "from": 1790291331904,
+      "to": 1798067331904,
       "current": {
-        "totalLeads": 147,
+        "totalLeads": 149,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1682,7 +1682,7 @@
         "bySource": [
           [
             "VA Only",
-            45,
+            46,
             0
           ],
           [
@@ -1716,6 +1716,11 @@
             0
           ],
           [
+            "Direct Mail",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Denver",
             5,
             0
@@ -1723,11 +1728,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "Direct Mail",
-            4,
             0
           ],
           [
@@ -1764,17 +1764,17 @@
         "byChannel": [
           [
             "Third Party",
-            147,
+            149,
             0
           ]
         ],
-        "attributedLeads": 147,
+        "attributedLeads": 149,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            147,
+            149,
             "newLeads",
             null
           ],
@@ -1899,9 +1899,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798065518218,
+      "to": 1798067331904,
       "current": {
-        "totalLeads": 141,
+        "totalLeads": 143,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1932,7 +1932,7 @@
         "bySource": [
           [
             "VA Only",
-            45,
+            46,
             0
           ],
           [
@@ -1961,6 +1961,11 @@
             0
           ],
           [
+            "Direct Mail",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Denver",
             5,
             0
@@ -1973,11 +1978,6 @@
           [
             "Google My Business - Denver",
             5,
-            0
-          ],
-          [
-            "Direct Mail",
-            4,
             0
           ],
           [
@@ -2014,17 +2014,17 @@
         "byChannel": [
           [
             "Third Party",
-            141,
+            143,
             0
           ]
         ],
-        "attributedLeads": 141,
+        "attributedLeads": 143,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            141,
+            143,
             "newLeads",
             null
           ],
@@ -2341,9 +2341,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798065518218,
+      "to": 1798067331904,
       "current": {
-        "totalLeads": 147,
+        "totalLeads": 149,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2374,7 +2374,7 @@
         "bySource": [
           [
             "VA Only",
-            45,
+            46,
             0
           ],
           [
@@ -2408,6 +2408,11 @@
             0
           ],
           [
+            "Direct Mail",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Denver",
             5,
             0
@@ -2415,11 +2420,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "Direct Mail",
-            4,
             0
           ],
           [
@@ -2456,17 +2456,17 @@
         "byChannel": [
           [
             "Third Party",
-            147,
+            149,
             0
           ]
         ],
-        "attributedLeads": 147,
+        "attributedLeads": 149,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            147,
+            149,
             "newLeads",
             null
           ],
@@ -2756,7 +2756,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-23T22:38:38.218Z",
+    "checkedAt": "2026-12-23T23:08:51.904Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
