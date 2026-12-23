@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:09:34.519Z",
+  "generatedAt": "2026-12-23T15:39:28.268Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798002000000,
-      "to": 1798038574519,
+      "to": 1798040368268,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,12 +54,17 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Deltona",
+            2,
+            0
+          ],
+          [
             "Website Pool - New English",
             2,
             0
           ],
           [
-            "GBP - Deltona",
+            "GBP - Lakeland",
             1,
             0
           ]
@@ -67,17 +72,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            5,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            5,
             "newLeads",
             null
           ],
@@ -506,9 +511,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798038574519,
+      "to": 1798040368268,
       "current": {
-        "totalLeads": 41,
+        "totalLeads": 43,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -543,13 +548,13 @@
             0
           ],
           [
-            "Website Pool - New English",
+            "GBP - Deltona",
             6,
             0
           ],
           [
-            "GBP - Deltona",
-            5,
+            "Website Pool - New English",
+            6,
             0
           ],
           [
@@ -578,13 +583,13 @@
             0
           ],
           [
-            "GBP - Tampa",
+            "GBP - Lakeland",
             2,
             0
           ],
           [
-            "GBP - Lakeland",
-            1,
+            "GBP - Tampa",
+            2,
             0
           ],
           [
@@ -611,17 +616,17 @@
         "byChannel": [
           [
             "Third Party",
-            41,
+            43,
             0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 43,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            41,
+            43,
             "newLeads",
             null
           ],
@@ -1002,10 +1007,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797433774519,
-      "to": 1798038574519,
+      "from": 1797435568268,
+      "to": 1798040368268,
       "current": {
-        "totalLeads": 109,
+        "totalLeads": 111,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1051,12 +1056,17 @@
           ],
           [
             "GBP - Deltona",
-            10,
+            11,
             0
           ],
           [
             "GBP - Poinciana",
             8,
+            0
+          ],
+          [
+            "GBP - Lakeland",
+            7,
             0
           ],
           [
@@ -1071,11 +1081,6 @@
           ],
           [
             "Google Ads Assets - Toll Free 866",
-            6,
-            0
-          ],
-          [
-            "GBP - Lakeland",
             6,
             0
           ],
@@ -1123,17 +1128,17 @@
         "byChannel": [
           [
             "Third Party",
-            109,
+            111,
             0
           ]
         ],
-        "attributedLeads": 109,
+        "attributedLeads": 111,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            109,
+            111,
             "newLeads",
             null
           ],
@@ -1274,10 +1279,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795446574519,
-      "to": 1798038574519,
+      "from": 1795448368268,
+      "to": 1798040368268,
       "current": {
-        "totalLeads": 112,
+        "totalLeads": 114,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1323,12 +1328,17 @@
           ],
           [
             "GBP - Deltona",
-            11,
+            12,
             0
           ],
           [
             "GBP - Poinciana",
             8,
+            0
+          ],
+          [
+            "GBP - Lakeland",
+            7,
             0
           ],
           [
@@ -1343,11 +1353,6 @@
           ],
           [
             "Google Ads Assets - Toll Free 866",
-            6,
-            0
-          ],
-          [
-            "GBP - Lakeland",
             6,
             0
           ],
@@ -1395,17 +1400,17 @@
         "byChannel": [
           [
             "Third Party",
-            112,
+            114,
             0
           ]
         ],
-        "attributedLeads": 112,
+        "attributedLeads": 114,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            112,
+            114,
             "newLeads",
             null
           ],
@@ -1529,10 +1534,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790262574519,
-      "to": 1798038574519,
+      "from": 1790264368268,
+      "to": 1798040368268,
       "current": {
-        "totalLeads": 112,
+        "totalLeads": 114,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1578,12 +1583,17 @@
           ],
           [
             "GBP - Deltona",
-            11,
+            12,
             0
           ],
           [
             "GBP - Poinciana",
             8,
+            0
+          ],
+          [
+            "GBP - Lakeland",
+            7,
             0
           ],
           [
@@ -1598,11 +1608,6 @@
           ],
           [
             "Google Ads Assets - Toll Free 866",
-            6,
-            0
-          ],
-          [
-            "GBP - Lakeland",
             6,
             0
           ],
@@ -1650,17 +1655,17 @@
         "byChannel": [
           [
             "Third Party",
-            112,
+            114,
             0
           ]
         ],
-        "attributedLeads": 112,
+        "attributedLeads": 114,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            112,
+            114,
             "newLeads",
             null
           ],
@@ -1785,9 +1790,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798038574519,
+      "to": 1798040368268,
       "current": {
-        "totalLeads": 112,
+        "totalLeads": 114,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1833,12 +1838,17 @@
           ],
           [
             "GBP - Deltona",
-            11,
+            12,
             0
           ],
           [
             "GBP - Poinciana",
             8,
+            0
+          ],
+          [
+            "GBP - Lakeland",
+            7,
             0
           ],
           [
@@ -1853,11 +1863,6 @@
           ],
           [
             "Google Ads Assets - Toll Free 866",
-            6,
-            0
-          ],
-          [
-            "GBP - Lakeland",
             6,
             0
           ],
@@ -1905,17 +1910,17 @@
         "byChannel": [
           [
             "Third Party",
-            112,
+            114,
             0
           ]
         ],
-        "attributedLeads": 112,
+        "attributedLeads": 114,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            112,
+            114,
             "newLeads",
             null
           ],
@@ -2203,9 +2208,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798038574519,
+      "to": 1798040368268,
       "current": {
-        "totalLeads": 112,
+        "totalLeads": 114,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2251,12 +2256,17 @@
           ],
           [
             "GBP - Deltona",
-            11,
+            12,
             0
           ],
           [
             "GBP - Poinciana",
             8,
+            0
+          ],
+          [
+            "GBP - Lakeland",
+            7,
             0
           ],
           [
@@ -2271,11 +2281,6 @@
           ],
           [
             "Google Ads Assets - Toll Free 866",
-            6,
-            0
-          ],
-          [
-            "GBP - Lakeland",
             6,
             0
           ],
@@ -2323,17 +2328,17 @@
         "byChannel": [
           [
             "Third Party",
-            112,
+            114,
             0
           ]
         ],
-        "attributedLeads": 112,
+        "attributedLeads": 114,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            112,
+            114,
             "newLeads",
             null
           ],
@@ -2623,7 +2628,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-23T15:09:34.519Z",
+    "checkedAt": "2026-12-23T15:39:28.268Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
