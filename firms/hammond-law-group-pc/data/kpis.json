@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:08:59.321Z",
+  "generatedAt": "2026-12-23T17:38:50.708Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798009200000,
-      "to": 1798045739321,
+      "to": 1798047530708,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,17 +54,17 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "VA Only",
+            3,
+            0
+          ],
+          [
             "Website - Colorado Springs",
-            1,
+            2,
             0
           ],
           [
             "Website Pool - Denver, CO",
-            1,
-            0
-          ],
-          [
-            "VA Only",
             1,
             0
           ]
@@ -72,17 +72,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            6,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            6,
             "newLeads",
             null
           ],
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 5,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -155,12 +155,12 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "LFMP Newsletter",
-            1,
+            "VA Only",
+            3,
             0
           ],
           [
-            "VA Only",
+            "LFMP Newsletter",
             1,
             0
           ],
@@ -183,17 +183,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            7,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 7,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            7,
             "newLeads",
             null
           ],
@@ -506,9 +506,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797836400000,
-      "to": 1798045739321,
+      "to": 1798047530708,
       "current": {
-        "totalLeads": 42,
+        "totalLeads": 45,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -539,7 +539,7 @@
         "bySource": [
           [
             "VA Only",
-            13,
+            15,
             0
           ],
           [
@@ -549,7 +549,7 @@
           ],
           [
             "Website - Colorado Springs",
-            5,
+            6,
             0
           ],
           [
@@ -596,17 +596,17 @@
         "byChannel": [
           [
             "Third Party",
-            42,
+            45,
             0
           ]
         ],
-        "attributedLeads": 42,
+        "attributedLeads": 45,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            42,
+            45,
             "newLeads",
             null
           ],
@@ -649,7 +649,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 29,
+        "totalLeads": 32,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -680,7 +680,7 @@
         "bySource": [
           [
             "VA Only",
-            8,
+            9,
             0
           ],
           [
@@ -690,16 +690,16 @@
           ],
           [
             "Website - Colorado Springs",
-            4,
-            0
-          ],
-          [
-            "Google Ads Assets - Denver",
-            2,
+            5,
             0
           ],
           [
             "LSA - Colorado Springs",
+            3,
+            0
+          ],
+          [
+            "Google Ads Assets - Denver",
             2,
             0
           ],
@@ -727,17 +727,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            32,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 32,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            32,
             "newLeads",
             null
           ],
@@ -1039,8 +1039,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797440939321,
-      "to": 1798045739321,
+      "from": 1797442730708,
+      "to": 1798047530708,
       "current": {
         "totalLeads": 97,
         "contacted": 0,
@@ -1073,16 +1073,16 @@
         "bySource": [
           [
             "VA Only",
-            30,
-            0
-          ],
-          [
-            "LSA - Colorado Springs",
-            13,
+            31,
             0
           ],
           [
             "Website - Colorado Springs",
+            12,
+            0
+          ],
+          [
+            "LSA - Colorado Springs",
             12,
             0
           ],
@@ -1203,7 +1203,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 32,
+        "totalLeads": 35,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1234,7 +1234,7 @@
         "bySource": [
           [
             "VA Only",
-            8,
+            9,
             0
           ],
           [
@@ -1244,7 +1244,12 @@
           ],
           [
             "Website - Colorado Springs",
-            4,
+            5,
+            0
+          ],
+          [
+            "LSA - Colorado Springs",
+            3,
             0
           ],
           [
@@ -1254,11 +1259,6 @@
           ],
           [
             "Google Ads Assets - Denver",
-            2,
-            0
-          ],
-          [
-            "LSA - Colorado Springs",
             2,
             0
           ],
@@ -1286,17 +1286,17 @@
         "byChannel": [
           [
             "Third Party",
-            32,
+            35,
             0
           ]
         ],
-        "attributedLeads": 32,
+        "attributedLeads": 35,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            32,
+            35,
             "newLeads",
             null
           ],
@@ -1341,10 +1341,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795453739321,
-      "to": 1798045739321,
+      "from": 1795455530708,
+      "to": 1798047530708,
       "current": {
-        "totalLeads": 134,
+        "totalLeads": 137,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1375,17 +1375,17 @@
         "bySource": [
           [
             "VA Only",
-            38,
+            40,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
             17,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            16,
             0
           ],
           [
@@ -1457,17 +1457,17 @@
         "byChannel": [
           [
             "Third Party",
-            134,
+            137,
             0
           ]
         ],
-        "attributedLeads": 134,
+        "attributedLeads": 137,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            134,
+            137,
             "newLeads",
             null
           ],
@@ -1603,10 +1603,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790269739321,
-      "to": 1798045739321,
+      "from": 1790271530708,
+      "to": 1798047530708,
       "current": {
-        "totalLeads": 136,
+        "totalLeads": 139,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1637,17 +1637,17 @@
         "bySource": [
           [
             "VA Only",
-            38,
+            40,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
             17,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            16,
             0
           ],
           [
@@ -1719,17 +1719,17 @@
         "byChannel": [
           [
             "Third Party",
-            136,
+            139,
             0
           ]
         ],
-        "attributedLeads": 136,
+        "attributedLeads": 139,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            136,
+            139,
             "newLeads",
             null
           ],
@@ -1854,9 +1854,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798045739321,
+      "to": 1798047530708,
       "current": {
-        "totalLeads": 130,
+        "totalLeads": 133,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1887,12 +1887,12 @@
         "bySource": [
           [
             "VA Only",
-            38,
+            40,
             0
           ],
           [
             "Website - Colorado Springs",
-            16,
+            17,
             0
           ],
           [
@@ -1969,17 +1969,17 @@
         "byChannel": [
           [
             "Third Party",
-            130,
+            133,
             0
           ]
         ],
-        "attributedLeads": 130,
+        "attributedLeads": 133,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            130,
+            133,
             "newLeads",
             null
           ],
@@ -2296,9 +2296,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798045739321,
+      "to": 1798047530708,
       "current": {
-        "totalLeads": 136,
+        "totalLeads": 139,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2329,17 +2329,17 @@
         "bySource": [
           [
             "VA Only",
-            38,
+            40,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
+            17,
             0
           ],
           [
             "GMB Colorado Springs",
             17,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            16,
             0
           ],
           [
@@ -2411,17 +2411,17 @@
         "byChannel": [
           [
             "Third Party",
-            136,
+            139,
             0
           ]
         ],
-        "attributedLeads": 136,
+        "attributedLeads": 139,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            136,
+            139,
             "newLeads",
             null
           ],
@@ -2711,7 +2711,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-23T17:08:59.321Z",
+    "checkedAt": "2026-12-23T17:38:50.708Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
