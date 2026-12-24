@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:08:46.532Z",
+  "generatedAt": "2026-12-24T12:38:43.496Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1798088400000,
-      "to": 1798114126532,
+      "to": 1798115923496,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Google My Business",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -427,9 +439,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798114126532,
+      "to": 1798115923496,
       "current": {
-        "totalLeads": 37,
+        "totalLeads": 38,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -494,6 +506,11 @@
             0
           ],
           [
+            "Google My Business",
+            1,
+            0
+          ],
+          [
             "ziprecruiter.com / referral",
             1,
             0
@@ -502,17 +519,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            38,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 38,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            38,
             "newLeads",
             null
           ],
@@ -883,10 +900,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797509326532,
-      "to": 1798114126532,
+      "from": 1797511123496,
+      "to": 1798115923496,
       "current": {
-        "totalLeads": 57,
+        "totalLeads": 58,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -951,6 +968,11 @@
             0
           ],
           [
+            "Google My Business",
+            1,
+            0
+          ],
+          [
             "ziprecruiter.com / referral",
             1,
             0
@@ -964,17 +986,17 @@
         "byChannel": [
           [
             "Third Party",
-            57,
+            58,
             0
           ]
         ],
-        "attributedLeads": 57,
+        "attributedLeads": 58,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            57,
+            58,
             "newLeads",
             null
           ],
@@ -1135,10 +1157,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795522126532,
-      "to": 1798114126532,
+      "from": 1795523923496,
+      "to": 1798115923496,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 77,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1213,6 +1235,11 @@
             0
           ],
           [
+            "Google My Business",
+            1,
+            0
+          ],
+          [
             "ziprecruiter.com / referral",
             1,
             0
@@ -1226,17 +1253,17 @@
         "byChannel": [
           [
             "Third Party",
-            76,
+            77,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 77,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            77,
             "newLeads",
             null
           ],
@@ -1360,10 +1387,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790338126532,
-      "to": 1798114126532,
+      "from": 1790339923496,
+      "to": 1798115923496,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 77,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1438,6 +1465,11 @@
             0
           ],
           [
+            "Google My Business",
+            1,
+            0
+          ],
+          [
             "ziprecruiter.com / referral",
             1,
             0
@@ -1451,17 +1483,17 @@
         "byChannel": [
           [
             "Third Party",
-            76,
+            77,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 77,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            77,
             "newLeads",
             null
           ],
@@ -1586,9 +1618,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798114126532,
+      "to": 1798115923496,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 77,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1663,6 +1695,11 @@
             0
           ],
           [
+            "Google My Business",
+            1,
+            0
+          ],
+          [
             "ziprecruiter.com / referral",
             1,
             0
@@ -1676,17 +1713,17 @@
         "byChannel": [
           [
             "Third Party",
-            76,
+            77,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 77,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            77,
             "newLeads",
             null
           ],
@@ -1974,9 +2011,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798114126532,
+      "to": 1798115923496,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 77,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2051,6 +2088,11 @@
             0
           ],
           [
+            "Google My Business",
+            1,
+            0
+          ],
+          [
             "ziprecruiter.com / referral",
             1,
             0
@@ -2064,17 +2106,17 @@
         "byChannel": [
           [
             "Third Party",
-            76,
+            77,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 77,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            77,
             "newLeads",
             null
           ],
@@ -2376,7 +2418,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-24T12:08:46.532Z",
+    "checkedAt": "2026-12-24T12:38:43.496Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
