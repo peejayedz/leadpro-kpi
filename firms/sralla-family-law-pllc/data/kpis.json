@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:39:42.936Z",
+  "generatedAt": "2026-12-24T16:09:32.555Z",
   "location": "Sralla Family Law, PLLC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,15 +22,15 @@
     "today": {
       "label": "Today",
       "from": 1798088400000,
-      "to": 1798126782936,
+      "to": 1798128572555,
       "current": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -49,18 +49,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Google Business Profile - San Antonio",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -103,7 +115,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +145,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - San Antonio",
+            1,
+            0
+          ],
+          [
             "google / organic",
             1,
             0
@@ -141,17 +158,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -399,9 +416,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798126782936,
+      "to": 1798128572555,
       "current": {
-        "totalLeads": 17,
+        "totalLeads": 18,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -432,7 +449,7 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            10,
+            11,
             0
           ],
           [
@@ -459,17 +476,17 @@
         "byChannel": [
           [
             "Third Party",
-            17,
+            18,
             0
           ]
         ],
-        "attributedLeads": 17,
+        "attributedLeads": 18,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            17,
+            18,
             "newLeads",
             null
           ],
@@ -867,10 +884,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797521982936,
-      "to": 1798126782936,
+      "from": 1797523772555,
+      "to": 1798128572555,
       "current": {
-        "totalLeads": 29,
+        "totalLeads": 30,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -901,7 +918,7 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            18,
+            19,
             0
           ],
           [
@@ -933,17 +950,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            30,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 30,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            30,
             "newLeads",
             null
           ],
@@ -1109,8 +1126,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795534782936,
-      "to": 1798126782936,
+      "from": 1795536572555,
+      "to": 1798128572555,
       "current": {
         "totalLeads": 139,
         "contacted": 0,
@@ -1233,7 +1250,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 105,
+        "totalLeads": 106,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1264,7 +1281,7 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            62,
+            63,
             0
           ],
           [
@@ -1286,17 +1303,17 @@
         "byChannel": [
           [
             "Third Party",
-            105,
+            106,
             0
           ]
         ],
-        "attributedLeads": 105,
+        "attributedLeads": 106,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            105,
+            106,
             "newLeads",
             null
           ],
@@ -1341,10 +1358,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790350782936,
-      "to": 1798126782936,
+      "from": 1790352572555,
+      "to": 1798128572555,
       "current": {
-        "totalLeads": 352,
+        "totalLeads": 353,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1375,7 +1392,7 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            194,
+            195,
             0
           ],
           [
@@ -1422,17 +1439,17 @@
         "byChannel": [
           [
             "Third Party",
-            352,
+            353,
             0
           ]
         ],
-        "attributedLeads": 352,
+        "attributedLeads": 353,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            352,
+            353,
             "newLeads",
             null
           ],
@@ -1557,9 +1574,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798126782936,
+      "to": 1798128572555,
       "current": {
-        "totalLeads": 115,
+        "totalLeads": 116,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1590,7 +1607,7 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            50,
+            51,
             0
           ],
           [
@@ -1627,17 +1644,17 @@
         "byChannel": [
           [
             "Third Party",
-            115,
+            116,
             0
           ]
         ],
-        "attributedLeads": 115,
+        "attributedLeads": 116,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            115,
+            116,
             "newLeads",
             null
           ],
@@ -1680,7 +1697,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 83,
+        "totalLeads": 84,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1711,7 +1728,7 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            48,
+            49,
             0
           ],
           [
@@ -1733,17 +1750,17 @@
         "byChannel": [
           [
             "Third Party",
-            83,
+            84,
             0
           ]
         ],
-        "attributedLeads": 83,
+        "attributedLeads": 84,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            83,
+            84,
             "newLeads",
             null
           ],
@@ -2011,9 +2028,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798126782936,
+      "to": 1798128572555,
       "current": {
-        "totalLeads": 336,
+        "totalLeads": 337,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2044,7 +2061,7 @@
         "bySource": [
           [
             "Google Business Profile - San Antonio",
-            185,
+            186,
             0
           ],
           [
@@ -2091,17 +2108,17 @@
         "byChannel": [
           [
             "Third Party",
-            336,
+            337,
             0
           ]
         ],
-        "attributedLeads": 336,
+        "attributedLeads": 337,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            336,
+            337,
             "newLeads",
             null
           ],
@@ -2413,7 +2430,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-24T15:39:42.936Z",
+    "checkedAt": "2026-12-24T16:09:32.555Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
