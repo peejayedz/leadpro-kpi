@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:25:15.955Z",
+  "generatedAt": "2026-12-24T16:38:55.948Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798095600000,
-      "to": 1798129515955,
+      "to": 1798130335948,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -115,7 +115,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -145,6 +145,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Website Pool - Denver, CO",
+            1,
+            0
+          ],
+          [
             "VA Only",
             1,
             0
@@ -153,17 +158,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -466,7 +471,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797836400000,
-      "to": 1798129515955,
+      "to": 1798130335948,
       "current": {
         "totalLeads": 57,
         "contacted": 0,
@@ -619,7 +624,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 45,
+        "totalLeads": 46,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -694,6 +699,11 @@
             0
           ],
           [
+            "bing / organic",
+            1,
+            0
+          ],
+          [
             "LSA - Denver",
             1,
             0
@@ -702,17 +712,17 @@
         "byChannel": [
           [
             "Third Party",
-            45,
+            46,
             0
           ]
         ],
-        "attributedLeads": 45,
+        "attributedLeads": 46,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            45,
+            46,
             "newLeads",
             null
           ],
@@ -1014,10 +1024,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797524715955,
-      "to": 1798129515955,
+      "from": 1797525535948,
+      "to": 1798130335948,
       "current": {
-        "totalLeads": 96,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1115,27 +1125,22 @@
             "Google My Business - Denver",
             1,
             0
-          ],
-          [
-            "bing / organic",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            96,
+            95,
             0
           ]
         ],
-        "attributedLeads": 96,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            96,
+            95,
             "newLeads",
             null
           ],
@@ -1178,7 +1183,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 46,
+        "totalLeads": 47,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1253,6 +1258,11 @@
             0
           ],
           [
+            "bing / organic",
+            1,
+            0
+          ],
+          [
             "LSA - Denver",
             1,
             0
@@ -1266,17 +1276,17 @@
         "byChannel": [
           [
             "Third Party",
-            46,
+            47,
             0
           ]
         ],
-        "attributedLeads": 46,
+        "attributedLeads": 47,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            46,
+            47,
             "newLeads",
             null
           ],
@@ -1321,8 +1331,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795537515955,
-      "to": 1798129515955,
+      "from": 1795538335948,
+      "to": 1798130335948,
       "current": {
         "totalLeads": 148,
         "contacted": 0,
@@ -1588,8 +1598,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790353515955,
-      "to": 1798129515955,
+      "from": 1790354335948,
+      "to": 1798130335948,
       "current": {
         "totalLeads": 151,
         "contacted": 0,
@@ -1839,7 +1849,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798129515955,
+      "to": 1798130335948,
       "current": {
         "totalLeads": 145,
         "contacted": 0,
@@ -2286,7 +2296,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798129515955,
+      "to": 1798130335948,
       "current": {
         "totalLeads": 151,
         "contacted": 0,
@@ -2701,7 +2711,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-24T16:25:15.955Z",
+    "checkedAt": "2026-12-24T16:38:55.948Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
