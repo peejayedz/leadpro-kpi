@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:08:11.086Z",
+  "generatedAt": "2026-12-24T17:38:16.450Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798088400000,
-      "to": 1798132091086,
+      "to": 1798133896450,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -156,24 +156,24 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -421,7 +421,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798132091086,
+      "to": 1798133896450,
       "current": {
         "totalLeads": 36,
         "contacted": 0,
@@ -529,7 +529,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 57,
+        "totalLeads": 59,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -560,12 +560,17 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            44,
+            45,
             0
           ],
           [
             "Google Ads Extension Number",
             12,
+            0
+          ],
+          [
+            "Website Pool - 561",
+            1,
             0
           ],
           [
@@ -577,17 +582,17 @@
         "byChannel": [
           [
             "Third Party",
-            57,
+            59,
             0
           ]
         ],
-        "attributedLeads": 57,
+        "attributedLeads": 59,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            57,
+            59,
             "newLeads",
             null
           ],
@@ -844,10 +849,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797527291086,
-      "to": 1798132091086,
+      "from": 1797529096450,
+      "to": 1798133896450,
       "current": {
-        "totalLeads": 67,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -878,12 +883,12 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            37,
+            36,
             0
           ],
           [
             "Website Pool - 561",
-            18,
+            17,
             0
           ],
           [
@@ -900,17 +905,17 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            65,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            65,
             "newLeads",
             null
           ],
@@ -953,7 +958,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 74,
+        "totalLeads": 75,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -998,6 +1003,11 @@
             0
           ],
           [
+            "Website Pool - 561",
+            1,
+            0
+          ],
+          [
             "Website Test",
             1,
             0
@@ -1006,17 +1016,17 @@
         "byChannel": [
           [
             "Third Party",
-            74,
+            75,
             0
           ]
         ],
-        "attributedLeads": 74,
+        "attributedLeads": 75,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            74,
+            75,
             "newLeads",
             null
           ],
@@ -1061,8 +1071,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795540091086,
-      "to": 1798132091086,
+      "from": 1795541896450,
+      "to": 1798133896450,
       "current": {
         "totalLeads": 165,
         "contacted": 0,
@@ -1256,8 +1266,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790356091086,
-      "to": 1798132091086,
+      "from": 1790357896450,
+      "to": 1798133896450,
       "current": {
         "totalLeads": 165,
         "contacted": 0,
@@ -1452,7 +1462,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798132091086,
+      "to": 1798133896450,
       "current": {
         "totalLeads": 165,
         "contacted": 0,
@@ -1810,7 +1820,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798132091086,
+      "to": 1798133896450,
       "current": {
         "totalLeads": 165,
         "contacted": 0,
@@ -2182,7 +2192,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-24T17:08:11.086Z",
+    "checkedAt": "2026-12-24T17:38:16.450Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
