@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:38:47.806Z",
+  "generatedAt": "2026-12-24T05:08:49.649Z",
   "location": "Palm Beach Plastic and Cosmetic Surgery",
   "targets": {
     "leadToSignedPct": 8,
@@ -41,8 +41,45 @@
   "periods": {
     "today": {
       "label": "Today",
+      "from": 1798088400000,
+      "to": 1798088929649,
+      "current": {
+        "totalLeads": 0,
+        "enquiries": 0,
+        "contacted": 0,
+        "booked": 0,
+        "attended": 0,
+        "yes": 0,
+        "done": 0,
+        "lost": 0,
+        "value": 0,
+        "showRatePct": null,
+        "noShows": null,
+        "noShowPct": null,
+        "yesPct": null,
+        "stageMoved": 0
+      },
+      "previous": {
+        "totalLeads": 0,
+        "enquiries": 0,
+        "contacted": 0,
+        "booked": 0,
+        "attended": 0,
+        "yes": 0,
+        "done": 0,
+        "lost": 0,
+        "value": 0,
+        "showRatePct": null,
+        "noShows": null,
+        "noShowPct": null,
+        "yesPct": null,
+        "stageMoved": 0
+      }
+    },
+    "yesterday": {
+      "label": "Yesterday",
       "from": 1798002000000,
-      "to": 1798087127806,
+      "to": 1798088400000,
       "current": {
         "totalLeads": 2,
         "enquiries": 2,
@@ -76,47 +113,10 @@
         "stageMoved": 0
       }
     },
-    "yesterday": {
-      "label": "Yesterday",
-      "from": 1797915600000,
-      "to": 1798002000000,
-      "current": {
-        "totalLeads": 5,
-        "enquiries": 5,
-        "contacted": 0,
-        "booked": 0,
-        "attended": 0,
-        "yes": 0,
-        "done": 0,
-        "lost": 0,
-        "value": 0,
-        "showRatePct": null,
-        "noShows": null,
-        "noShowPct": null,
-        "yesPct": 0,
-        "stageMoved": 0
-      },
-      "previous": {
-        "totalLeads": 9,
-        "enquiries": 9,
-        "contacted": 0,
-        "booked": 0,
-        "attended": 0,
-        "yes": 0,
-        "done": 0,
-        "lost": 0,
-        "value": 0,
-        "showRatePct": null,
-        "noShows": null,
-        "noShowPct": null,
-        "yesPct": 0,
-        "stageMoved": 0
-      }
-    },
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798087127806,
+      "to": 1798088929649,
       "current": {
         "totalLeads": 16,
         "enquiries": 16,
@@ -189,8 +189,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797482327806,
-      "to": 1798087127806,
+      "from": 1797484129649,
+      "to": 1798088929649,
       "current": {
         "totalLeads": 31,
         "enquiries": 31,
@@ -208,8 +208,8 @@
         "stageMoved": 0
       },
       "previous": {
-        "totalLeads": 29,
-        "enquiries": 29,
+        "totalLeads": 28,
+        "enquiries": 28,
         "contacted": 0,
         "booked": 0,
         "attended": 0,
@@ -226,8 +226,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795495127806,
-      "to": 1798087127806,
+      "from": 1795496929649,
+      "to": 1798088929649,
       "current": {
         "totalLeads": 143,
         "enquiries": 143,
@@ -263,8 +263,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790311127806,
-      "to": 1798087127806,
+      "from": 1790312929649,
+      "to": 1798088929649,
       "current": {
         "totalLeads": 387,
         "enquiries": 387,
@@ -301,7 +301,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798087127806,
+      "to": 1798088929649,
       "current": {
         "totalLeads": 103,
         "enquiries": 103,
@@ -375,7 +375,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798087127806,
+      "to": 1798088929649,
       "current": {
         "totalLeads": 379,
         "enquiries": 379,
@@ -451,7 +451,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-24T04:38:47.806Z",
+    "checkedAt": "2026-12-24T05:08:49.649Z",
     "holds": 0,
     "heldSince": null,
     "incomplete": false
