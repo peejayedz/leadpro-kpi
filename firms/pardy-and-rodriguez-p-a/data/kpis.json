@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:08:58.159Z",
+  "generatedAt": "2026-12-25T16:30:50.390Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798174800000,
-      "to": 1798214938159,
+      "to": 1798216250390,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -414,7 +414,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798214938159,
+      "to": 1798216250390,
       "current": {
         "totalLeads": 52,
         "contacted": 0,
@@ -577,7 +577,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 48,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -622,13 +622,13 @@
             0
           ],
           [
-            "GBP - Deltona",
+            "Google Ads Assets - PMAX Only",
             6,
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            4,
+            "GBP - Deltona",
+            6,
             0
           ],
           [
@@ -670,17 +670,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            50,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            50,
             "newLeads",
             null
           ],
@@ -965,10 +965,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797610138159,
-      "to": 1798214938159,
+      "from": 1797611450390,
+      "to": 1798216250390,
       "current": {
-        "totalLeads": 75,
+        "totalLeads": 73,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1048,11 +1048,6 @@
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            3,
-            0
-          ],
-          [
             "(direct)",
             2,
             0
@@ -1081,22 +1076,27 @@
             "martindale.com / referral",
             1,
             0
+          ],
+          [
+            "Google Ads Assets - PMAX Only",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            75,
+            73,
             0
           ]
         ],
-        "attributedLeads": 75,
+        "attributedLeads": 73,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            75,
+            73,
             "newLeads",
             null
           ],
@@ -1139,7 +1139,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 48,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1184,13 +1184,13 @@
             0
           ],
           [
-            "GBP - Deltona",
+            "Google Ads Assets - PMAX Only",
             6,
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            4,
+            "GBP - Deltona",
+            6,
             0
           ],
           [
@@ -1232,17 +1232,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            50,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            50,
             "newLeads",
             null
           ],
@@ -1287,8 +1287,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795622938159,
-      "to": 1798214938159,
+      "from": 1795624250390,
+      "to": 1798216250390,
       "current": {
         "totalLeads": 123,
         "contacted": 0,
@@ -1542,8 +1542,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790438938159,
-      "to": 1798214938159,
+      "from": 1790440250390,
+      "to": 1798216250390,
       "current": {
         "totalLeads": 123,
         "contacted": 0,
@@ -1798,7 +1798,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798214938159,
+      "to": 1798216250390,
       "current": {
         "totalLeads": 123,
         "contacted": 0,
@@ -2216,7 +2216,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798214938159,
+      "to": 1798216250390,
       "current": {
         "totalLeads": 123,
         "contacted": 0,
@@ -2636,7 +2636,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-25T16:08:58.159Z",
+    "checkedAt": "2026-12-25T16:30:50.390Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
