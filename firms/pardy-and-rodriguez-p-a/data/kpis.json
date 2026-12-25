@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:38:59.017Z",
+  "generatedAt": "2026-12-25T23:09:00.500Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798174800000,
-      "to": 1798238339017,
+      "to": 1798240140500,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "pardyrodriguezlaw.com / referral",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -431,9 +436,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798238339017,
+      "to": 1798240140500,
       "current": {
-        "totalLeads": 53,
+        "totalLeads": 54,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -503,6 +508,11 @@
             0
           ],
           [
+            "(direct)",
+            2,
+            0
+          ],
+          [
             "GBP - Tampa",
             2,
             0
@@ -536,27 +546,22 @@
             "Google Ads location extensions phone for GBP - Davenport/Lakeland",
             1,
             0
-          ],
-          [
-            "(direct)",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            53,
+            54,
             0
           ]
         ],
-        "attributedLeads": 53,
+        "attributedLeads": 54,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            53,
+            54,
             "newLeads",
             null
           ],
@@ -992,10 +997,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797633539017,
-      "to": 1798238339017,
+      "from": 1797635340500,
+      "to": 1798240140500,
       "current": {
-        "totalLeads": 59,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1055,6 +1060,11 @@
             0
           ],
           [
+            "(direct)",
+            3,
+            0
+          ],
+          [
             "GBP - Poinciana",
             3,
             0
@@ -1066,11 +1076,6 @@
           ],
           [
             "GBP - Tampa",
-            2,
-            0
-          ],
-          [
-            "(direct)",
             2,
             0
           ],
@@ -1118,17 +1123,17 @@
         "byChannel": [
           [
             "Third Party",
-            59,
+            60,
             0
           ]
         ],
-        "attributedLeads": 59,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            59,
+            60,
             "newLeads",
             null
           ],
@@ -1324,10 +1329,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795646339017,
-      "to": 1798238339017,
+      "from": 1795648140500,
+      "to": 1798240140500,
       "current": {
-        "totalLeads": 124,
+        "totalLeads": 125,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1392,6 +1397,11 @@
             0
           ],
           [
+            "(direct)",
+            6,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             6,
             0
@@ -1408,11 +1418,6 @@
           ],
           [
             "GBP - Tampa",
-            5,
-            0
-          ],
-          [
-            "(direct)",
             5,
             0
           ],
@@ -1450,17 +1455,17 @@
         "byChannel": [
           [
             "Third Party",
-            124,
+            125,
             0
           ]
         ],
-        "attributedLeads": 124,
+        "attributedLeads": 125,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            124,
+            125,
             "newLeads",
             null
           ],
@@ -1584,10 +1589,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790462339017,
-      "to": 1798238339017,
+      "from": 1790464140500,
+      "to": 1798240140500,
       "current": {
-        "totalLeads": 124,
+        "totalLeads": 125,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1652,6 +1657,11 @@
             0
           ],
           [
+            "(direct)",
+            6,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             6,
             0
@@ -1668,11 +1678,6 @@
           ],
           [
             "GBP - Tampa",
-            5,
-            0
-          ],
-          [
-            "(direct)",
             5,
             0
           ],
@@ -1710,17 +1715,17 @@
         "byChannel": [
           [
             "Third Party",
-            124,
+            125,
             0
           ]
         ],
-        "attributedLeads": 124,
+        "attributedLeads": 125,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            124,
+            125,
             "newLeads",
             null
           ],
@@ -1845,9 +1850,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798238339017,
+      "to": 1798240140500,
       "current": {
-        "totalLeads": 124,
+        "totalLeads": 125,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1912,6 +1917,11 @@
             0
           ],
           [
+            "(direct)",
+            6,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             6,
             0
@@ -1928,11 +1938,6 @@
           ],
           [
             "GBP - Tampa",
-            5,
-            0
-          ],
-          [
-            "(direct)",
             5,
             0
           ],
@@ -1970,17 +1975,17 @@
         "byChannel": [
           [
             "Third Party",
-            124,
+            125,
             0
           ]
         ],
-        "attributedLeads": 124,
+        "attributedLeads": 125,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            124,
+            125,
             "newLeads",
             null
           ],
@@ -2268,9 +2273,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798238339017,
+      "to": 1798240140500,
       "current": {
-        "totalLeads": 124,
+        "totalLeads": 125,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2335,6 +2340,11 @@
             0
           ],
           [
+            "(direct)",
+            6,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             6,
             0
@@ -2351,11 +2361,6 @@
           ],
           [
             "GBP - Tampa",
-            5,
-            0
-          ],
-          [
-            "(direct)",
             5,
             0
           ],
@@ -2393,17 +2398,17 @@
         "byChannel": [
           [
             "Third Party",
-            124,
+            125,
             0
           ]
         ],
-        "attributedLeads": 124,
+        "attributedLeads": 125,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            124,
+            125,
             "newLeads",
             null
           ],
@@ -2693,7 +2698,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-25T22:38:59.017Z",
+    "checkedAt": "2026-12-25T23:09:00.500Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
