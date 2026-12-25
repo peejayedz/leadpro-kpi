@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:08:27.411Z",
+  "generatedAt": "2026-12-25T15:38:42.156Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798174800000,
-      "to": 1798211307411,
+      "to": 1798213122156,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,24 +55,24 @@
         "bySource": [
           [
             "(direct)",
-            1,
+            2,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -426,9 +426,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798211307411,
+      "to": 1798213122156,
       "current": {
-        "totalLeads": 41,
+        "totalLeads": 42,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -478,13 +478,13 @@
             0
           ],
           [
-            "Justia",
+            "(direct)",
             4,
             0
           ],
           [
-            "(direct)",
-            3,
+            "Justia",
+            4,
             0
           ],
           [
@@ -506,17 +506,17 @@
         "byChannel": [
           [
             "Third Party",
-            41,
+            42,
             0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 42,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            41,
+            42,
             "newLeads",
             null
           ],
@@ -559,7 +559,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 28,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -590,17 +590,17 @@
         "bySource": [
           [
             "Google Business Profile - Worcester",
-            15,
+            16,
             0
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            4,
+            5,
             0
           ],
           [
             "Google Ads Extension Number",
-            3,
+            4,
             0
           ],
           [
@@ -627,17 +627,17 @@
         "byChannel": [
           [
             "Third Party",
-            28,
+            31,
             0
           ]
         ],
-        "attributedLeads": 28,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            28,
+            31,
             "newLeads",
             null
           ],
@@ -892,10 +892,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797606507411,
-      "to": 1798211307411,
+      "from": 1797608322156,
+      "to": 1798213122156,
       "current": {
-        "totalLeads": 52,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -926,17 +926,17 @@
         "bySource": [
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            13,
-            0
-          ],
-          [
-            "Google Business Profile - Worcester",
             12,
             0
           ],
           [
+            "Google Business Profile - Worcester",
+            11,
+            0
+          ],
+          [
             "Google Ads Extension Number",
-            8,
+            7,
             0
           ],
           [
@@ -945,13 +945,13 @@
             0
           ],
           [
-            "Justia",
+            "(direct)",
             5,
             0
           ],
           [
-            "(direct)",
-            4,
+            "Justia",
+            5,
             0
           ],
           [
@@ -973,17 +973,17 @@
         "byChannel": [
           [
             "Third Party",
-            52,
+            50,
             0
           ]
         ],
-        "attributedLeads": 52,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            52,
+            50,
             "newLeads",
             null
           ],
@@ -1026,7 +1026,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 28,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1057,17 +1057,17 @@
         "bySource": [
           [
             "Google Business Profile - Worcester",
-            15,
+            16,
             0
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            4,
+            5,
             0
           ],
           [
             "Google Ads Extension Number",
-            3,
+            4,
             0
           ],
           [
@@ -1094,17 +1094,17 @@
         "byChannel": [
           [
             "Third Party",
-            28,
+            31,
             0
           ]
         ],
-        "attributedLeads": 28,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            28,
+            31,
             "newLeads",
             null
           ],
@@ -1149,10 +1149,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795619307411,
-      "to": 1798211307411,
+      "from": 1795621122156,
+      "to": 1798213122156,
       "current": {
-        "totalLeads": 80,
+        "totalLeads": 81,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1197,13 +1197,13 @@
             0
           ],
           [
-            "Local Services Ads -  Worcester, MA",
+            "(direct)",
             6,
             0
           ],
           [
-            "(direct)",
-            5,
+            "Local Services Ads -  Worcester, MA",
+            6,
             0
           ],
           [
@@ -1245,17 +1245,17 @@
         "byChannel": [
           [
             "Third Party",
-            80,
+            81,
             0
           ]
         ],
-        "attributedLeads": 80,
+        "attributedLeads": 81,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            80,
+            81,
             "newLeads",
             null
           ],
@@ -1379,10 +1379,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790435307411,
-      "to": 1798211307411,
+      "from": 1790437122156,
+      "to": 1798213122156,
       "current": {
-        "totalLeads": 80,
+        "totalLeads": 81,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1427,13 +1427,13 @@
             0
           ],
           [
-            "Local Services Ads -  Worcester, MA",
+            "(direct)",
             6,
             0
           ],
           [
-            "(direct)",
-            5,
+            "Local Services Ads -  Worcester, MA",
+            6,
             0
           ],
           [
@@ -1475,17 +1475,17 @@
         "byChannel": [
           [
             "Third Party",
-            80,
+            81,
             0
           ]
         ],
-        "attributedLeads": 80,
+        "attributedLeads": 81,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            80,
+            81,
             "newLeads",
             null
           ],
@@ -1610,9 +1610,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798211307411,
+      "to": 1798213122156,
       "current": {
-        "totalLeads": 80,
+        "totalLeads": 81,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1657,13 +1657,13 @@
             0
           ],
           [
-            "Local Services Ads -  Worcester, MA",
+            "(direct)",
             6,
             0
           ],
           [
-            "(direct)",
-            5,
+            "Local Services Ads -  Worcester, MA",
+            6,
             0
           ],
           [
@@ -1705,17 +1705,17 @@
         "byChannel": [
           [
             "Third Party",
-            80,
+            81,
             0
           ]
         ],
-        "attributedLeads": 80,
+        "attributedLeads": 81,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            80,
+            81,
             "newLeads",
             null
           ],
@@ -2003,9 +2003,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798211307411,
+      "to": 1798213122156,
       "current": {
-        "totalLeads": 80,
+        "totalLeads": 81,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2050,13 +2050,13 @@
             0
           ],
           [
-            "Local Services Ads -  Worcester, MA",
+            "(direct)",
             6,
             0
           ],
           [
-            "(direct)",
-            5,
+            "Local Services Ads -  Worcester, MA",
+            6,
             0
           ],
           [
@@ -2098,17 +2098,17 @@
         "byChannel": [
           [
             "Third Party",
-            80,
+            81,
             0
           ]
         ],
-        "attributedLeads": 80,
+        "attributedLeads": 81,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            80,
+            81,
             "newLeads",
             null
           ],
@@ -2410,7 +2410,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-25T15:08:27.411Z",
+    "checkedAt": "2026-12-25T15:38:42.156Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:07:33.977Z",
+  "generatedAt": "2026-12-25T15:37:33.164Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798174800000,
-      "to": 1798211253977,
+      "to": 1798213053164,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -411,7 +411,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798211253977,
+      "to": 1798213053164,
       "current": {
         "totalLeads": 24,
         "contacted": 0,
@@ -509,9 +509,9 @@
         ]
       },
       "previous": {
-        "totalLeads": 28,
-        "contacted": 6,
-        "contactRatePct": 21.4,
+        "totalLeads": 32,
+        "contacted": 9,
+        "contactRatePct": 28.1,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -519,34 +519,34 @@
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 2,
-        "qualified": 6,
+        "qualified": 9,
         "qualifiedPct": 100,
         "turnedAway": 0,
         "turnedAwayReasons": [],
-        "consultBooked": 6,
+        "consultBooked": 9,
         "bookRatePct": 100,
-        "bookedPast": 6,
-        "consultHeld": 6,
+        "bookedPast": 9,
+        "consultHeld": 9,
         "showRatePct": 100,
         "noShows": 0,
         "noShowPct": 0,
-        "agreementSent": 6,
+        "agreementSent": 9,
         "sentRatePct": 100,
-        "signed": 5,
-        "signRatePct": 83.3,
-        "leadToSignedPct": 17.9,
+        "signed": 8,
+        "signRatePct": 88.9,
+        "leadToSignedPct": 25,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            21,
+            22,
             0
           ],
           [
             "System – Internal Notification",
-            5,
-            4
+            8,
+            7
           ],
           [
             "Unknown",
@@ -557,13 +557,13 @@
         "byChannel": [
           [
             "Third Party",
-            12,
+            13,
             0
           ],
           [
             "Unknown source",
-            6,
-            5
+            9,
+            8
           ],
           [
             "Meta Ads",
@@ -586,49 +586,49 @@
             0
           ]
         ],
-        "attributedLeads": 22,
-        "stageMoved": 6,
-        "attributionPct": 78.6,
+        "attributedLeads": 23,
+        "stageMoved": 9,
+        "attributionPct": 71.9,
         "funnel": [
           [
             "New leads",
-            28,
+            32,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            6,
+            9,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            6,
+            9,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            6,
+            9,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            6,
+            9,
             "consultHeld",
             "of booked"
           ],
           [
             "Agreement sent",
-            6,
+            9,
             "agreementSent",
             "of held"
           ],
           [
             "Signed",
-            5,
+            8,
             "signed",
             "of sent"
           ]
@@ -894,12 +894,12 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797606453977,
-      "to": 1798211253977,
+      "from": 1797608253164,
+      "to": 1798213053164,
       "current": {
-        "totalLeads": 44,
-        "contacted": 7,
-        "contactRatePct": 15.9,
+        "totalLeads": 40,
+        "contacted": 4,
+        "contactRatePct": 10,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -907,46 +907,41 @@
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
-        "qualified": 7,
+        "qualified": 4,
         "qualifiedPct": 100,
         "turnedAway": 0,
         "turnedAwayReasons": [],
-        "consultBooked": 7,
+        "consultBooked": 4,
         "bookRatePct": 100,
-        "bookedPast": 7,
-        "consultHeld": 7,
+        "bookedPast": 4,
+        "consultHeld": 4,
         "showRatePct": 100,
         "noShows": 0,
         "noShowPct": 0,
-        "agreementSent": 7,
+        "agreementSent": 4,
         "sentRatePct": 100,
-        "signed": 7,
+        "signed": 4,
         "signRatePct": 100,
-        "leadToSignedPct": 15.9,
+        "leadToSignedPct": 10,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            37,
+            36,
             0
           ],
           [
             "System – Internal Notification",
-            7,
-            7
+            4,
+            4
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            32,
             0
-          ],
-          [
-            "Unknown source",
-            6,
-            6
           ],
           [
             "Meta Ads",
@@ -954,63 +949,68 @@
             0
           ],
           [
+            "Unknown source",
+            3,
+            3
+          ],
+          [
             "CRM UI",
             1,
             1
           ]
         ],
-        "attributedLeads": 38,
-        "stageMoved": 7,
-        "attributionPct": 86.4,
+        "attributedLeads": 37,
+        "stageMoved": 4,
+        "attributionPct": 92.5,
         "funnel": [
           [
             "New leads",
-            44,
+            40,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            7,
+            4,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            7,
+            4,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            7,
+            4,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            7,
+            4,
             "consultHeld",
             "of booked"
           ],
           [
             "Agreement sent",
-            7,
+            4,
             "agreementSent",
             "of held"
           ],
           [
             "Signed",
-            7,
+            4,
             "signed",
             "of sent"
           ]
         ]
       },
       "previous": {
-        "totalLeads": 41,
-        "contacted": 6,
-        "contactRatePct": 14.6,
+        "totalLeads": 45,
+        "contacted": 9,
+        "contactRatePct": 20,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -1018,34 +1018,34 @@
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 3,
-        "qualified": 6,
+        "qualified": 9,
         "qualifiedPct": 100,
         "turnedAway": 0,
         "turnedAwayReasons": [],
-        "consultBooked": 6,
+        "consultBooked": 9,
         "bookRatePct": 100,
-        "bookedPast": 6,
-        "consultHeld": 6,
+        "bookedPast": 9,
+        "consultHeld": 9,
         "showRatePct": 100,
         "noShows": 0,
         "noShowPct": 0,
-        "agreementSent": 6,
+        "agreementSent": 9,
         "sentRatePct": 100,
-        "signed": 5,
-        "signRatePct": 83.3,
-        "leadToSignedPct": 12.2,
+        "signed": 8,
+        "signRatePct": 88.9,
+        "leadToSignedPct": 17.8,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            33,
+            34,
             0
           ],
           [
             "System – Internal Notification",
-            5,
-            4
+            8,
+            7
           ],
           [
             "Unknown",
@@ -1061,7 +1061,7 @@
         "byChannel": [
           [
             "Third Party",
-            19,
+            20,
             0
           ],
           [
@@ -1071,8 +1071,8 @@
           ],
           [
             "Unknown source",
-            6,
-            5
+            9,
+            8
           ],
           [
             "Other referral",
@@ -1090,49 +1090,49 @@
             0
           ]
         ],
-        "attributedLeads": 35,
-        "stageMoved": 6,
-        "attributionPct": 85.4,
+        "attributedLeads": 36,
+        "stageMoved": 9,
+        "attributionPct": 80,
         "funnel": [
           [
             "New leads",
-            41,
+            45,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            6,
+            9,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            6,
+            9,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            6,
+            9,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            6,
+            9,
             "consultHeld",
             "of booked"
           ],
           [
             "Agreement sent",
-            6,
+            9,
             "agreementSent",
             "of held"
           ],
           [
             "Signed",
-            5,
+            8,
             "signed",
             "of sent"
           ]
@@ -1141,8 +1141,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795619253977,
-      "to": 1798211253977,
+      "from": 1795621053164,
+      "to": 1798213053164,
       "current": {
         "totalLeads": 148,
         "contacted": 16,
@@ -1543,8 +1543,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790435253977,
-      "to": 1798211253977,
+      "from": 1790437053164,
+      "to": 1798213053164,
       "current": {
         "totalLeads": 258,
         "contacted": 31,
@@ -1911,7 +1911,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798211253977,
+      "to": 1798213053164,
       "current": {
         "totalLeads": 132,
         "contacted": 16,
@@ -2660,7 +2660,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798211253977,
+      "to": 1798213053164,
       "current": {
         "totalLeads": 258,
         "contacted": 31,
@@ -3209,7 +3209,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-25T15:07:33.977Z",
+    "checkedAt": "2026-12-25T15:37:33.164Z",
     "counts": {
       "Call": 64,
       "SMS": 1,
