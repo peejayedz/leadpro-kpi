@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:35:05.190Z",
+  "generatedAt": "2026-12-25T22:09:07.401Z",
   "location": "Sralla Family Law, PLLC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798174800000,
-      "to": 1798234505190,
+      "to": 1798236547401,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +133,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "(direct)",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - San Antonio",
             1,
             0
@@ -141,17 +146,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -399,7 +404,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798234505190,
+      "to": 1798236547401,
       "current": {
         "totalLeads": 19,
         "contacted": 0,
@@ -867,8 +872,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797629705190,
-      "to": 1798234505190,
+      "from": 1797631747401,
+      "to": 1798236547401,
       "current": {
         "totalLeads": 21,
         "contacted": 0,
@@ -981,7 +986,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 46,
+        "totalLeads": 45,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1032,7 +1037,7 @@
           ],
           [
             "Google Ads Extension Number",
-            4,
+            3,
             0
           ],
           [
@@ -1049,17 +1054,17 @@
         "byChannel": [
           [
             "Third Party",
-            46,
+            45,
             0
           ]
         ],
-        "attributedLeads": 46,
+        "attributedLeads": 45,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            46,
+            45,
             "newLeads",
             null
           ],
@@ -1104,8 +1109,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795642505190,
-      "to": 1798234505190,
+      "from": 1795644547401,
+      "to": 1798236547401,
       "current": {
         "totalLeads": 131,
         "contacted": 0,
@@ -1336,8 +1341,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790458505190,
-      "to": 1798234505190,
+      "from": 1790460547401,
+      "to": 1798236547401,
       "current": {
         "totalLeads": 354,
         "contacted": 0,
@@ -1552,7 +1557,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798234505190,
+      "to": 1798236547401,
       "current": {
         "totalLeads": 117,
         "contacted": 0,
@@ -2006,7 +2011,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798234505190,
+      "to": 1798236547401,
       "current": {
         "totalLeads": 338,
         "contacted": 0,
@@ -2408,7 +2413,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-25T21:35:05.190Z",
+    "checkedAt": "2026-12-25T22:09:07.401Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
