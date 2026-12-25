@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:30:13.027Z",
+  "generatedAt": "2026-12-25T21:34:17.467Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798174800000,
-      "to": 1798216213027,
+      "to": 1798234457467,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -115,7 +115,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -145,6 +145,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Google My Business",
             1,
             0
@@ -153,17 +158,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -426,7 +431,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798216213027,
+      "to": 1798234457467,
       "current": {
         "totalLeads": 42,
         "contacted": 0,
@@ -559,7 +564,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 31,
+        "totalLeads": 36,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -590,17 +595,17 @@
         "bySource": [
           [
             "Google Business Profile - Worcester",
-            16,
+            19,
             0
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            5,
+            6,
             0
           ],
           [
             "Google Ads Extension Number",
-            4,
+            5,
             0
           ],
           [
@@ -627,17 +632,17 @@
         "byChannel": [
           [
             "Third Party",
-            31,
+            36,
             0
           ]
         ],
-        "attributedLeads": 31,
+        "attributedLeads": 36,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            31,
+            36,
             "newLeads",
             null
           ],
@@ -892,10 +897,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797611413027,
-      "to": 1798216213027,
+      "from": 1797629657467,
+      "to": 1798234457467,
       "current": {
-        "totalLeads": 50,
+        "totalLeads": 45,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -926,17 +931,17 @@
         "bySource": [
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            12,
-            0
-          ],
-          [
-            "Google Business Profile - Worcester",
             11,
             0
           ],
           [
+            "Google Business Profile - Worcester",
+            8,
+            0
+          ],
+          [
             "Google Ads Extension Number",
-            7,
+            6,
             0
           ],
           [
@@ -973,17 +978,17 @@
         "byChannel": [
           [
             "Third Party",
-            50,
+            45,
             0
           ]
         ],
-        "attributedLeads": 50,
+        "attributedLeads": 45,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            50,
+            45,
             "newLeads",
             null
           ],
@@ -1026,7 +1031,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 31,
+        "totalLeads": 36,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1057,17 +1062,17 @@
         "bySource": [
           [
             "Google Business Profile - Worcester",
-            16,
+            19,
             0
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            5,
+            6,
             0
           ],
           [
             "Google Ads Extension Number",
-            4,
+            5,
             0
           ],
           [
@@ -1094,17 +1099,17 @@
         "byChannel": [
           [
             "Third Party",
-            31,
+            36,
             0
           ]
         ],
-        "attributedLeads": 31,
+        "attributedLeads": 36,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            31,
+            36,
             "newLeads",
             null
           ],
@@ -1149,8 +1154,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795624213027,
-      "to": 1798216213027,
+      "from": 1795642457467,
+      "to": 1798234457467,
       "current": {
         "totalLeads": 81,
         "contacted": 0,
@@ -1379,8 +1384,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790440213027,
-      "to": 1798216213027,
+      "from": 1790458457467,
+      "to": 1798234457467,
       "current": {
         "totalLeads": 81,
         "contacted": 0,
@@ -1610,7 +1615,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798216213027,
+      "to": 1798234457467,
       "current": {
         "totalLeads": 81,
         "contacted": 0,
@@ -2003,7 +2008,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798216213027,
+      "to": 1798234457467,
       "current": {
         "totalLeads": 81,
         "contacted": 0,
@@ -2410,7 +2415,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-25T16:30:13.027Z",
+    "checkedAt": "2026-12-25T21:34:17.467Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
