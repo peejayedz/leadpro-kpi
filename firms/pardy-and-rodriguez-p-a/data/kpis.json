@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:09:08.019Z",
+  "generatedAt": "2026-12-26T15:15:56.090Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798261200000,
-      "to": 1798297748019,
+      "to": 1798298156090,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Davenport",
+            1,
+            0
+          ],
+          [
             "GBP - Orlando",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -394,9 +399,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798297748019,
+      "to": 1798298156090,
       "current": {
-        "totalLeads": 55,
+        "totalLeads": 56,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -437,7 +442,7 @@
           ],
           [
             "GBP - Davenport",
-            5,
+            6,
             0
           ],
           [
@@ -509,17 +514,17 @@
         "byChannel": [
           [
             "Third Party",
-            55,
+            56,
             0
           ]
         ],
-        "attributedLeads": 55,
+        "attributedLeads": 56,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            55,
+            56,
             "newLeads",
             null
           ],
@@ -955,10 +960,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797692948019,
-      "to": 1798297748019,
+      "from": 1797693356090,
+      "to": 1798298156090,
       "current": {
-        "totalLeads": 60,
+        "totalLeads": 61,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -998,13 +1003,13 @@
             0
           ],
           [
-            "Website Pool - New English",
+            "GBP - Davenport",
             6,
             0
           ],
           [
-            "GBP - Davenport",
-            5,
+            "Website Pool - New English",
+            6,
             0
           ],
           [
@@ -1081,17 +1086,17 @@
         "byChannel": [
           [
             "Third Party",
-            60,
+            61,
             0
           ]
         ],
-        "attributedLeads": 60,
+        "attributedLeads": 61,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            60,
+            61,
             "newLeads",
             null
           ],
@@ -1287,10 +1292,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795705748019,
-      "to": 1798297748019,
+      "from": 1795706156090,
+      "to": 1798298156090,
       "current": {
-        "totalLeads": 126,
+        "totalLeads": 127,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1341,7 +1346,7 @@
           ],
           [
             "GBP - Davenport",
-            9,
+            10,
             0
           ],
           [
@@ -1413,17 +1418,17 @@
         "byChannel": [
           [
             "Third Party",
-            126,
+            127,
             0
           ]
         ],
-        "attributedLeads": 126,
+        "attributedLeads": 127,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            126,
+            127,
             "newLeads",
             null
           ],
@@ -1547,10 +1552,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790521748019,
-      "to": 1798297748019,
+      "from": 1790522156090,
+      "to": 1798298156090,
       "current": {
-        "totalLeads": 126,
+        "totalLeads": 127,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1601,7 +1606,7 @@
           ],
           [
             "GBP - Davenport",
-            9,
+            10,
             0
           ],
           [
@@ -1673,17 +1678,17 @@
         "byChannel": [
           [
             "Third Party",
-            126,
+            127,
             0
           ]
         ],
-        "attributedLeads": 126,
+        "attributedLeads": 127,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            126,
+            127,
             "newLeads",
             null
           ],
@@ -1808,9 +1813,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798297748019,
+      "to": 1798298156090,
       "current": {
-        "totalLeads": 126,
+        "totalLeads": 127,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1861,7 +1866,7 @@
           ],
           [
             "GBP - Davenport",
-            9,
+            10,
             0
           ],
           [
@@ -1933,17 +1938,17 @@
         "byChannel": [
           [
             "Third Party",
-            126,
+            127,
             0
           ]
         ],
-        "attributedLeads": 126,
+        "attributedLeads": 127,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            126,
+            127,
             "newLeads",
             null
           ],
@@ -2231,9 +2236,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798297748019,
+      "to": 1798298156090,
       "current": {
-        "totalLeads": 126,
+        "totalLeads": 127,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2284,7 +2289,7 @@
           ],
           [
             "GBP - Davenport",
-            9,
+            10,
             0
           ],
           [
@@ -2356,17 +2361,17 @@
         "byChannel": [
           [
             "Third Party",
-            126,
+            127,
             0
           ]
         ],
-        "attributedLeads": 126,
+        "attributedLeads": 127,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            126,
+            127,
             "newLeads",
             null
           ],
@@ -2656,7 +2661,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-26T15:09:08.019Z",
+    "checkedAt": "2026-12-26T15:15:56.090Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
