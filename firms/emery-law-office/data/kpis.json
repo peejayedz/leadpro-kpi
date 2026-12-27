@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:51:23.143Z",
+  "generatedAt": "2026-12-27T03:07:39.848Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798261200000,
-      "to": 1798339883143,
+      "to": 1798340859848,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -360,7 +360,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798339883143,
+      "to": 1798340859848,
       "current": {
         "totalLeads": 11,
         "contacted": 0,
@@ -793,8 +793,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797735083143,
-      "to": 1798339883143,
+      "from": 1797736059848,
+      "to": 1798340859848,
       "current": {
         "totalLeads": 11,
         "contacted": 0,
@@ -1010,10 +1010,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795747883143,
-      "to": 1798339883143,
+      "from": 1795748859848,
+      "to": 1798340859848,
       "current": {
-        "totalLeads": 61,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1064,24 +1064,24 @@
           ],
           [
             "Unknown",
-            5,
+            4,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            61,
+            60,
             0
           ]
         ],
-        "attributedLeads": 61,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            61,
+            60,
             "newLeads",
             null
           ],
@@ -1124,7 +1124,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 16,
+        "totalLeads": 17,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1165,7 +1165,7 @@
           ],
           [
             "Unknown",
-            1,
+            2,
             0
           ],
           [
@@ -1177,17 +1177,17 @@
         "byChannel": [
           [
             "Third Party",
-            16,
+            17,
             0
           ]
         ],
-        "attributedLeads": 16,
+        "attributedLeads": 17,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            16,
+            17,
             "newLeads",
             null
           ],
@@ -1232,8 +1232,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790563883143,
-      "to": 1798339883143,
+      "from": 1790564859848,
+      "to": 1798340859848,
       "current": {
         "totalLeads": 77,
         "contacted": 0,
@@ -1428,7 +1428,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798339883143,
+      "to": 1798340859848,
       "current": {
         "totalLeads": 55,
         "contacted": 0,
@@ -1541,7 +1541,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 16,
+        "totalLeads": 17,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1582,7 +1582,7 @@
           ],
           [
             "Unknown",
-            1,
+            2,
             0
           ],
           [
@@ -1594,17 +1594,17 @@
         "byChannel": [
           [
             "Third Party",
-            16,
+            17,
             0
           ]
         ],
-        "attributedLeads": 16,
+        "attributedLeads": 17,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            16,
+            17,
             "newLeads",
             null
           ],
@@ -1840,7 +1840,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798339883143,
+      "to": 1798340859848,
       "current": {
         "totalLeads": 77,
         "contacted": 0,
@@ -2200,7 +2200,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-27T02:51:23.143Z",
+    "checkedAt": "2026-12-27T03:07:39.848Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
