@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:39:11.904Z",
+  "generatedAt": "2026-12-27T14:09:16.161Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798347600000,
-      "to": 1798378751904,
+      "to": 1798380556161,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -416,7 +416,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1797829200000,
-      "to": 1798378751904,
+      "to": 1798380556161,
       "current": {
         "totalLeads": 62,
         "contacted": 0,
@@ -584,7 +584,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 68,
+        "totalLeads": 69,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -674,6 +674,11 @@
             0
           ],
           [
+            "martindale.com / referral",
+            1,
+            0
+          ],
+          [
             "GBP - Bradenton",
             1,
             0
@@ -682,17 +687,17 @@
         "byChannel": [
           [
             "Third Party",
-            68,
+            69,
             0
           ]
         ],
-        "attributedLeads": 68,
+        "attributedLeads": 69,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            68,
+            69,
             "newLeads",
             null
           ],
@@ -977,10 +982,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797773951904,
-      "to": 1798378751904,
+      "from": 1797775756161,
+      "to": 1798380556161,
       "current": {
-        "totalLeads": 65,
+        "totalLeads": 64,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1088,27 +1093,22 @@
             "Google Ads location extensions phone for GBP - Davenport/Lakeland",
             1,
             0
-          ],
-          [
-            "martindale.com / referral",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            65,
+            64,
             0
           ]
         ],
-        "attributedLeads": 65,
+        "attributedLeads": 64,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            65,
+            64,
             "newLeads",
             null
           ],
@@ -1151,7 +1151,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 68,
+        "totalLeads": 69,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1241,6 +1241,11 @@
             0
           ],
           [
+            "martindale.com / referral",
+            1,
+            0
+          ],
+          [
             "GBP - Bradenton",
             1,
             0
@@ -1249,17 +1254,17 @@
         "byChannel": [
           [
             "Third Party",
-            68,
+            69,
             0
           ]
         ],
-        "attributedLeads": 68,
+        "attributedLeads": 69,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            68,
+            69,
             "newLeads",
             null
           ],
@@ -1304,8 +1309,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795786751904,
-      "to": 1798378751904,
+      "from": 1795788556161,
+      "to": 1798380556161,
       "current": {
         "totalLeads": 133,
         "contacted": 0,
@@ -1564,8 +1569,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790602751904,
-      "to": 1798378751904,
+      "from": 1790604556161,
+      "to": 1798380556161,
       "current": {
         "totalLeads": 133,
         "contacted": 0,
@@ -1825,7 +1830,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798378751904,
+      "to": 1798380556161,
       "current": {
         "totalLeads": 133,
         "contacted": 0,
@@ -2248,7 +2253,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798378751904,
+      "to": 1798380556161,
       "current": {
         "totalLeads": 133,
         "contacted": 0,
@@ -2673,7 +2678,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-27T13:39:11.904Z",
+    "checkedAt": "2026-12-27T14:09:16.161Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
