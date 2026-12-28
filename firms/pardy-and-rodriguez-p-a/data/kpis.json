@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:09:29.945Z",
+  "generatedAt": "2026-12-28T21:39:23.782Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798434000000,
-      "to": 1798492169945,
+      "to": 1798493963782,
       "current": {
         "totalLeads": 15,
         "contacted": 0,
@@ -451,7 +451,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798492169945,
+      "to": 1798493963782,
       "current": {
         "totalLeads": 15,
         "contacted": 0,
@@ -574,7 +574,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 20,
+        "totalLeads": 24,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -605,12 +605,22 @@
         "bySource": [
           [
             "GBP - Orlando",
-            4,
+            5,
             0
           ],
           [
             "GBP - Bradenton",
             3,
+            0
+          ],
+          [
+            "GBP - Kissimmee",
+            2,
+            0
+          ],
+          [
+            "GBP - Tampa",
+            2,
             0
           ],
           [
@@ -629,7 +639,7 @@
             0
           ],
           [
-            "GBP - Tampa",
+            "Website Pool - New English",
             1,
             0
           ],
@@ -640,11 +650,6 @@
           ],
           [
             "GBP - Lakeland",
-            1,
-            0
-          ],
-          [
-            "GBP - Kissimmee",
             1,
             0
           ],
@@ -667,17 +672,17 @@
         "byChannel": [
           [
             "Third Party",
-            20,
+            24,
             0
           ]
         ],
-        "attributedLeads": 20,
+        "attributedLeads": 24,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            20,
+            24,
             "newLeads",
             null
           ],
@@ -1044,10 +1049,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797887369945,
-      "to": 1798492169945,
+      "from": 1797889163782,
+      "to": 1798493963782,
       "current": {
-        "totalLeads": 58,
+        "totalLeads": 54,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1078,7 +1083,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            15,
+            14,
             0
           ],
           [
@@ -1093,12 +1098,12 @@
           ],
           [
             "GBP - Kissimmee",
-            6,
+            5,
             0
           ],
           [
             "Website Pool - New English",
-            6,
+            5,
             0
           ],
           [
@@ -1135,27 +1140,22 @@
             "Google Ads Assets - Toll Free 866",
             1,
             0
-          ],
-          [
-            "GBP - Tampa",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            58,
+            54,
             0
           ]
         ],
-        "attributedLeads": 58,
+        "attributedLeads": 54,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            58,
+            54,
             "newLeads",
             null
           ],
@@ -1198,7 +1198,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 91,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1229,17 +1229,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            12,
+            13,
             0
           ],
           [
             "Website Pool - New English",
-            12,
+            13,
             0
           ],
           [
             "GBP - Kissimmee",
-            11,
+            12,
             0
           ],
           [
@@ -1268,6 +1268,11 @@
             0
           ],
           [
+            "GBP - Tampa",
+            5,
+            0
+          ],
+          [
             "Google Ads Assets - Toll Free 866",
             5,
             0
@@ -1275,11 +1280,6 @@
           [
             "(direct)",
             5,
-            0
-          ],
-          [
-            "GBP - Tampa",
-            4,
             0
           ],
           [
@@ -1311,17 +1311,17 @@
         "byChannel": [
           [
             "Third Party",
-            91,
+            95,
             0
           ]
         ],
-        "attributedLeads": 91,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            91,
+            95,
             "newLeads",
             null
           ],
@@ -1366,8 +1366,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795900169945,
-      "to": 1798492169945,
+      "from": 1795901963782,
+      "to": 1798493963782,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -1621,8 +1621,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790716169945,
-      "to": 1798492169945,
+      "from": 1790717963782,
+      "to": 1798493963782,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -1877,7 +1877,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798492169945,
+      "to": 1798493963782,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -2295,7 +2295,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798492169945,
+      "to": 1798493963782,
       "current": {
         "totalLeads": 149,
         "contacted": 0,
@@ -2715,7 +2715,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T21:09:29.945Z",
+    "checkedAt": "2026-12-28T21:39:23.782Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
