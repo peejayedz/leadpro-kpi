@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:39:28.520Z",
+  "generatedAt": "2026-12-28T20:47:52.680Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798434000000,
-      "to": 1798490368520,
+      "to": 1798490872680,
       "current": {
         "totalLeads": 13,
         "contacted": 0,
@@ -451,7 +451,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798490368520,
+      "to": 1798490872680,
       "current": {
         "totalLeads": 13,
         "contacted": 0,
@@ -574,7 +574,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 13,
+        "totalLeads": 19,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -605,11 +605,16 @@
         "bySource": [
           [
             "GBP - Orlando",
+            4,
+            0
+          ],
+          [
+            "GBP - Bradenton",
             3,
             0
           ],
           [
-            "GBP - Kissimmee",
+            "GBP - Davenport",
             2,
             0
           ],
@@ -619,12 +624,27 @@
             0
           ],
           [
-            "GBP - Bradenton",
-            2,
+            "GBP - Tampa",
+            1,
+            0
+          ],
+          [
+            "GBP - Deltona",
+            1,
+            0
+          ],
+          [
+            "GBP - Lakeland",
+            1,
             0
           ],
           [
             "GBP - Poinciana",
+            1,
+            0
+          ],
+          [
+            "GBP - Kissimmee",
             1,
             0
           ],
@@ -647,17 +667,17 @@
         "byChannel": [
           [
             "Third Party",
-            13,
+            19,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 19,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            19,
             "newLeads",
             null
           ],
@@ -746,12 +766,12 @@
           ],
           [
             "GBP - Davenport",
-            8,
+            9,
             0
           ],
           [
             "GBP - Kissimmee",
-            6,
+            5,
             0
           ],
           [
@@ -1024,10 +1044,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797885568520,
-      "to": 1798490368520,
+      "from": 1797886072680,
+      "to": 1798490872680,
       "current": {
-        "totalLeads": 63,
+        "totalLeads": 57,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1058,17 +1078,17 @@
         "bySource": [
           [
             "GBP - Orlando",
-            14,
+            13,
             0
           ],
           [
             "GBP - Deltona",
-            12,
+            11,
             0
           ],
           [
             "GBP - Davenport",
-            9,
+            8,
             0
           ],
           [
@@ -1082,18 +1102,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
-            3,
-            0
-          ],
-          [
             "GBP - Poinciana",
             3,
             0
           ],
           [
-            "GBP - Bradenton",
-            3,
+            "GBP - Lakeland",
+            2,
             0
           ],
           [
@@ -1102,7 +1117,7 @@
             0
           ],
           [
-            "GBP - Tampa",
+            "GBP - Bradenton",
             2,
             0
           ],
@@ -1120,22 +1135,27 @@
             "Google Ads Assets - Toll Free 866",
             1,
             0
+          ],
+          [
+            "GBP - Tampa",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            63,
+            57,
             0
           ]
         ],
-        "attributedLeads": 63,
+        "attributedLeads": 57,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            63,
+            57,
             "newLeads",
             null
           ],
@@ -1178,7 +1198,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 84,
+        "totalLeads": 90,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1208,7 +1228,7 @@
         "costPerSigned": null,
         "bySource": [
           [
-            "GBP - Kissimmee",
+            "GBP - Orlando",
             12,
             0
           ],
@@ -1218,8 +1238,13 @@
             0
           ],
           [
-            "GBP - Orlando",
+            "GBP - Kissimmee",
             11,
+            0
+          ],
+          [
+            "GBP - Deltona",
+            7,
             0
           ],
           [
@@ -1228,12 +1253,17 @@
             0
           ],
           [
-            "GBP - Poinciana",
+            "GBP - Davenport",
             6,
             0
           ],
           [
-            "GBP - Deltona",
+            "GBP - Lakeland",
+            6,
+            0
+          ],
+          [
+            "GBP - Poinciana",
             6,
             0
           ],
@@ -1248,23 +1278,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
-            5,
-            0
-          ],
-          [
-            "GBP - Davenport",
+            "GBP - Tampa",
             4,
             0
           ],
           [
             "GBP - Bradenton",
-            3,
-            0
-          ],
-          [
-            "GBP - Tampa",
-            3,
+            4,
             0
           ],
           [
@@ -1291,17 +1311,17 @@
         "byChannel": [
           [
             "Third Party",
-            84,
+            90,
             0
           ]
         ],
-        "attributedLeads": 84,
+        "attributedLeads": 90,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            84,
+            90,
             "newLeads",
             null
           ],
@@ -1346,8 +1366,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795898368520,
-      "to": 1798490368520,
+      "from": 1795898872680,
+      "to": 1798490872680,
       "current": {
         "totalLeads": 147,
         "contacted": 0,
@@ -1389,18 +1409,18 @@
             0
           ],
           [
-            "GBP - Kissimmee",
-            18,
-            0
-          ],
-          [
             "Website Pool - New English",
             18,
             0
           ],
           [
+            "GBP - Kissimmee",
+            17,
+            0
+          ],
+          [
             "GBP - Davenport",
-            13,
+            14,
             0
           ],
           [
@@ -1601,8 +1621,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790714368520,
-      "to": 1798490368520,
+      "from": 1790714872680,
+      "to": 1798490872680,
       "current": {
         "totalLeads": 147,
         "contacted": 0,
@@ -1644,18 +1664,18 @@
             0
           ],
           [
-            "GBP - Kissimmee",
-            18,
-            0
-          ],
-          [
             "Website Pool - New English",
             18,
             0
           ],
           [
+            "GBP - Kissimmee",
+            17,
+            0
+          ],
+          [
             "GBP - Davenport",
-            13,
+            14,
             0
           ],
           [
@@ -1857,7 +1877,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798490368520,
+      "to": 1798490872680,
       "current": {
         "totalLeads": 147,
         "contacted": 0,
@@ -1899,18 +1919,18 @@
             0
           ],
           [
-            "GBP - Kissimmee",
-            18,
-            0
-          ],
-          [
             "Website Pool - New English",
             18,
             0
           ],
           [
+            "GBP - Kissimmee",
+            17,
+            0
+          ],
+          [
             "GBP - Davenport",
-            13,
+            14,
             0
           ],
           [
@@ -2275,7 +2295,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798490368520,
+      "to": 1798490872680,
       "current": {
         "totalLeads": 147,
         "contacted": 0,
@@ -2317,18 +2337,18 @@
             0
           ],
           [
-            "GBP - Kissimmee",
-            18,
-            0
-          ],
-          [
             "Website Pool - New English",
             18,
             0
           ],
           [
+            "GBP - Kissimmee",
+            17,
+            0
+          ],
+          [
             "GBP - Davenport",
-            13,
+            14,
             0
           ],
           [
@@ -2695,7 +2715,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T20:39:28.520Z",
+    "checkedAt": "2026-12-28T20:47:52.680Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
