@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:37:49.928Z",
+  "generatedAt": "2026-12-28T19:07:44.077Z",
   "location": "Hedayati Law Group, P.C",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798434000000,
-      "to": 1798483069928,
+      "to": 1798484864077,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -426,7 +426,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798483069928,
+      "to": 1798484864077,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -524,7 +524,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 5,
+        "totalLeads": 8,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -555,7 +555,17 @@
         "bySource": [
           [
             "facebook / cpc",
+            3,
+            0
+          ],
+          [
+            "Google Ads Call Extension",
             2,
+            0
+          ],
+          [
+            "Google Local Services Ads",
+            1,
             0
           ],
           [
@@ -567,27 +577,22 @@
             "HOOK - Facebook Ads DK for Men",
             1,
             0
-          ],
-          [
-            "Google Ads Call Extension",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            5,
+            8,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 8,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            8,
             "newLeads",
             null
           ],
@@ -924,10 +929,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797878269928,
-      "to": 1798483069928,
+      "from": 1797880064077,
+      "to": 1798484864077,
       "current": {
-        "totalLeads": 44,
+        "totalLeads": 41,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -958,17 +963,12 @@
         "bySource": [
           [
             "facebook / cpc",
-            18,
+            17,
             0
           ],
           [
             "Website Number Pool",
             7,
-            0
-          ],
-          [
-            "Google Ads Call Extension",
-            3,
             0
           ],
           [
@@ -982,8 +982,8 @@
             0
           ],
           [
-            "Google Local Services Ads",
-            3,
+            "Google Ads Call Extension",
+            2,
             0
           ],
           [
@@ -993,6 +993,11 @@
           ],
           [
             "HOOK - Google Ads PPC Call Ext",
+            2,
+            0
+          ],
+          [
+            "Google Local Services Ads",
             2,
             0
           ],
@@ -1015,17 +1020,17 @@
         "byChannel": [
           [
             "Third Party",
-            44,
+            41,
             0
           ]
         ],
-        "attributedLeads": 44,
+        "attributedLeads": 41,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            44,
+            41,
             "newLeads",
             null
           ],
@@ -1068,7 +1073,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 51,
+        "totalLeads": 54,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1104,17 +1109,17 @@
           ],
           [
             "facebook / cpc",
-            9,
+            10,
             0
           ],
           [
             "Google Local Services Ads",
-            5,
+            6,
             0
           ],
           [
             "Google Ads Call Extension",
-            3,
+            4,
             0
           ],
           [
@@ -1161,17 +1166,17 @@
         "byChannel": [
           [
             "Third Party",
-            51,
+            54,
             0
           ]
         ],
-        "attributedLeads": 51,
+        "attributedLeads": 54,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            51,
+            54,
             "newLeads",
             null
           ],
@@ -1216,8 +1221,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795891069928,
-      "to": 1798483069928,
+      "from": 1795892864077,
+      "to": 1798484864077,
       "current": {
         "totalLeads": 96,
         "contacted": 0,
@@ -1456,8 +1461,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790707069928,
-      "to": 1798483069928,
+      "from": 1790708864077,
+      "to": 1798484864077,
       "current": {
         "totalLeads": 96,
         "contacted": 0,
@@ -1697,7 +1702,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798483069928,
+      "to": 1798484864077,
       "current": {
         "totalLeads": 96,
         "contacted": 0,
@@ -2100,7 +2105,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798483069928,
+      "to": 1798484864077,
       "current": {
         "totalLeads": 96,
         "contacted": 0,
@@ -2505,7 +2510,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T18:37:49.928Z",
+    "checkedAt": "2026-12-28T19:07:44.077Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
