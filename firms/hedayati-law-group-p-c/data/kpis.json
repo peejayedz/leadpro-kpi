@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:37:34.729Z",
+  "generatedAt": "2026-12-28T22:07:36.875Z",
   "location": "Hedayati Law Group, P.C",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798434000000,
-      "to": 1798493854729,
+      "to": 1798495656875,
       "current": {
         "totalLeads": 4,
         "contacted": 0,
@@ -436,7 +436,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798493854729,
+      "to": 1798495656875,
       "current": {
         "totalLeads": 4,
         "contacted": 0,
@@ -539,7 +539,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 10,
+        "totalLeads": 11,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -579,13 +579,13 @@
             0
           ],
           [
-            "Google Ads Call Extension",
+            "Google Local Services Ads",
             2,
             0
           ],
           [
-            "Google Local Services Ads",
-            1,
+            "Google Ads Call Extension",
+            2,
             0
           ],
           [
@@ -597,17 +597,17 @@
         "byChannel": [
           [
             "Third Party",
-            10,
+            11,
             0
           ]
         ],
-        "attributedLeads": 10,
+        "attributedLeads": 11,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            10,
+            11,
             "newLeads",
             null
           ],
@@ -944,10 +944,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797889054729,
-      "to": 1798493854729,
+      "from": 1797890856875,
+      "to": 1798495656875,
       "current": {
-        "totalLeads": 41,
+        "totalLeads": 40,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1012,11 +1012,6 @@
             0
           ],
           [
-            "Google Local Services Ads",
-            2,
-            0
-          ],
-          [
             "Hook Social Media",
             1,
             0
@@ -1030,22 +1025,27 @@
             "HOOK - Facebook Ads DK for Men",
             1,
             0
+          ],
+          [
+            "Google Local Services Ads",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            41,
+            40,
             0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 40,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            41,
+            40,
             "newLeads",
             null
           ],
@@ -1088,7 +1088,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 54,
+        "totalLeads": 53,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1119,7 +1119,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            17,
+            15,
             0
           ],
           [
@@ -1129,7 +1129,7 @@
           ],
           [
             "Google Local Services Ads",
-            6,
+            7,
             0
           ],
           [
@@ -1181,17 +1181,17 @@
         "byChannel": [
           [
             "Third Party",
-            54,
+            53,
             0
           ]
         ],
-        "attributedLeads": 54,
+        "attributedLeads": 53,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            54,
+            53,
             "newLeads",
             null
           ],
@@ -1236,8 +1236,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795901854729,
-      "to": 1798493854729,
+      "from": 1795903656875,
+      "to": 1798495656875,
       "current": {
         "totalLeads": 98,
         "contacted": 0,
@@ -1476,8 +1476,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790717854729,
-      "to": 1798493854729,
+      "from": 1790719656875,
+      "to": 1798495656875,
       "current": {
         "totalLeads": 98,
         "contacted": 0,
@@ -1717,7 +1717,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798493854729,
+      "to": 1798495656875,
       "current": {
         "totalLeads": 98,
         "contacted": 0,
@@ -2120,7 +2120,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798493854729,
+      "to": 1798495656875,
       "current": {
         "totalLeads": 98,
         "contacted": 0,
@@ -2525,7 +2525,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T21:37:34.729Z",
+    "checkedAt": "2026-12-28T22:07:36.875Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
