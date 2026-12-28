@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:08:27.646Z",
+  "generatedAt": "2026-12-28T14:38:20.318Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798434000000,
-      "to": 1798466907646,
+      "to": 1798468700318,
       "current": {
         "totalLeads": 6,
         "contacted": 0,
@@ -397,7 +397,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798466907646,
+      "to": 1798468700318,
       "current": {
         "totalLeads": 6,
         "contacted": 0,
@@ -510,7 +510,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -541,7 +541,12 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            2,
+            3,
+            0
+          ],
+          [
+            "Website Pool - 561",
+            1,
             0
           ],
           [
@@ -553,17 +558,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            5,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            5,
             "newLeads",
             null
           ],
@@ -825,10 +830,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797862107646,
-      "to": 1798466907646,
+      "from": 1797863900318,
+      "to": 1798468700318,
       "current": {
-        "totalLeads": 44,
+        "totalLeads": 42,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -859,12 +864,12 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            24,
+            23,
             0
           ],
           [
             "Website Pool - 561",
-            10,
+            9,
             0
           ],
           [
@@ -886,17 +891,17 @@
         "byChannel": [
           [
             "Third Party",
-            44,
+            42,
             0
           ]
         ],
-        "attributedLeads": 44,
+        "attributedLeads": 42,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            44,
+            42,
             "newLeads",
             null
           ],
@@ -939,7 +944,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 90,
+        "totalLeads": 91,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -980,7 +985,7 @@
           ],
           [
             "Website Pool - 561",
-            10,
+            11,
             0
           ],
           [
@@ -992,17 +997,17 @@
         "byChannel": [
           [
             "Third Party",
-            90,
+            91,
             0
           ]
         ],
-        "attributedLeads": 90,
+        "attributedLeads": 91,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            90,
+            91,
             "newLeads",
             null
           ],
@@ -1047,8 +1052,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795874907646,
-      "to": 1798466907646,
+      "from": 1795876700318,
+      "to": 1798468700318,
       "current": {
         "totalLeads": 176,
         "contacted": 0,
@@ -1247,8 +1252,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790690907646,
-      "to": 1798466907646,
+      "from": 1790692700318,
+      "to": 1798468700318,
       "current": {
         "totalLeads": 176,
         "contacted": 0,
@@ -1448,7 +1453,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798466907646,
+      "to": 1798468700318,
       "current": {
         "totalLeads": 176,
         "contacted": 0,
@@ -1811,7 +1816,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798466907646,
+      "to": 1798468700318,
       "current": {
         "totalLeads": 176,
         "contacted": 0,
@@ -2188,7 +2193,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T14:08:27.646Z",
+    "checkedAt": "2026-12-28T14:38:20.318Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
