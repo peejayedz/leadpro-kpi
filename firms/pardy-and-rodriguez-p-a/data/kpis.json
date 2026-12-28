@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:09:22.095Z",
+  "generatedAt": "2026-12-28T12:39:16.256Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798434000000,
-      "to": 1798459762095,
+      "to": 1798461556256,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -404,7 +404,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798459762095,
+      "to": 1798461556256,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -485,13 +485,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -510,18 +510,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "(direct)",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -893,10 +905,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797854962095,
-      "to": 1798459762095,
+      "from": 1797856756256,
+      "to": 1798461556256,
       "current": {
-        "totalLeads": 63,
+        "totalLeads": 62,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -966,13 +978,13 @@
             0
           ],
           [
-            "(direct)",
+            "GBP - Tampa",
             2,
             0
           ],
           [
-            "GBP - Tampa",
-            2,
+            "(direct)",
+            1,
             0
           ],
           [
@@ -1009,17 +1021,17 @@
         "byChannel": [
           [
             "Third Party",
-            63,
+            62,
             0
           ]
         ],
-        "attributedLeads": 63,
+        "attributedLeads": 62,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            63,
+            62,
             "newLeads",
             null
           ],
@@ -1062,7 +1074,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 71,
+        "totalLeads": 72,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1117,6 +1129,11 @@
             0
           ],
           [
+            "(direct)",
+            5,
+            0
+          ],
+          [
             "GBP - Poinciana",
             5,
             0
@@ -1124,11 +1141,6 @@
           [
             "GBP - Lakeland",
             5,
-            0
-          ],
-          [
-            "(direct)",
-            4,
             0
           ],
           [
@@ -1165,17 +1177,17 @@
         "byChannel": [
           [
             "Third Party",
-            71,
+            72,
             0
           ]
         ],
-        "attributedLeads": 71,
+        "attributedLeads": 72,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            71,
+            72,
             "newLeads",
             null
           ],
@@ -1220,8 +1232,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795867762095,
-      "to": 1798459762095,
+      "from": 1795869556256,
+      "to": 1798461556256,
       "current": {
         "totalLeads": 134,
         "contacted": 0,
@@ -1480,8 +1492,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790683762095,
-      "to": 1798459762095,
+      "from": 1790685556256,
+      "to": 1798461556256,
       "current": {
         "totalLeads": 134,
         "contacted": 0,
@@ -1741,7 +1753,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798459762095,
+      "to": 1798461556256,
       "current": {
         "totalLeads": 134,
         "contacted": 0,
@@ -2164,7 +2176,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798459762095,
+      "to": 1798461556256,
       "current": {
         "totalLeads": 134,
         "contacted": 0,
@@ -2589,7 +2601,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T12:09:22.095Z",
+    "checkedAt": "2026-12-28T12:39:16.256Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
