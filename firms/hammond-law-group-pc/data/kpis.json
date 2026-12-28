@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:08:52.321Z",
+  "generatedAt": "2026-12-28T16:39:01.040Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798441200000,
-      "to": 1798474132321,
+      "to": 1798475941040,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,6 +55,11 @@
         "bySource": [
           [
             "VA Only",
+            3,
+            0
+          ],
+          [
+            "Website Pool - Denver, CO",
             1,
             0
           ]
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            4,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            4,
             "newLeads",
             null
           ],
@@ -389,9 +394,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798474132321,
+      "to": 1798475941040,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -422,6 +427,11 @@
         "bySource": [
           [
             "VA Only",
+            3,
+            0
+          ],
+          [
+            "Website Pool - Denver, CO",
             1,
             0
           ]
@@ -429,17 +439,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            4,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            4,
             "newLeads",
             null
           ],
@@ -482,7 +492,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -512,6 +522,16 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "VA Only",
+            2,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
+            1,
+            0
+          ],
+          [
             "LFMP Newsletter",
             1,
             0
@@ -530,17 +550,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            6,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            6,
             "newLeads",
             null
           ],
@@ -912,8 +932,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797869332321,
-      "to": 1798474132321,
+      "from": 1797871141040,
+      "to": 1798475941040,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -951,7 +971,7 @@
           ],
           [
             "Website - Colorado Springs",
-            9,
+            8,
             0
           ],
           [
@@ -971,7 +991,7 @@
           ],
           [
             "Website Pool - Denver, CO",
-            3,
+            4,
             0
           ],
           [
@@ -1076,7 +1096,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 87,
+        "totalLeads": 90,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1107,17 +1127,17 @@
         "bySource": [
           [
             "VA Only",
-            26,
+            28,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
+            12,
             0
           ],
           [
             "GMB Colorado Springs",
             12,
-            0
-          ],
-          [
-            "Website - Colorado Springs",
-            11,
             0
           ],
           [
@@ -1184,17 +1204,17 @@
         "byChannel": [
           [
             "Third Party",
-            87,
+            90,
             0
           ]
         ],
-        "attributedLeads": 87,
+        "attributedLeads": 90,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            87,
+            90,
             "newLeads",
             null
           ],
@@ -1239,10 +1259,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795882132321,
-      "to": 1798474132321,
+      "from": 1795883941040,
+      "to": 1798475941040,
       "current": {
-        "totalLeads": 158,
+        "totalLeads": 161,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1273,7 +1293,7 @@
         "bySource": [
           [
             "VA Only",
-            49,
+            51,
             0
           ],
           [
@@ -1302,13 +1322,13 @@
             0
           ],
           [
-            "Google My Business - Denver",
+            "Website Pool - Denver, CO",
             7,
             0
           ],
           [
-            "Website Pool - Denver, CO",
-            6,
+            "Google My Business - Denver",
+            7,
             0
           ],
           [
@@ -1365,17 +1385,17 @@
         "byChannel": [
           [
             "Third Party",
-            158,
+            161,
             0
           ]
         ],
-        "attributedLeads": 158,
+        "attributedLeads": 161,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            158,
+            161,
             "newLeads",
             null
           ],
@@ -1516,10 +1536,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790698132321,
-      "to": 1798474132321,
+      "from": 1790699941040,
+      "to": 1798475941040,
       "current": {
-        "totalLeads": 162,
+        "totalLeads": 165,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1550,7 +1570,7 @@
         "bySource": [
           [
             "VA Only",
-            49,
+            51,
             0
           ],
           [
@@ -1585,7 +1605,7 @@
           ],
           [
             "Website Pool - Denver, CO",
-            6,
+            7,
             0
           ],
           [
@@ -1642,17 +1662,17 @@
         "byChannel": [
           [
             "Third Party",
-            162,
+            165,
             0
           ]
         ],
-        "attributedLeads": 162,
+        "attributedLeads": 165,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            162,
+            165,
             "newLeads",
             null
           ],
@@ -1777,9 +1797,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798474132321,
+      "to": 1798475941040,
       "current": {
-        "totalLeads": 156,
+        "totalLeads": 159,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1810,7 +1830,7 @@
         "bySource": [
           [
             "VA Only",
-            49,
+            51,
             0
           ],
           [
@@ -1840,7 +1860,7 @@
           ],
           [
             "Website Pool - Denver, CO",
-            6,
+            7,
             0
           ],
           [
@@ -1902,17 +1922,17 @@
         "byChannel": [
           [
             "Third Party",
-            156,
+            159,
             0
           ]
         ],
-        "attributedLeads": 156,
+        "attributedLeads": 159,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            156,
+            159,
             "newLeads",
             null
           ],
@@ -2234,9 +2254,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798474132321,
+      "to": 1798475941040,
       "current": {
-        "totalLeads": 162,
+        "totalLeads": 165,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2267,7 +2287,7 @@
         "bySource": [
           [
             "VA Only",
-            49,
+            51,
             0
           ],
           [
@@ -2302,7 +2322,7 @@
           ],
           [
             "Website Pool - Denver, CO",
-            6,
+            7,
             0
           ],
           [
@@ -2359,17 +2379,17 @@
         "byChannel": [
           [
             "Third Party",
-            162,
+            165,
             0
           ]
         ],
-        "attributedLeads": 162,
+        "attributedLeads": 165,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            162,
+            165,
             "newLeads",
             null
           ],
@@ -2659,7 +2679,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T16:08:52.321Z",
+    "checkedAt": "2026-12-28T16:39:01.040Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
