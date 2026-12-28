@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:38:53.700Z",
+  "generatedAt": "2026-12-28T16:08:52.321Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798441200000,
-      "to": 1798472333700,
+      "to": 1798474132321,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -389,7 +389,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798472333700,
+      "to": 1798474132321,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -482,7 +482,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -512,6 +512,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "LFMP Newsletter",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -525,17 +530,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -907,10 +912,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797867533700,
-      "to": 1798472333700,
+      "from": 1797869332321,
+      "to": 1798474132321,
       "current": {
-        "totalLeads": 66,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -985,11 +990,6 @@
             0
           ],
           [
-            "LFMP Newsletter",
-            2,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Denver",
             1,
             0
@@ -1010,6 +1010,11 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            1,
+            0
+          ],
+          [
             "Professional Referral Life Well Lived",
             1,
             0
@@ -1018,17 +1023,17 @@
         "byChannel": [
           [
             "Third Party",
-            66,
+            65,
             0
           ]
         ],
-        "attributedLeads": 66,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            66,
+            65,
             "newLeads",
             null
           ],
@@ -1071,7 +1076,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 86,
+        "totalLeads": 87,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1146,6 +1151,11 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            2,
+            0
+          ],
+          [
             "google / organic",
             2,
             0
@@ -1157,11 +1167,6 @@
           ],
           [
             "Google My Business - Denver",
-            1,
-            0
-          ],
-          [
-            "LFMP Newsletter",
             1,
             0
           ],
@@ -1179,17 +1184,17 @@
         "byChannel": [
           [
             "Third Party",
-            86,
+            87,
             0
           ]
         ],
-        "attributedLeads": 86,
+        "attributedLeads": 87,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            86,
+            87,
             "newLeads",
             null
           ],
@@ -1234,8 +1239,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795880333700,
-      "to": 1798472333700,
+      "from": 1795882132321,
+      "to": 1798474132321,
       "current": {
         "totalLeads": 158,
         "contacted": 0,
@@ -1511,8 +1516,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790696333700,
-      "to": 1798472333700,
+      "from": 1790698132321,
+      "to": 1798474132321,
       "current": {
         "totalLeads": 162,
         "contacted": 0,
@@ -1772,7 +1777,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798472333700,
+      "to": 1798474132321,
       "current": {
         "totalLeads": 156,
         "contacted": 0,
@@ -2229,7 +2234,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798472333700,
+      "to": 1798474132321,
       "current": {
         "totalLeads": 162,
         "contacted": 0,
@@ -2654,7 +2659,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-28T15:38:53.700Z",
+    "checkedAt": "2026-12-28T16:08:52.321Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
