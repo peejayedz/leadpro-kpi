@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:09:02.783Z",
+  "generatedAt": "2026-12-29T23:39:08.794Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798527600000,
-      "to": 1798585742783,
+      "to": 1798587548794,
       "current": {
         "totalLeads": 24,
         "contacted": 0,
@@ -145,7 +145,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 24,
+        "totalLeads": 25,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -185,6 +185,11 @@
             0
           ],
           [
+            "LSA - Denver",
+            1,
+            0
+          ],
+          [
             "Website - Colorado Springs",
             1,
             0
@@ -203,17 +208,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            25,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 25,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            25,
             "newLeads",
             null
           ],
@@ -476,7 +481,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798585742783,
+      "to": 1798587548794,
       "current": {
         "totalLeads": 50,
         "contacted": 0,
@@ -1069,8 +1074,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797980942783,
-      "to": 1798585742783,
+      "from": 1797982748794,
+      "to": 1798587548794,
       "current": {
         "totalLeads": 80,
         "contacted": 0,
@@ -1223,7 +1228,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 97,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1259,7 +1264,7 @@
           ],
           [
             "LSA - Colorado Springs",
-            14,
+            13,
             0
           ],
           [
@@ -1269,7 +1274,7 @@
           ],
           [
             "GMB Colorado Springs",
-            11,
+            10,
             0
           ],
           [
@@ -1331,17 +1336,17 @@
         "byChannel": [
           [
             "Third Party",
-            97,
+            95,
             0
           ]
         ],
-        "attributedLeads": 97,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            97,
+            95,
             "newLeads",
             null
           ],
@@ -1386,8 +1391,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795993742783,
-      "to": 1798585742783,
+      "from": 1795995548794,
+      "to": 1798587548794,
       "current": {
         "totalLeads": 207,
         "contacted": 0,
@@ -1663,8 +1668,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790809742783,
-      "to": 1798585742783,
+      "from": 1790811548794,
+      "to": 1798587548794,
       "current": {
         "totalLeads": 211,
         "contacted": 0,
@@ -1924,7 +1929,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798585742783,
+      "to": 1798587548794,
       "current": {
         "totalLeads": 205,
         "contacted": 0,
@@ -2381,7 +2386,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798585742783,
+      "to": 1798587548794,
       "current": {
         "totalLeads": 211,
         "contacted": 0,
@@ -2806,7 +2811,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-29T23:09:02.783Z",
+    "checkedAt": "2026-12-29T23:39:08.794Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
