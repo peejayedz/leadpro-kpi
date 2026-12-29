@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:09:05.282Z",
+  "generatedAt": "2026-12-29T22:38:45.874Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798527600000,
-      "to": 1798582145282,
+      "to": 1798583925874,
       "current": {
         "totalLeads": 23,
         "contacted": 0,
@@ -476,7 +476,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798582145282,
+      "to": 1798583925874,
       "current": {
         "totalLeads": 49,
         "contacted": 0,
@@ -604,7 +604,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 36,
+        "totalLeads": 37,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -635,7 +635,7 @@
         "bySource": [
           [
             "VA Only",
-            11,
+            12,
             0
           ],
           [
@@ -687,17 +687,17 @@
         "byChannel": [
           [
             "Third Party",
-            36,
+            37,
             0
           ]
         ],
-        "attributedLeads": 36,
+        "attributedLeads": 37,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            36,
+            37,
             "newLeads",
             null
           ],
@@ -1069,10 +1069,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797977345282,
-      "to": 1798582145282,
+      "from": 1797979125874,
+      "to": 1798583925874,
       "current": {
-        "totalLeads": 80,
+        "totalLeads": 79,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1103,7 +1103,7 @@
         "bySource": [
           [
             "VA Only",
-            44,
+            43,
             0
           ],
           [
@@ -1170,17 +1170,17 @@
         "byChannel": [
           [
             "Third Party",
-            80,
+            79,
             0
           ]
         ],
-        "attributedLeads": 80,
+        "attributedLeads": 79,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            80,
+            79,
             "newLeads",
             null
           ],
@@ -1254,7 +1254,7 @@
         "bySource": [
           [
             "VA Only",
-            31,
+            32,
             0
           ],
           [
@@ -1283,11 +1283,6 @@
             0
           ],
           [
-            "Google Ads Assets - Denver",
-            4,
-            0
-          ],
-          [
             "LFMP Newsletter",
             3,
             0
@@ -1299,6 +1294,11 @@
           ],
           [
             "Direct Mail",
+            3,
+            0
+          ],
+          [
+            "Google Ads Assets - Denver",
             3,
             0
           ],
@@ -1386,8 +1386,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795990145282,
-      "to": 1798582145282,
+      "from": 1795991925874,
+      "to": 1798583925874,
       "current": {
         "totalLeads": 206,
         "contacted": 0,
@@ -1663,8 +1663,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790806145282,
-      "to": 1798582145282,
+      "from": 1790807925874,
+      "to": 1798583925874,
       "current": {
         "totalLeads": 210,
         "contacted": 0,
@@ -1924,7 +1924,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798582145282,
+      "to": 1798583925874,
       "current": {
         "totalLeads": 204,
         "contacted": 0,
@@ -2381,7 +2381,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798582145282,
+      "to": 1798583925874,
       "current": {
         "totalLeads": 210,
         "contacted": 0,
@@ -2806,7 +2806,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-29T22:09:05.282Z",
+    "checkedAt": "2026-12-29T22:38:45.874Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
