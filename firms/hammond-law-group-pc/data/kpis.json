@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:09:09.187Z",
+  "generatedAt": "2026-12-29T16:39:18.534Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798527600000,
-      "to": 1798560549187,
+      "to": 1798562358534,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -115,7 +115,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -146,6 +146,11 @@
         "bySource": [
           [
             "VA Only",
+            3,
+            0
+          ],
+          [
+            "Website Pool - Denver, CO",
             1,
             0
           ]
@@ -153,17 +158,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            4,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            4,
             "newLeads",
             null
           ],
@@ -426,7 +431,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798560549187,
+      "to": 1798562358534,
       "current": {
         "totalLeads": 28,
         "contacted": 0,
@@ -544,7 +549,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 27,
+        "totalLeads": 28,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -584,12 +589,12 @@
             0
           ],
           [
-            "GMB Colorado Springs",
-            3,
+            "Website - Colorado Springs",
+            4,
             0
           ],
           [
-            "Website - Colorado Springs",
+            "GMB Colorado Springs",
             3,
             0
           ],
@@ -627,17 +632,17 @@
         "byChannel": [
           [
             "Third Party",
-            27,
+            28,
             0
           ]
         ],
-        "attributedLeads": 27,
+        "attributedLeads": 28,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            27,
+            28,
             "newLeads",
             null
           ],
@@ -1009,10 +1014,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797955749187,
-      "to": 1798560549187,
+      "from": 1797957558534,
+      "to": 1798562358534,
       "current": {
-        "totalLeads": 68,
+        "totalLeads": 67,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1048,7 +1053,7 @@
           ],
           [
             "Website - Colorado Springs",
-            7,
+            6,
             0
           ],
           [
@@ -1115,17 +1120,17 @@
         "byChannel": [
           [
             "Third Party",
-            68,
+            67,
             0
           ]
         ],
-        "attributedLeads": 68,
+        "attributedLeads": 67,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            68,
+            67,
             "newLeads",
             null
           ],
@@ -1168,7 +1173,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 97,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1199,7 +1204,7 @@
         "bySource": [
           [
             "VA Only",
-            29,
+            28,
             0
           ],
           [
@@ -1208,12 +1213,12 @@
             0
           ],
           [
-            "GMB Colorado Springs",
+            "Website - Colorado Springs",
             12,
             0
           ],
           [
-            "Website - Colorado Springs",
+            "GMB Colorado Springs",
             12,
             0
           ],
@@ -1253,11 +1258,6 @@
             0
           ],
           [
-            "3 Year Review",
-            2,
-            0
-          ],
-          [
             "Professional Referral Life Well Lived",
             1,
             0
@@ -1276,22 +1276,27 @@
             "LSA - Denver",
             1,
             0
+          ],
+          [
+            "3 Year Review",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            97,
+            95,
             0
           ]
         ],
-        "attributedLeads": 97,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            97,
+            95,
             "newLeads",
             null
           ],
@@ -1336,8 +1341,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795968549187,
-      "to": 1798560549187,
+      "from": 1795970358534,
+      "to": 1798562358534,
       "current": {
         "totalLeads": 185,
         "contacted": 0,
@@ -1613,8 +1618,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790784549187,
-      "to": 1798560549187,
+      "from": 1790786358534,
+      "to": 1798562358534,
       "current": {
         "totalLeads": 189,
         "contacted": 0,
@@ -1874,7 +1879,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798560549187,
+      "to": 1798562358534,
       "current": {
         "totalLeads": 183,
         "contacted": 0,
@@ -2331,7 +2336,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798560549187,
+      "to": 1798562358534,
       "current": {
         "totalLeads": 189,
         "contacted": 0,
@@ -2756,7 +2761,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-29T16:09:09.187Z",
+    "checkedAt": "2026-12-29T16:39:18.534Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
