@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:38:14.554Z",
+  "generatedAt": "2026-12-29T22:08:10.295Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798520400000,
-      "to": 1798580294554,
+      "to": 1798582090295,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Website Number Pool",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Lutz",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -426,9 +431,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798580294554,
+      "to": 1798582090295,
       "current": {
-        "totalLeads": 5,
+        "totalLeads": 6,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -463,6 +468,11 @@
             0
           ],
           [
+            "Website Number Pool",
+            1,
+            0
+          ],
+          [
             "google / organic",
             1,
             0
@@ -481,17 +491,17 @@
         "byChannel": [
           [
             "Third Party",
-            5,
+            6,
             0
           ]
         ],
-        "attributedLeads": 5,
+        "attributedLeads": 6,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            5,
+            6,
             "newLeads",
             null
           ],
@@ -879,10 +889,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797975494554,
-      "to": 1798580294554,
+      "from": 1797977290295,
+      "to": 1798582090295,
       "current": {
-        "totalLeads": 13,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -913,7 +923,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            7,
+            8,
             0
           ],
           [
@@ -940,17 +950,17 @@
         "byChannel": [
           [
             "Third Party",
-            13,
+            14,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            14,
             "newLeads",
             null
           ],
@@ -1116,10 +1126,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795988294554,
-      "to": 1798580294554,
+      "from": 1795990090295,
+      "to": 1798582090295,
       "current": {
-        "totalLeads": 81,
+        "totalLeads": 82,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1150,7 +1160,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            32,
+            33,
             0
           ],
           [
@@ -1192,17 +1202,17 @@
         "byChannel": [
           [
             "Third Party",
-            81,
+            82,
             0
           ]
         ],
-        "attributedLeads": 81,
+        "attributedLeads": 82,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            81,
+            82,
             "newLeads",
             null
           ],
@@ -1358,10 +1368,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790804294554,
-      "to": 1798580294554,
+      "from": 1790806090295,
+      "to": 1798582090295,
       "current": {
-        "totalLeads": 157,
+        "totalLeads": 158,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1397,7 +1407,7 @@
           ],
           [
             "Website Number Pool",
-            45,
+            46,
             0
           ],
           [
@@ -1439,17 +1449,17 @@
         "byChannel": [
           [
             "Third Party",
-            157,
+            158,
             0
           ]
         ],
-        "attributedLeads": 157,
+        "attributedLeads": 158,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            157,
+            158,
             "newLeads",
             null
           ],
@@ -1591,9 +1601,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798580294554,
+      "to": 1798582090295,
       "current": {
-        "totalLeads": 78,
+        "totalLeads": 79,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1624,7 +1634,7 @@
         "bySource": [
           [
             "Website Number Pool",
-            31,
+            32,
             0
           ],
           [
@@ -1666,17 +1676,17 @@
         "byChannel": [
           [
             "Third Party",
-            78,
+            79,
             0
           ]
         ],
-        "attributedLeads": 78,
+        "attributedLeads": 79,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            78,
+            79,
             "newLeads",
             null
           ],
@@ -2060,9 +2070,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798580294554,
+      "to": 1798582090295,
       "current": {
-        "totalLeads": 157,
+        "totalLeads": 158,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2098,7 +2108,7 @@
           ],
           [
             "Website Number Pool",
-            45,
+            46,
             0
           ],
           [
@@ -2140,17 +2150,17 @@
         "byChannel": [
           [
             "Third Party",
-            157,
+            158,
             0
           ]
         ],
-        "attributedLeads": 157,
+        "attributedLeads": 158,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            157,
+            158,
             "newLeads",
             null
           ],
@@ -2469,7 +2479,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-29T21:38:14.554Z",
+    "checkedAt": "2026-12-29T22:08:10.295Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
