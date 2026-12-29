@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:39:18.534Z",
+  "generatedAt": "2026-12-29T17:08:59.281Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798527600000,
-      "to": 1798562358534,
+      "to": 1798564139281,
       "current": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -57,22 +57,27 @@
             "VA Only",
             2,
             0
+          ],
+          [
+            "LSA - Denver",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -115,7 +120,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 4,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -150,6 +155,11 @@
             0
           ],
           [
+            "Google Ads Assets - Colorado Springs",
+            1,
+            0
+          ],
+          [
             "Website Pool - Denver, CO",
             1,
             0
@@ -158,17 +168,17 @@
         "byChannel": [
           [
             "Third Party",
-            4,
+            5,
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            5,
             "newLeads",
             null
           ],
@@ -431,9 +441,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798562358534,
+      "to": 1798564139281,
       "current": {
-        "totalLeads": 28,
+        "totalLeads": 29,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -468,13 +478,13 @@
             0
           ],
           [
-            "GMB Colorado Springs",
+            "LSA - Denver",
             2,
             0
           ],
           [
-            "LSA - Denver",
-            1,
+            "GMB Colorado Springs",
+            2,
             0
           ],
           [
@@ -496,17 +506,17 @@
         "byChannel": [
           [
             "Third Party",
-            28,
+            29,
             0
           ]
         ],
-        "attributedLeads": 28,
+        "attributedLeads": 29,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            28,
+            29,
             "newLeads",
             null
           ],
@@ -549,7 +559,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 28,
+        "totalLeads": 30,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -580,7 +590,7 @@
         "bySource": [
           [
             "VA Only",
-            7,
+            8,
             0
           ],
           [
@@ -596,6 +606,11 @@
           [
             "GMB Colorado Springs",
             3,
+            0
+          ],
+          [
+            "LFMP Newsletter",
+            2,
             0
           ],
           [
@@ -622,27 +637,22 @@
             "Website Pool - Denver, CO",
             1,
             0
-          ],
-          [
-            "LFMP Newsletter",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            28,
+            30,
             0
           ]
         ],
-        "attributedLeads": 28,
+        "attributedLeads": 30,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            28,
+            30,
             "newLeads",
             null
           ],
@@ -1014,10 +1024,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797957558534,
-      "to": 1798562358534,
+      "from": 1797959339281,
+      "to": 1798564139281,
       "current": {
-        "totalLeads": 67,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1048,7 +1058,7 @@
         "bySource": [
           [
             "VA Only",
-            37,
+            36,
             0
           ],
           [
@@ -1067,13 +1077,13 @@
             0
           ],
           [
-            "Website Pool - Denver, CO",
+            "LSA - Denver",
             3,
             0
           ],
           [
-            "LSA - Denver",
-            2,
+            "Website Pool - Denver, CO",
+            3,
             0
           ],
           [
@@ -1110,27 +1120,22 @@
             "LSA - Colorado Springs",
             1,
             0
-          ],
-          [
-            "LFMP Newsletter",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            67,
+            66,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            66,
             "newLeads",
             null
           ],
@@ -1173,7 +1178,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 95,
+        "totalLeads": 97,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1204,7 +1209,7 @@
         "bySource": [
           [
             "VA Only",
-            28,
+            29,
             0
           ],
           [
@@ -1233,6 +1238,11 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            3,
+            0
+          ],
+          [
             "google / organic",
             3,
             0
@@ -1249,11 +1259,6 @@
           ],
           [
             "Website Pool - Denver, CO",
-            2,
-            0
-          ],
-          [
-            "LFMP Newsletter",
             2,
             0
           ],
@@ -1286,17 +1291,17 @@
         "byChannel": [
           [
             "Third Party",
-            95,
+            97,
             0
           ]
         ],
-        "attributedLeads": 95,
+        "attributedLeads": 97,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            95,
+            97,
             "newLeads",
             null
           ],
@@ -1341,10 +1346,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795970358534,
-      "to": 1798562358534,
+      "from": 1795972139281,
+      "to": 1798564139281,
       "current": {
-        "totalLeads": 185,
+        "totalLeads": 186,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1424,13 +1429,13 @@
             0
           ],
           [
-            "google / organic",
+            "LSA - Denver",
             4,
             0
           ],
           [
-            "LSA - Denver",
-            3,
+            "google / organic",
+            4,
             0
           ],
           [
@@ -1467,17 +1472,17 @@
         "byChannel": [
           [
             "Third Party",
-            185,
+            186,
             0
           ]
         ],
-        "attributedLeads": 185,
+        "attributedLeads": 186,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            185,
+            186,
             "newLeads",
             null
           ],
@@ -1618,10 +1623,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790786358534,
-      "to": 1798562358534,
+      "from": 1790788139281,
+      "to": 1798564139281,
       "current": {
-        "totalLeads": 189,
+        "totalLeads": 190,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1701,13 +1706,13 @@
             0
           ],
           [
-            "google / organic",
+            "LSA - Denver",
             4,
             0
           ],
           [
-            "LSA - Denver",
-            3,
+            "google / organic",
+            4,
             0
           ],
           [
@@ -1744,17 +1749,17 @@
         "byChannel": [
           [
             "Third Party",
-            189,
+            190,
             0
           ]
         ],
-        "attributedLeads": 189,
+        "attributedLeads": 190,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            189,
+            190,
             "newLeads",
             null
           ],
@@ -1879,9 +1884,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798562358534,
+      "to": 1798564139281,
       "current": {
-        "totalLeads": 183,
+        "totalLeads": 184,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1961,13 +1966,13 @@
             0
           ],
           [
-            "google / organic",
+            "LSA - Denver",
             4,
             0
           ],
           [
-            "LSA - Denver",
-            3,
+            "google / organic",
+            4,
             0
           ],
           [
@@ -2004,17 +2009,17 @@
         "byChannel": [
           [
             "Third Party",
-            183,
+            184,
             0
           ]
         ],
-        "attributedLeads": 183,
+        "attributedLeads": 184,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            183,
+            184,
             "newLeads",
             null
           ],
@@ -2336,9 +2341,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798562358534,
+      "to": 1798564139281,
       "current": {
-        "totalLeads": 189,
+        "totalLeads": 190,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2418,13 +2423,13 @@
             0
           ],
           [
-            "google / organic",
+            "LSA - Denver",
             4,
             0
           ],
           [
-            "LSA - Denver",
-            3,
+            "google / organic",
+            4,
             0
           ],
           [
@@ -2461,17 +2466,17 @@
         "byChannel": [
           [
             "Third Party",
-            189,
+            190,
             0
           ]
         ],
-        "attributedLeads": 189,
+        "attributedLeads": 190,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            189,
+            190,
             "newLeads",
             null
           ],
@@ -2761,7 +2766,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-29T16:39:18.534Z",
+    "checkedAt": "2026-12-29T17:08:59.281Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
