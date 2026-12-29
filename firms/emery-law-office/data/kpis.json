@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:37:44.331Z",
+  "generatedAt": "2026-12-29T20:07:37.501Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798520400000,
-      "to": 1798573064331,
+      "to": 1798574857501,
       "current": {
-        "totalLeads": 2,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "search.brave.com / referral",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Louisville",
             1,
             0
@@ -67,17 +72,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            3,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            3,
             "newLeads",
             null
           ],
@@ -406,9 +411,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798573064331,
+      "to": 1798574857501,
       "current": {
-        "totalLeads": 4,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -443,6 +448,11 @@
             0
           ],
           [
+            "search.brave.com / referral",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -456,17 +466,17 @@
         "byChannel": [
           [
             "Third Party",
-            4,
+            5,
             0
           ]
         ],
-        "attributedLeads": 4,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            4,
+            5,
             "newLeads",
             null
           ],
@@ -834,10 +844,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797968264331,
-      "to": 1798573064331,
+      "from": 1797970057501,
+      "to": 1798574857501,
       "current": {
-        "totalLeads": 8,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -877,6 +887,11 @@
             0
           ],
           [
+            "search.brave.com / referral",
+            1,
+            0
+          ],
+          [
             "Google Ads Extension Number",
             1,
             0
@@ -885,17 +900,17 @@
         "byChannel": [
           [
             "Third Party",
-            8,
+            9,
             0
           ]
         ],
-        "attributedLeads": 8,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            9,
             "newLeads",
             null
           ],
@@ -1046,10 +1061,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795981064331,
-      "to": 1798573064331,
+      "from": 1795982857501,
+      "to": 1798574857501,
       "current": {
-        "totalLeads": 63,
+        "totalLeads": 64,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1102,22 +1117,27 @@
             "Unknown",
             3,
             0
+          ],
+          [
+            "search.brave.com / referral",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            63,
+            64,
             0
           ]
         ],
-        "attributedLeads": 63,
+        "attributedLeads": 64,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            63,
+            64,
             "newLeads",
             null
           ],
@@ -1268,10 +1288,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790797064331,
-      "to": 1798573064331,
+      "from": 1790798857501,
+      "to": 1798574857501,
       "current": {
-        "totalLeads": 82,
+        "totalLeads": 83,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1324,22 +1344,27 @@
             "Unknown",
             6,
             0
+          ],
+          [
+            "search.brave.com / referral",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            82,
+            83,
             0
           ]
         ],
-        "attributedLeads": 82,
+        "attributedLeads": 83,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            82,
+            83,
             "newLeads",
             null
           ],
@@ -1464,9 +1489,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798573064331,
+      "to": 1798574857501,
       "current": {
-        "totalLeads": 60,
+        "totalLeads": 61,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1519,22 +1544,27 @@
             "Unknown",
             2,
             0
+          ],
+          [
+            "search.brave.com / referral",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            60,
+            61,
             0
           ]
         ],
-        "attributedLeads": 60,
+        "attributedLeads": 61,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            60,
+            61,
             "newLeads",
             null
           ],
@@ -1876,9 +1906,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798573064331,
+      "to": 1798574857501,
       "current": {
-        "totalLeads": 82,
+        "totalLeads": 83,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1931,22 +1961,27 @@
             "Unknown",
             6,
             0
+          ],
+          [
+            "search.brave.com / referral",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            82,
+            83,
             0
           ]
         ],
-        "attributedLeads": 82,
+        "attributedLeads": 83,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            82,
+            83,
             "newLeads",
             null
           ],
@@ -2236,7 +2271,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-29T19:37:44.331Z",
+    "checkedAt": "2026-12-29T20:07:37.501Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
