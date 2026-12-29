@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:08:12.251Z",
+  "generatedAt": "2026-12-29T01:38:02.137Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798434000000,
-      "to": 1798506492251,
+      "to": 1798508282137,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "google / organic",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Fort Lauderdale",
             1,
             0
@@ -72,17 +77,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -411,9 +416,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798506492251,
+      "to": 1798508282137,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -443,6 +448,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "google / organic",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Fort Lauderdale",
             1,
             0
@@ -461,17 +471,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -854,10 +864,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797901692251,
-      "to": 1798506492251,
+      "from": 1797903482137,
+      "to": 1798508282137,
       "current": {
-        "totalLeads": 14,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -892,6 +902,11 @@
             0
           ],
           [
+            "google / organic",
+            2,
+            0
+          ],
+          [
             "Google Business Profile - Fort Lauderdale",
             1,
             0
@@ -907,11 +922,6 @@
             0
           ],
           [
-            "google / organic",
-            1,
-            0
-          ],
-          [
             "Google Ads location extensions phone for GBP - Lutz",
             1,
             0
@@ -920,17 +930,17 @@
         "byChannel": [
           [
             "Third Party",
-            14,
+            15,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            15,
             "newLeads",
             null
           ],
@@ -1096,10 +1106,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1795914492251,
-      "to": 1798506492251,
+      "from": 1795916282137,
+      "to": 1798508282137,
       "current": {
-        "totalLeads": 80,
+        "totalLeads": 81,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1160,7 +1170,7 @@
           ],
           [
             "google / organic",
-            2,
+            3,
             0
           ],
           [
@@ -1172,17 +1182,17 @@
         "byChannel": [
           [
             "Third Party",
-            80,
+            81,
             0
           ]
         ],
-        "attributedLeads": 80,
+        "attributedLeads": 81,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            80,
+            81,
             "newLeads",
             null
           ],
@@ -1338,10 +1348,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790730492251,
-      "to": 1798506492251,
+      "from": 1790732282137,
+      "to": 1798508282137,
       "current": {
-        "totalLeads": 156,
+        "totalLeads": 157,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1401,13 +1411,13 @@
             0
           ],
           [
-            "Google Ads location extensions phone for GBP - Lutz",
+            "google / organic",
             3,
             0
           ],
           [
-            "google / organic",
-            2,
+            "Google Ads location extensions phone for GBP - Lutz",
+            3,
             0
           ],
           [
@@ -1419,17 +1429,17 @@
         "byChannel": [
           [
             "Third Party",
-            156,
+            157,
             0
           ]
         ],
-        "attributedLeads": 156,
+        "attributedLeads": 157,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            156,
+            157,
             "newLeads",
             null
           ],
@@ -1566,9 +1576,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798506492251,
+      "to": 1798508282137,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 77,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1629,7 +1639,7 @@
           ],
           [
             "google / organic",
-            2,
+            3,
             0
           ],
           [
@@ -1641,17 +1651,17 @@
         "byChannel": [
           [
             "Third Party",
-            76,
+            77,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 77,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            77,
             "newLeads",
             null
           ],
@@ -2035,9 +2045,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798506492251,
+      "to": 1798508282137,
       "current": {
-        "totalLeads": 155,
+        "totalLeads": 156,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2097,13 +2107,13 @@
             0
           ],
           [
-            "Google Ads location extensions phone for GBP - Lutz",
+            "google / organic",
             3,
             0
           ],
           [
-            "google / organic",
-            2,
+            "Google Ads location extensions phone for GBP - Lutz",
+            3,
             0
           ],
           [
@@ -2115,17 +2125,17 @@
         "byChannel": [
           [
             "Third Party",
-            155,
+            156,
             0
           ]
         ],
-        "attributedLeads": 155,
+        "attributedLeads": 156,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            155,
+            156,
             "newLeads",
             null
           ],
@@ -2432,7 +2442,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-29T01:08:12.251Z",
+    "checkedAt": "2026-12-29T01:38:02.137Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
