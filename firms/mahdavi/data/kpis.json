@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:33:32.614Z",
+  "generatedAt": "2026-12-30T02:07:32.683Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798524000000,
-      "to": 1798594412614,
+      "to": 1798596452683,
       "current": {
         "totalLeads": 7,
         "contacted": 0,
@@ -356,7 +356,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798437600000,
-      "to": 1798594412614,
+      "to": 1798596452683,
       "current": {
         "totalLeads": 16,
         "contacted": 0,
@@ -447,7 +447,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 14,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -487,6 +487,11 @@
             0
           ],
           [
+            "Facebook Ads PI Quiz",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -500,17 +505,17 @@
         "byChannel": [
           [
             "Third Party",
-            14,
+            15,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            15,
             "newLeads",
             null
           ],
@@ -791,10 +796,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1797989612614,
-      "to": 1798594412614,
+      "from": 1797991652683,
+      "to": 1798596452683,
       "current": {
-        "totalLeads": 37,
+        "totalLeads": 36,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -839,11 +844,6 @@
             0
           ],
           [
-            "Facebook Ads PI Quiz",
-            2,
-            0
-          ],
-          [
             "google / organic",
             2,
             0
@@ -851,6 +851,11 @@
           [
             "(direct)",
             2,
+            0
+          ],
+          [
+            "Facebook Ads PI Quiz",
+            1,
             0
           ],
           [
@@ -862,17 +867,17 @@
         "byChannel": [
           [
             "Third Party",
-            37,
+            36,
             0
           ]
         ],
-        "attributedLeads": 37,
+        "attributedLeads": 36,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            37,
+            36,
             "newLeads",
             null
           ],
@@ -1034,8 +1039,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796002412614,
-      "to": 1798594412614,
+      "from": 1796004452683,
+      "to": 1798596452683,
       "current": {
         "totalLeads": 210,
         "contacted": 0,
@@ -1312,8 +1317,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790818412614,
-      "to": 1798594412614,
+      "from": 1790820452683,
+      "to": 1798596452683,
       "current": {
         "totalLeads": 392,
         "contacted": 0,
@@ -1576,7 +1581,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1798594412614,
+      "to": 1798596452683,
       "current": {
         "totalLeads": 199,
         "contacted": 0,
@@ -2072,7 +2077,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1798594412614,
+      "to": 1798596452683,
       "current": {
         "totalLeads": 392,
         "contacted": 0,
@@ -2532,7 +2537,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T01:33:32.614Z",
+    "checkedAt": "2026-12-30T02:07:32.683Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
