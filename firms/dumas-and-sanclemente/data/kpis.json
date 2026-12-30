@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:07:52.140Z",
+  "generatedAt": "2026-12-30T23:37:59.282Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798606800000,
-      "to": 1798672072140,
+      "to": 1798673879282,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "PMAX- Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Lutz",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -421,9 +426,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798672072140,
+      "to": 1798673879282,
       "current": {
-        "totalLeads": 8,
+        "totalLeads": 9,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -458,6 +463,11 @@
             0
           ],
           [
+            "PMAX- Google Ads Extension Number",
+            2,
+            0
+          ],
+          [
             "Website Number Pool",
             2,
             0
@@ -471,27 +481,22 @@
             "Google Business Profile - Fort Lauderdale",
             1,
             0
-          ],
-          [
-            "PMAX- Google Ads Extension Number",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            8,
+            9,
             0
           ]
         ],
-        "attributedLeads": 8,
+        "attributedLeads": 9,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            8,
+            9,
             "newLeads",
             null
           ],
@@ -879,10 +884,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798067272140,
-      "to": 1798672072140,
+      "from": 1798069079282,
+      "to": 1798673879282,
       "current": {
-        "totalLeads": 14,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -922,6 +927,11 @@
             0
           ],
           [
+            "PMAX- Google Ads Extension Number",
+            2,
+            0
+          ],
+          [
             "google / organic",
             2,
             0
@@ -930,27 +940,22 @@
             "Google Business Profile - Fort Lauderdale",
             1,
             0
-          ],
-          [
-            "PMAX- Google Ads Extension Number",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            14,
+            15,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            15,
             "newLeads",
             null
           ],
@@ -1111,10 +1116,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796080072140,
-      "to": 1798672072140,
+      "from": 1796081879282,
+      "to": 1798673879282,
       "current": {
-        "totalLeads": 81,
+        "totalLeads": 82,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1154,13 +1159,13 @@
             0
           ],
           [
-            "Google Business Profile - Fort Lauderdale",
+            "PMAX- Google Ads Extension Number",
             9,
             0
           ],
           [
-            "PMAX- Google Ads Extension Number",
-            8,
+            "Google Business Profile - Fort Lauderdale",
+            9,
             0
           ],
           [
@@ -1187,17 +1192,17 @@
         "byChannel": [
           [
             "Third Party",
-            81,
+            82,
             0
           ]
         ],
-        "attributedLeads": 81,
+        "attributedLeads": 82,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            81,
+            82,
             "newLeads",
             null
           ],
@@ -1353,10 +1358,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790896072140,
-      "to": 1798672072140,
+      "from": 1790897879282,
+      "to": 1798673879282,
       "current": {
-        "totalLeads": 159,
+        "totalLeads": 160,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1402,7 +1407,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            10,
+            11,
             0
           ],
           [
@@ -1434,17 +1439,17 @@
         "byChannel": [
           [
             "Third Party",
-            159,
+            160,
             0
           ]
         ],
-        "attributedLeads": 159,
+        "attributedLeads": 160,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            159,
+            160,
             "newLeads",
             null
           ],
@@ -1586,9 +1591,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798672072140,
+      "to": 1798673879282,
       "current": {
-        "totalLeads": 81,
+        "totalLeads": 82,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1628,13 +1633,13 @@
             0
           ],
           [
-            "Google Business Profile - Fort Lauderdale",
+            "PMAX- Google Ads Extension Number",
             9,
             0
           ],
           [
-            "PMAX- Google Ads Extension Number",
-            8,
+            "Google Business Profile - Fort Lauderdale",
+            9,
             0
           ],
           [
@@ -1661,17 +1666,17 @@
         "byChannel": [
           [
             "Third Party",
-            81,
+            82,
             0
           ]
         ],
-        "attributedLeads": 81,
+        "attributedLeads": 82,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            81,
+            82,
             "newLeads",
             null
           ],
@@ -2055,9 +2060,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798672072140,
+      "to": 1798673879282,
       "current": {
-        "totalLeads": 160,
+        "totalLeads": 161,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2103,7 +2108,7 @@
           ],
           [
             "PMAX- Google Ads Extension Number",
-            10,
+            11,
             0
           ],
           [
@@ -2135,17 +2140,17 @@
         "byChannel": [
           [
             "Third Party",
-            160,
+            161,
             0
           ]
         ],
-        "attributedLeads": 160,
+        "attributedLeads": 161,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            160,
+            161,
             "newLeads",
             null
           ],
@@ -2469,7 +2474,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T23:07:52.140Z",
+    "checkedAt": "2026-12-30T23:37:59.282Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
