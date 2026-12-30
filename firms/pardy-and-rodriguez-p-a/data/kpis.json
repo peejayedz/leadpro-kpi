@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:09:38.105Z",
+  "generatedAt": "2026-12-30T18:39:21.822Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798606800000,
-      "to": 1798654178105,
+      "to": 1798655961822,
       "current": {
-        "totalLeads": 11,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -59,6 +59,11 @@
             0
           ],
           [
+            "GBP - Bradenton",
+            2,
+            0
+          ],
+          [
             "GBP - Davenport",
             2,
             0
@@ -82,27 +87,22 @@
             "GBP - Kissimmee",
             1,
             0
-          ],
-          [
-            "GBP - Bradenton",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            11,
+            12,
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 12,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
@@ -531,9 +531,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798654178105,
+      "to": 1798655961822,
       "current": {
-        "totalLeads": 41,
+        "totalLeads": 42,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -588,13 +588,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Bradenton",
             3,
             0
           ],
           [
-            "GBP - Bradenton",
-            2,
+            "GBP - Lakeland",
+            3,
             0
           ],
           [
@@ -631,17 +631,17 @@
         "byChannel": [
           [
             "Third Party",
-            41,
+            42,
             0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 42,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            41,
+            42,
             "newLeads",
             null
           ],
@@ -1164,10 +1164,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798049378105,
-      "to": 1798654178105,
+      "from": 1798051161822,
+      "to": 1798655961822,
       "current": {
-        "totalLeads": 57,
+        "totalLeads": 58,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1222,13 +1222,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Bradenton",
             3,
             0
           ],
           [
-            "GBP - Bradenton",
-            2,
+            "GBP - Lakeland",
+            3,
             0
           ],
           [
@@ -1270,17 +1270,17 @@
         "byChannel": [
           [
             "Third Party",
-            57,
+            58,
             0
           ]
         ],
-        "attributedLeads": 57,
+        "attributedLeads": 58,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            57,
+            58,
             "newLeads",
             null
           ],
@@ -1323,7 +1323,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 112,
+        "totalLeads": 110,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1354,12 +1354,12 @@
         "bySource": [
           [
             "Website Pool - New English",
-            17,
+            16,
             0
           ],
           [
             "GBP - Orlando",
-            16,
+            15,
             0
           ],
           [
@@ -1436,17 +1436,17 @@
         "byChannel": [
           [
             "Third Party",
-            112,
+            110,
             0
           ]
         ],
-        "attributedLeads": 112,
+        "attributedLeads": 110,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            112,
+            110,
             "newLeads",
             null
           ],
@@ -1491,10 +1491,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796062178105,
-      "to": 1798654178105,
+      "from": 1796063961822,
+      "to": 1798655961822,
       "current": {
-        "totalLeads": 175,
+        "totalLeads": 176,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1554,13 +1554,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Bradenton",
             9,
             0
           ],
           [
-            "GBP - Bradenton",
-            8,
+            "GBP - Lakeland",
+            9,
             0
           ],
           [
@@ -1622,17 +1622,17 @@
         "byChannel": [
           [
             "Third Party",
-            175,
+            176,
             0
           ]
         ],
-        "attributedLeads": 175,
+        "attributedLeads": 176,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            175,
+            176,
             "newLeads",
             null
           ],
@@ -1756,10 +1756,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790878178105,
-      "to": 1798654178105,
+      "from": 1790879961822,
+      "to": 1798655961822,
       "current": {
-        "totalLeads": 175,
+        "totalLeads": 176,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1819,13 +1819,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Bradenton",
             9,
             0
           ],
           [
-            "GBP - Bradenton",
-            8,
+            "GBP - Lakeland",
+            9,
             0
           ],
           [
@@ -1887,17 +1887,17 @@
         "byChannel": [
           [
             "Third Party",
-            175,
+            176,
             0
           ]
         ],
-        "attributedLeads": 175,
+        "attributedLeads": 176,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            175,
+            176,
             "newLeads",
             null
           ],
@@ -2022,9 +2022,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798654178105,
+      "to": 1798655961822,
       "current": {
-        "totalLeads": 175,
+        "totalLeads": 176,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2084,13 +2084,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Bradenton",
             9,
             0
           ],
           [
-            "GBP - Bradenton",
-            8,
+            "GBP - Lakeland",
+            9,
             0
           ],
           [
@@ -2152,17 +2152,17 @@
         "byChannel": [
           [
             "Third Party",
-            175,
+            176,
             0
           ]
         ],
-        "attributedLeads": 175,
+        "attributedLeads": 176,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            175,
+            176,
             "newLeads",
             null
           ],
@@ -2450,9 +2450,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798654178105,
+      "to": 1798655961822,
       "current": {
-        "totalLeads": 175,
+        "totalLeads": 176,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2512,13 +2512,13 @@
             0
           ],
           [
-            "GBP - Lakeland",
+            "GBP - Bradenton",
             9,
             0
           ],
           [
-            "GBP - Bradenton",
-            8,
+            "GBP - Lakeland",
+            9,
             0
           ],
           [
@@ -2580,17 +2580,17 @@
         "byChannel": [
           [
             "Third Party",
-            175,
+            176,
             0
           ]
         ],
-        "attributedLeads": 175,
+        "attributedLeads": 176,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            175,
+            176,
             "newLeads",
             null
           ],
@@ -2880,7 +2880,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T18:09:38.105Z",
+    "checkedAt": "2026-12-30T18:39:21.822Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
