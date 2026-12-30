@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:07:36.623Z",
+  "generatedAt": "2026-12-30T21:37:38.219Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798606800000,
-      "to": 1798664856623,
+      "to": 1798666658219,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -431,7 +431,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798664856623,
+      "to": 1798666658219,
       "current": {
         "totalLeads": 10,
         "contacted": 0,
@@ -874,8 +874,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798060056623,
-      "to": 1798664856623,
+      "from": 1798061858219,
+      "to": 1798666658219,
       "current": {
         "totalLeads": 13,
         "contacted": 0,
@@ -993,7 +993,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 18,
+        "totalLeads": 17,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1033,30 +1033,30 @@
             0
           ],
           [
-            "Google Ads Extension Number",
+            "Website Number Pool",
             2,
             0
           ],
           [
-            "Website Number Pool",
-            2,
+            "Google Ads Extension Number",
+            1,
             0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            18,
+            17,
             0
           ]
         ],
-        "attributedLeads": 18,
+        "attributedLeads": 17,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            18,
+            17,
             "newLeads",
             null
           ],
@@ -1101,8 +1101,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796072856623,
-      "to": 1798664856623,
+      "from": 1796074658219,
+      "to": 1798666658219,
       "current": {
         "totalLeads": 66,
         "contacted": 0,
@@ -1333,8 +1333,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790888856623,
-      "to": 1798664856623,
+      "from": 1790890658219,
+      "to": 1798666658219,
       "current": {
         "totalLeads": 88,
         "contacted": 0,
@@ -1539,7 +1539,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798664856623,
+      "to": 1798666658219,
       "current": {
         "totalLeads": 66,
         "contacted": 0,
@@ -1961,7 +1961,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798664856623,
+      "to": 1798666658219,
       "current": {
         "totalLeads": 88,
         "contacted": 0,
@@ -2331,7 +2331,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T21:07:36.623Z",
+    "checkedAt": "2026-12-30T21:37:38.219Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
