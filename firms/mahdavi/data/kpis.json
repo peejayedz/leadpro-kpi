@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:07:45.749Z",
+  "generatedAt": "2026-12-30T07:37:49.647Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798610400000,
-      "to": 1798614465749,
+      "to": 1798616269647,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -339,7 +339,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798437600000,
-      "to": 1798614465749,
+      "to": 1798616269647,
       "current": {
         "totalLeads": 16,
         "contacted": 0,
@@ -430,7 +430,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 16,
+        "totalLeads": 17,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -470,6 +470,11 @@
             0
           ],
           [
+            "Facebook / META ads",
+            2,
+            0
+          ],
+          [
             "(direct)",
             2,
             0
@@ -478,27 +483,22 @@
             "Facebook Ads PI Quiz",
             1,
             0
-          ],
-          [
-            "Facebook / META ads",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            16,
+            17,
             0
           ]
         ],
-        "attributedLeads": 16,
+        "attributedLeads": 17,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            16,
+            17,
             "newLeads",
             null
           ],
@@ -779,10 +779,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798009665749,
-      "to": 1798614465749,
+      "from": 1798011469647,
+      "to": 1798616269647,
       "current": {
-        "totalLeads": 35,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -823,7 +823,7 @@
           ],
           [
             "Facebook / META ads",
-            6,
+            5,
             0
           ],
           [
@@ -850,17 +850,17 @@
         "byChannel": [
           [
             "Third Party",
-            35,
+            34,
             0
           ]
         ],
-        "attributedLeads": 35,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            35,
+            34,
             "newLeads",
             null
           ],
@@ -891,7 +891,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 62,
+        "totalLeads": 63,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -927,7 +927,7 @@
           ],
           [
             "Facebook / META ads",
-            13,
+            14,
             0
           ],
           [
@@ -979,17 +979,17 @@
         "byChannel": [
           [
             "Third Party",
-            62,
+            63,
             0
           ]
         ],
-        "attributedLeads": 62,
+        "attributedLeads": 63,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            62,
+            63,
             "newLeads",
             null
           ],
@@ -1022,8 +1022,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796022465749,
-      "to": 1798614465749,
+      "from": 1796024269647,
+      "to": 1798616269647,
       "current": {
         "totalLeads": 210,
         "contacted": 0,
@@ -1300,8 +1300,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790838465749,
-      "to": 1798614465749,
+      "from": 1790840269647,
+      "to": 1798616269647,
       "current": {
         "totalLeads": 392,
         "contacted": 0,
@@ -1559,7 +1559,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1798614465749,
+      "to": 1798616269647,
       "current": {
         "totalLeads": 199,
         "contacted": 0,
@@ -2055,7 +2055,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1798614465749,
+      "to": 1798616269647,
       "current": {
         "totalLeads": 392,
         "contacted": 0,
@@ -2515,7 +2515,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T07:07:45.749Z",
+    "checkedAt": "2026-12-30T07:37:49.647Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
