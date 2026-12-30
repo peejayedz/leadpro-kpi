@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:38:42.427Z",
+  "generatedAt": "2026-12-30T23:08:51.846Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798614000000,
-      "to": 1798670322427,
+      "to": 1798672131846,
       "current": {
         "totalLeads": 19,
         "contacted": 0,
@@ -506,7 +506,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798670322427,
+      "to": 1798672131846,
       "current": {
         "totalLeads": 69,
         "contacted": 0,
@@ -644,7 +644,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 53,
+        "totalLeads": 55,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -675,7 +675,7 @@
         "bySource": [
           [
             "VA Only",
-            19,
+            20,
             0
           ],
           [
@@ -709,17 +709,17 @@
             0
           ],
           [
+            "Direct Mail",
+            2,
+            0
+          ],
+          [
             "LFMP Newsletter",
             2,
             0
           ],
           [
             "Google Ads Assets - Denver",
-            1,
-            0
-          ],
-          [
-            "Direct Mail",
             1,
             0
           ],
@@ -742,17 +742,17 @@
         "byChannel": [
           [
             "Third Party",
-            53,
+            55,
             0
           ]
         ],
-        "attributedLeads": 53,
+        "attributedLeads": 55,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            53,
+            55,
             "newLeads",
             null
           ],
@@ -1124,10 +1124,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798065522427,
-      "to": 1798670322427,
+      "from": 1798067331846,
+      "to": 1798672131846,
       "current": {
-        "totalLeads": 83,
+        "totalLeads": 81,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1158,7 +1158,7 @@
         "bySource": [
           [
             "VA Only",
-            48,
+            47,
             0
           ],
           [
@@ -1225,27 +1225,22 @@
             "google / cpc",
             1,
             0
-          ],
-          [
-            "Direct Mail",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            83,
+            81,
             0
           ]
         ],
-        "attributedLeads": 83,
+        "attributedLeads": 81,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            83,
+            81,
             "newLeads",
             null
           ],
@@ -1288,7 +1283,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 94,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1319,7 +1314,7 @@
         "bySource": [
           [
             "VA Only",
-            33,
+            34,
             0
           ],
           [
@@ -1328,13 +1323,13 @@
             0
           ],
           [
-            "GMB Colorado Springs",
+            "Website - Colorado Springs",
             10,
             0
           ],
           [
-            "Website - Colorado Springs",
-            10,
+            "GMB Colorado Springs",
+            9,
             0
           ],
           [
@@ -1344,7 +1339,7 @@
           ],
           [
             "Direct Mail",
-            4,
+            5,
             0
           ],
           [
@@ -1396,17 +1391,17 @@
         "byChannel": [
           [
             "Third Party",
-            94,
+            95,
             0
           ]
         ],
-        "attributedLeads": 94,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            94,
+            95,
             "newLeads",
             null
           ],
@@ -1451,8 +1446,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796078322427,
-      "to": 1798670322427,
+      "from": 1796080131846,
+      "to": 1798672131846,
       "current": {
         "totalLeads": 224,
         "contacted": 0,
@@ -1728,8 +1723,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790894322427,
-      "to": 1798670322427,
+      "from": 1790896131846,
+      "to": 1798672131846,
       "current": {
         "totalLeads": 230,
         "contacted": 0,
@@ -1989,7 +1984,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798670322427,
+      "to": 1798672131846,
       "current": {
         "totalLeads": 224,
         "contacted": 0,
@@ -2446,7 +2441,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798670322427,
+      "to": 1798672131846,
       "current": {
         "totalLeads": 230,
         "contacted": 0,
@@ -2871,7 +2866,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T22:38:42.427Z",
+    "checkedAt": "2026-12-30T23:08:51.846Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
