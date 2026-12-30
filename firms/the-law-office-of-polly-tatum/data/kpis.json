@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:08:37.514Z",
+  "generatedAt": "2026-12-30T14:38:38.615Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798606800000,
-      "to": 1798639717514,
+      "to": 1798641518615,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Justia",
             1,
             0
@@ -72,17 +77,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -456,9 +461,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798639717514,
+      "to": 1798641518615,
       "current": {
-        "totalLeads": 31,
+        "totalLeads": 32,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -493,12 +498,12 @@
             0
           ],
           [
-            "Local Services Ads -  Worcester, MA",
-            4,
+            "Google Ads Extension Number",
+            5,
             0
           ],
           [
-            "Google Ads Extension Number",
+            "Local Services Ads -  Worcester, MA",
             4,
             0
           ],
@@ -546,17 +551,17 @@
         "byChannel": [
           [
             "Third Party",
-            31,
+            32,
             0
           ]
         ],
-        "attributedLeads": 31,
+        "attributedLeads": 32,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            31,
+            32,
             "newLeads",
             null
           ],
@@ -599,7 +604,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 29,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -630,7 +635,7 @@
         "bySource": [
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            9,
+            11,
             0
           ],
           [
@@ -672,17 +677,17 @@
         "byChannel": [
           [
             "Third Party",
-            29,
+            31,
             0
           ]
         ],
-        "attributedLeads": 29,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            29,
+            31,
             "newLeads",
             null
           ],
@@ -989,10 +994,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798034917514,
-      "to": 1798639717514,
+      "from": 1798036718615,
+      "to": 1798641518615,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 47,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1028,12 +1033,7 @@
           ],
           [
             "Google Ads Extension Number",
-            9,
-            0
-          ],
-          [
-            "Website Pool - Existing Clients (NEW/Active)",
-            6,
+            10,
             0
           ],
           [
@@ -1048,6 +1048,11 @@
           ],
           [
             "Justia",
+            4,
+            0
+          ],
+          [
+            "Website Pool - Existing Clients (NEW/Active)",
             4,
             0
           ],
@@ -1085,17 +1090,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            47,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 47,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            47,
             "newLeads",
             null
           ],
@@ -1138,7 +1143,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 63,
+        "totalLeads": 64,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1169,12 +1174,12 @@
         "bySource": [
           [
             "Google Business Profile - Worcester",
-            23,
+            22,
             0
           ],
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            14,
+            16,
             0
           ],
           [
@@ -1221,17 +1226,17 @@
         "byChannel": [
           [
             "Third Party",
-            63,
+            64,
             0
           ]
         ],
-        "attributedLeads": 63,
+        "attributedLeads": 64,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            63,
+            64,
             "newLeads",
             null
           ],
@@ -1276,10 +1281,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796047717514,
-      "to": 1798639717514,
+      "from": 1796049518615,
+      "to": 1798641518615,
       "current": {
-        "totalLeads": 116,
+        "totalLeads": 117,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1320,7 +1325,7 @@
           ],
           [
             "Google Ads Extension Number",
-            17,
+            18,
             0
           ],
           [
@@ -1387,17 +1392,17 @@
         "byChannel": [
           [
             "Third Party",
-            116,
+            117,
             0
           ]
         ],
-        "attributedLeads": 116,
+        "attributedLeads": 117,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            116,
+            117,
             "newLeads",
             null
           ],
@@ -1521,10 +1526,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790863717514,
-      "to": 1798639717514,
+      "from": 1790865518615,
+      "to": 1798641518615,
       "current": {
-        "totalLeads": 116,
+        "totalLeads": 117,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1565,7 +1570,7 @@
           ],
           [
             "Google Ads Extension Number",
-            17,
+            18,
             0
           ],
           [
@@ -1632,17 +1637,17 @@
         "byChannel": [
           [
             "Third Party",
-            116,
+            117,
             0
           ]
         ],
-        "attributedLeads": 116,
+        "attributedLeads": 117,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            116,
+            117,
             "newLeads",
             null
           ],
@@ -1767,9 +1772,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798639717514,
+      "to": 1798641518615,
       "current": {
-        "totalLeads": 116,
+        "totalLeads": 117,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1810,7 +1815,7 @@
           ],
           [
             "Google Ads Extension Number",
-            17,
+            18,
             0
           ],
           [
@@ -1877,17 +1882,17 @@
         "byChannel": [
           [
             "Third Party",
-            116,
+            117,
             0
           ]
         ],
-        "attributedLeads": 116,
+        "attributedLeads": 117,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            116,
+            117,
             "newLeads",
             null
           ],
@@ -2175,9 +2180,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798639717514,
+      "to": 1798641518615,
       "current": {
-        "totalLeads": 116,
+        "totalLeads": 117,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2218,7 +2223,7 @@
           ],
           [
             "Google Ads Extension Number",
-            17,
+            18,
             0
           ],
           [
@@ -2285,17 +2290,17 @@
         "byChannel": [
           [
             "Third Party",
-            116,
+            117,
             0
           ]
         ],
-        "attributedLeads": 116,
+        "attributedLeads": 117,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            116,
+            117,
             "newLeads",
             null
           ],
@@ -2597,7 +2602,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T14:08:37.514Z",
+    "checkedAt": "2026-12-30T14:38:38.615Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
