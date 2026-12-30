@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:09:41.060Z",
+  "generatedAt": "2026-12-30T20:39:32.459Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798606800000,
-      "to": 1798661381060,
+      "to": 1798663172459,
       "current": {
-        "totalLeads": 14,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Orlando",
+            3,
+            0
+          ],
+          [
             "GBP - Davenport",
             3,
             0
@@ -65,11 +70,6 @@
           ],
           [
             "GBP - Bradenton",
-            2,
-            0
-          ],
-          [
-            "GBP - Orlando",
             2,
             0
           ],
@@ -97,17 +97,17 @@
         "byChannel": [
           [
             "Third Party",
-            14,
+            15,
             0
           ]
         ],
-        "attributedLeads": 14,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            14,
+            15,
             "newLeads",
             null
           ],
@@ -150,7 +150,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 10,
+        "totalLeads": 11,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -182,6 +182,11 @@
           [
             "GBP - Davenport",
             3,
+            0
+          ],
+          [
+            "GBP - Deltona",
+            1,
             0
           ],
           [
@@ -223,17 +228,17 @@
         "byChannel": [
           [
             "Third Party",
-            10,
+            11,
             0
           ]
         ],
-        "attributedLeads": 10,
+        "attributedLeads": 11,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            10,
+            11,
             "newLeads",
             null
           ],
@@ -536,9 +541,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798661381060,
+      "to": 1798663172459,
       "current": {
-        "totalLeads": 44,
+        "totalLeads": 45,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -569,7 +574,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            11,
+            12,
             0
           ],
           [
@@ -636,17 +641,17 @@
         "byChannel": [
           [
             "Third Party",
-            44,
+            45,
             0
           ]
         ],
-        "attributedLeads": 44,
+        "attributedLeads": 45,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            44,
+            45,
             "newLeads",
             null
           ],
@@ -689,7 +694,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 47,
+        "totalLeads": 48,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -739,13 +744,13 @@
             0
           ],
           [
-            "GBP - Kissimmee",
+            "GBP - Davenport",
             4,
             0
           ],
           [
-            "GBP - Davenport",
-            3,
+            "GBP - Kissimmee",
+            4,
             0
           ],
           [
@@ -792,17 +797,17 @@
         "byChannel": [
           [
             "Third Party",
-            47,
+            48,
             0
           ]
         ],
-        "attributedLeads": 47,
+        "attributedLeads": 48,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            47,
+            48,
             "newLeads",
             null
           ],
@@ -1169,8 +1174,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798056581060,
-      "to": 1798661381060,
+      "from": 1798058372459,
+      "to": 1798663172459,
       "current": {
         "totalLeads": 60,
         "contacted": 0,
@@ -1203,12 +1208,12 @@
         "bySource": [
           [
             "GBP - Orlando",
-            15,
+            16,
             0
           ],
           [
             "GBP - Davenport",
-            14,
+            13,
             0
           ],
           [
@@ -1328,7 +1333,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 102,
+        "totalLeads": 101,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1368,18 +1373,18 @@
             0
           ],
           [
-            "GBP - Kissimmee",
-            13,
-            0
-          ],
-          [
             "GBP - Deltona",
             11,
             0
           ],
           [
+            "GBP - Kissimmee",
+            11,
+            0
+          ],
+          [
             "GBP - Davenport",
-            7,
+            8,
             0
           ],
           [
@@ -1441,17 +1446,17 @@
         "byChannel": [
           [
             "Third Party",
-            102,
+            101,
             0
           ]
         ],
-        "attributedLeads": 102,
+        "attributedLeads": 101,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            102,
+            101,
             "newLeads",
             null
           ],
@@ -1496,10 +1501,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796069381060,
-      "to": 1798661381060,
+      "from": 1796071172459,
+      "to": 1798663172459,
       "current": {
-        "totalLeads": 178,
+        "totalLeads": 179,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1530,7 +1535,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            33,
+            34,
             0
           ],
           [
@@ -1627,17 +1632,17 @@
         "byChannel": [
           [
             "Third Party",
-            178,
+            179,
             0
           ]
         ],
-        "attributedLeads": 178,
+        "attributedLeads": 179,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            178,
+            179,
             "newLeads",
             null
           ],
@@ -1761,10 +1766,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790885381060,
-      "to": 1798661381060,
+      "from": 1790887172459,
+      "to": 1798663172459,
       "current": {
-        "totalLeads": 178,
+        "totalLeads": 179,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1795,7 +1800,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            33,
+            34,
             0
           ],
           [
@@ -1892,17 +1897,17 @@
         "byChannel": [
           [
             "Third Party",
-            178,
+            179,
             0
           ]
         ],
-        "attributedLeads": 178,
+        "attributedLeads": 179,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            178,
+            179,
             "newLeads",
             null
           ],
@@ -2027,9 +2032,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798661381060,
+      "to": 1798663172459,
       "current": {
-        "totalLeads": 178,
+        "totalLeads": 179,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2060,7 +2065,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            33,
+            34,
             0
           ],
           [
@@ -2157,17 +2162,17 @@
         "byChannel": [
           [
             "Third Party",
-            178,
+            179,
             0
           ]
         ],
-        "attributedLeads": 178,
+        "attributedLeads": 179,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            178,
+            179,
             "newLeads",
             null
           ],
@@ -2455,9 +2460,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798661381060,
+      "to": 1798663172459,
       "current": {
-        "totalLeads": 178,
+        "totalLeads": 179,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2488,7 +2493,7 @@
         "bySource": [
           [
             "GBP - Orlando",
-            33,
+            34,
             0
           ],
           [
@@ -2585,17 +2590,17 @@
         "byChannel": [
           [
             "Third Party",
-            178,
+            179,
             0
           ]
         ],
-        "attributedLeads": 178,
+        "attributedLeads": 179,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            178,
+            179,
             "newLeads",
             null
           ],
@@ -2885,7 +2890,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T20:09:41.060Z",
+    "checkedAt": "2026-12-30T20:39:32.459Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
