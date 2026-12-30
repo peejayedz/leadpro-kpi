@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:09:01.667Z",
+  "generatedAt": "2026-12-30T17:38:53.745Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798606800000,
-      "to": 1798650541667,
+      "to": 1798652333745,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,21 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Local Services Ads - Palm Beach, FL",
+            2,
+            0
+          ],
+          [
+            "Google Business Profile - West Palm Beach",
+            2,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
+            0
+          ],
+          [
             "Google Ads Extension Number",
             1,
             0
@@ -62,27 +77,22 @@
             "Website Pool - 561",
             1,
             0
-          ],
-          [
-            "Google Business Profile - West Palm Beach",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            7,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 7,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            7,
             "newLeads",
             null
           ],
@@ -125,7 +135,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 6,
+        "totalLeads": 8,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -156,7 +166,12 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            3,
+            4,
+            0
+          ],
+          [
+            "Local Services Ads - Palm Beach, FL",
+            2,
             0
           ],
           [
@@ -168,27 +183,22 @@
             "Google Ads location extensions phone for GBP",
             1,
             0
-          ],
-          [
-            "Local Services Ads - Palm Beach, FL",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            6,
+            8,
             0
           ]
         ],
-        "attributedLeads": 6,
+        "attributedLeads": 8,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            6,
+            8,
             "newLeads",
             null
           ],
@@ -466,9 +476,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798650541667,
+      "to": 1798652333745,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 52,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -499,12 +509,12 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            17,
+            18,
             0
           ],
           [
             "Local Services Ads - Palm Beach, FL",
-            14,
+            16,
             0
           ],
           [
@@ -513,13 +523,13 @@
             0
           ],
           [
-            "Google Ads Extension Number",
+            "Google Ads location extensions phone for GBP",
             4,
             0
           ],
           [
-            "Google Ads location extensions phone for GBP",
-            3,
+            "Google Ads Extension Number",
+            4,
             0
           ],
           [
@@ -531,17 +541,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            52,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 52,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            52,
             "newLeads",
             null
           ],
@@ -584,7 +594,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 30,
+        "totalLeads": 31,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -615,7 +625,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            19,
+            20,
             0
           ],
           [
@@ -637,17 +647,17 @@
         "byChannel": [
           [
             "Third Party",
-            30,
+            31,
             0
           ]
         ],
-        "attributedLeads": 30,
+        "attributedLeads": 31,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            30,
+            31,
             "newLeads",
             null
           ],
@@ -909,10 +919,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798045741667,
-      "to": 1798650541667,
+      "from": 1798047533745,
+      "to": 1798652333745,
       "current": {
-        "totalLeads": 59,
+        "totalLeads": 62,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -948,7 +958,7 @@
           ],
           [
             "Local Services Ads - Palm Beach, FL",
-            14,
+            16,
             0
           ],
           [
@@ -963,7 +973,7 @@
           ],
           [
             "Google Ads location extensions phone for GBP",
-            4,
+            5,
             0
           ],
           [
@@ -975,17 +985,17 @@
         "byChannel": [
           [
             "Third Party",
-            59,
+            62,
             0
           ]
         ],
-        "attributedLeads": 59,
+        "attributedLeads": 62,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            59,
+            62,
             "newLeads",
             null
           ],
@@ -1028,7 +1038,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 78,
+        "totalLeads": 79,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1059,7 +1069,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            49,
+            50,
             0
           ],
           [
@@ -1081,17 +1091,17 @@
         "byChannel": [
           [
             "Third Party",
-            78,
+            79,
             0
           ]
         ],
-        "attributedLeads": 78,
+        "attributedLeads": 79,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            78,
+            79,
             "newLeads",
             null
           ],
@@ -1136,10 +1146,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796058541667,
-      "to": 1798650541667,
+      "from": 1796060333745,
+      "to": 1798652333745,
       "current": {
-        "totalLeads": 218,
+        "totalLeads": 222,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1170,7 +1180,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            133,
+            134,
             0
           ],
           [
@@ -1185,12 +1195,12 @@
           ],
           [
             "Local Services Ads - Palm Beach, FL",
-            14,
+            16,
             0
           ],
           [
             "Google Ads location extensions phone for GBP",
-            7,
+            8,
             0
           ],
           [
@@ -1207,17 +1217,17 @@
         "byChannel": [
           [
             "Third Party",
-            218,
+            222,
             0
           ]
         ],
-        "attributedLeads": 218,
+        "attributedLeads": 222,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            218,
+            222,
             "newLeads",
             null
           ],
@@ -1341,10 +1351,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790874541667,
-      "to": 1798650541667,
+      "from": 1790876333745,
+      "to": 1798652333745,
       "current": {
-        "totalLeads": 218,
+        "totalLeads": 222,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1375,7 +1385,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            133,
+            134,
             0
           ],
           [
@@ -1390,12 +1400,12 @@
           ],
           [
             "Local Services Ads - Palm Beach, FL",
-            14,
+            16,
             0
           ],
           [
             "Google Ads location extensions phone for GBP",
-            7,
+            8,
             0
           ],
           [
@@ -1412,17 +1422,17 @@
         "byChannel": [
           [
             "Third Party",
-            218,
+            222,
             0
           ]
         ],
-        "attributedLeads": 218,
+        "attributedLeads": 222,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            218,
+            222,
             "newLeads",
             null
           ],
@@ -1547,9 +1557,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798650541667,
+      "to": 1798652333745,
       "current": {
-        "totalLeads": 218,
+        "totalLeads": 222,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1580,7 +1590,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            133,
+            134,
             0
           ],
           [
@@ -1595,12 +1605,12 @@
           ],
           [
             "Local Services Ads - Palm Beach, FL",
-            14,
+            16,
             0
           ],
           [
             "Google Ads location extensions phone for GBP",
-            7,
+            8,
             0
           ],
           [
@@ -1617,17 +1627,17 @@
         "byChannel": [
           [
             "Third Party",
-            218,
+            222,
             0
           ]
         ],
-        "attributedLeads": 218,
+        "attributedLeads": 222,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            218,
+            222,
             "newLeads",
             null
           ],
@@ -1915,9 +1925,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798650541667,
+      "to": 1798652333745,
       "current": {
-        "totalLeads": 218,
+        "totalLeads": 222,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1948,7 +1958,7 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            133,
+            134,
             0
           ],
           [
@@ -1963,12 +1973,12 @@
           ],
           [
             "Local Services Ads - Palm Beach, FL",
-            14,
+            16,
             0
           ],
           [
             "Google Ads location extensions phone for GBP",
-            7,
+            8,
             0
           ],
           [
@@ -1985,17 +1995,17 @@
         "byChannel": [
           [
             "Third Party",
-            218,
+            222,
             0
           ]
         ],
-        "attributedLeads": 218,
+        "attributedLeads": 222,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            218,
+            222,
             "newLeads",
             null
           ],
@@ -2297,7 +2307,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T17:09:01.667Z",
+    "checkedAt": "2026-12-30T17:38:53.745Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
