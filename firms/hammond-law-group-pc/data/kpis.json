@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:38:55.697Z",
+  "generatedAt": "2026-12-30T21:09:06.530Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798614000000,
-      "to": 1798663135697,
+      "to": 1798664946530,
       "current": {
         "totalLeads": 15,
         "contacted": 0,
@@ -135,7 +135,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 18,
+        "totalLeads": 21,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -166,12 +166,22 @@
         "bySource": [
           [
             "VA Only",
-            10,
+            11,
             0
           ],
           [
             "Website - Colorado Springs",
             4,
+            0
+          ],
+          [
+            "LSA - Denver",
+            2,
+            0
+          ],
+          [
+            "GMB Colorado Springs",
+            1,
             0
           ],
           [
@@ -188,27 +198,22 @@
             "LSA - Colorado Springs",
             1,
             0
-          ],
-          [
-            "LSA - Denver",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            18,
+            21,
             0
           ]
         ],
-        "attributedLeads": 18,
+        "attributedLeads": 21,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            18,
+            21,
             "newLeads",
             null
           ],
@@ -496,7 +501,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798663135697,
+      "to": 1798664946530,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -1109,8 +1114,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798058335697,
-      "to": 1798663135697,
+      "from": 1798060146530,
+      "to": 1798664946530,
       "current": {
         "totalLeads": 82,
         "contacted": 0,
@@ -1268,7 +1273,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 94,
+        "totalLeads": 93,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1303,13 +1308,13 @@
             0
           ],
           [
-            "Website - Colorado Springs",
+            "LSA - Colorado Springs",
             11,
             0
           ],
           [
-            "LSA - Colorado Springs",
-            11,
+            "Website - Colorado Springs",
+            10,
             0
           ],
           [
@@ -1376,17 +1381,17 @@
         "byChannel": [
           [
             "Third Party",
-            94,
+            93,
             0
           ]
         ],
-        "attributedLeads": 94,
+        "attributedLeads": 93,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            94,
+            93,
             "newLeads",
             null
           ],
@@ -1431,8 +1436,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796071135697,
-      "to": 1798663135697,
+      "from": 1796072946530,
+      "to": 1798664946530,
       "current": {
         "totalLeads": 220,
         "contacted": 0,
@@ -1708,8 +1713,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790887135697,
-      "to": 1798663135697,
+      "from": 1790888946530,
+      "to": 1798664946530,
       "current": {
         "totalLeads": 226,
         "contacted": 0,
@@ -1969,7 +1974,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798663135697,
+      "to": 1798664946530,
       "current": {
         "totalLeads": 220,
         "contacted": 0,
@@ -2426,7 +2431,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798663135697,
+      "to": 1798664946530,
       "current": {
         "totalLeads": 226,
         "contacted": 0,
@@ -2851,7 +2856,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T20:38:55.697Z",
+    "checkedAt": "2026-12-30T21:09:06.530Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
