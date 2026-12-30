@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:07:37.322Z",
+  "generatedAt": "2026-12-30T15:37:47.107Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798610400000,
-      "to": 1798643257322,
+      "to": 1798645067107,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -33,7 +33,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -112,7 +112,7 @@
         "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -184,7 +184,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -268,7 +268,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -351,7 +351,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798437600000,
-      "to": 1798643257322,
+      "to": 1798645067107,
       "current": {
         "totalLeads": 17,
         "contacted": 0,
@@ -362,7 +362,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -451,7 +451,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -560,7 +560,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -669,7 +669,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -796,8 +796,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798038457322,
-      "to": 1798643257322,
+      "from": 1798040267107,
+      "to": 1798645067107,
       "current": {
         "totalLeads": 32,
         "contacted": 0,
@@ -808,7 +808,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -903,7 +903,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 66,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -912,7 +912,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -986,27 +986,22 @@
             "bing / organic",
             1,
             0
-          ],
-          [
-            "mahdavilawfirm.com / referral",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            66,
+            65,
             0
           ]
         ],
-        "attributedLeads": 66,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            66,
+            65,
             "newLeads",
             null
           ],
@@ -1039,8 +1034,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796051257322,
-      "to": 1798643257322,
+      "from": 1796053067107,
+      "to": 1798645067107,
       "current": {
         "totalLeads": 209,
         "contacted": 0,
@@ -1051,7 +1046,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1190,7 +1185,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1317,8 +1312,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790867257322,
-      "to": 1798643257322,
+      "from": 1790869067107,
+      "to": 1798645067107,
       "current": {
         "totalLeads": 393,
         "contacted": 0,
@@ -1329,7 +1324,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1493,7 +1488,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -1576,7 +1571,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1798643257322,
+      "to": 1798645067107,
       "current": {
         "totalLeads": 200,
         "contacted": 0,
@@ -1587,7 +1582,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1726,7 +1721,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1865,7 +1860,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1999,7 +1994,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -2072,7 +2067,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1798643257322,
+      "to": 1798645067107,
       "current": {
         "totalLeads": 393,
         "contacted": 0,
@@ -2083,7 +2078,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 0,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -2247,7 +2242,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2346,7 +2341,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 1,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2440,7 +2435,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": null,
+        "notInPipeline": 4,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2532,7 +2527,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T15:07:37.322Z",
+    "checkedAt": "2026-12-30T15:37:47.107Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
