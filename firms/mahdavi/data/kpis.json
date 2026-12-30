@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:37:42.082Z",
+  "generatedAt": "2026-12-30T15:07:37.322Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798610400000,
-      "to": 1798641462082,
+      "to": 1798643257322,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -33,7 +33,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -112,7 +112,7 @@
         "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -184,7 +184,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -268,7 +268,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -351,7 +351,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798437600000,
-      "to": 1798641462082,
+      "to": 1798643257322,
       "current": {
         "totalLeads": 17,
         "contacted": 0,
@@ -362,7 +362,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -442,7 +442,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 17,
+        "totalLeads": 20,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -451,7 +451,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -473,7 +473,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            7,
+            9,
             0
           ],
           [
@@ -492,6 +492,11 @@
             0
           ],
           [
+            "Google Ads Assets - PMAX Houston",
+            1,
+            0
+          ],
+          [
             "Facebook Ads PI Quiz",
             1,
             0
@@ -500,17 +505,17 @@
         "byChannel": [
           [
             "Third Party",
-            17,
+            20,
             0
           ]
         ],
-        "attributedLeads": 17,
+        "attributedLeads": 20,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            17,
+            20,
             "newLeads",
             null
           ],
@@ -555,7 +560,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -664,7 +669,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -791,10 +796,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798036662082,
-      "to": 1798641462082,
+      "from": 1798038457322,
+      "to": 1798643257322,
       "current": {
-        "totalLeads": 35,
+        "totalLeads": 32,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -803,7 +808,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -825,7 +830,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            18,
+            16,
             0
           ],
           [
@@ -852,27 +857,22 @@
             "(direct)",
             1,
             0
-          ],
-          [
-            "Google Ads Assets - PMAX Houston",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            35,
+            32,
             0
           ]
         ],
-        "attributedLeads": 35,
+        "attributedLeads": 32,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            35,
+            32,
             "newLeads",
             null
           ],
@@ -903,7 +903,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 63,
+        "totalLeads": 66,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -912,7 +912,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -934,7 +934,7 @@
         "bySource": [
           [
             "Google Business Profile - Houston",
-            23,
+            25,
             0
           ],
           [
@@ -955,6 +955,11 @@
           [
             "Facebook Ads PI Quiz",
             3,
+            0
+          ],
+          [
+            "Google Ads Assets - PMAX Houston",
+            1,
             0
           ],
           [
@@ -991,17 +996,17 @@
         "byChannel": [
           [
             "Third Party",
-            63,
+            66,
             0
           ]
         ],
-        "attributedLeads": 63,
+        "attributedLeads": 66,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            63,
+            66,
             "newLeads",
             null
           ],
@@ -1034,10 +1039,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796049462082,
-      "to": 1798641462082,
+      "from": 1796051257322,
+      "to": 1798643257322,
       "current": {
-        "totalLeads": 210,
+        "totalLeads": 209,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1046,7 +1051,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1098,7 +1103,7 @@
           ],
           [
             "Google Ads Assets",
-            6,
+            5,
             0
           ],
           [
@@ -1135,17 +1140,17 @@
         "byChannel": [
           [
             "Third Party",
-            210,
+            209,
             0
           ]
         ],
-        "attributedLeads": 210,
+        "attributedLeads": 209,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            210,
+            209,
             "newLeads",
             null
           ],
@@ -1176,7 +1181,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 182,
+        "totalLeads": 183,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1185,7 +1190,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1217,7 +1222,7 @@
           ],
           [
             "Google Ads Assets",
-            9,
+            10,
             0
           ],
           [
@@ -1249,7 +1254,7 @@
         "byChannel": [
           [
             "Third Party",
-            172,
+            173,
             0
           ],
           [
@@ -1273,13 +1278,13 @@
             0
           ]
         ],
-        "attributedLeads": 182,
+        "attributedLeads": 183,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            182,
+            183,
             "newLeads",
             null
           ],
@@ -1312,8 +1317,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790865462082,
-      "to": 1798641462082,
+      "from": 1790867257322,
+      "to": 1798643257322,
       "current": {
         "totalLeads": 393,
         "contacted": 0,
@@ -1324,7 +1329,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1488,7 +1493,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 1,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -1571,7 +1576,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796104800000,
-      "to": 1798641462082,
+      "to": 1798643257322,
       "current": {
         "totalLeads": 200,
         "contacted": 0,
@@ -1582,7 +1587,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1712,7 +1717,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 182,
+        "totalLeads": 183,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1721,7 +1726,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1753,7 +1758,7 @@
           ],
           [
             "Google Ads Assets",
-            9,
+            10,
             0
           ],
           [
@@ -1785,7 +1790,7 @@
         "byChannel": [
           [
             "Third Party",
-            172,
+            173,
             0
           ],
           [
@@ -1809,13 +1814,13 @@
             0
           ]
         ],
-        "attributedLeads": 182,
+        "attributedLeads": 183,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            182,
+            183,
             "newLeads",
             null
           ],
@@ -1860,7 +1865,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -1994,7 +1999,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -2067,7 +2072,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790830800000,
-      "to": 1798641462082,
+      "to": 1798643257322,
       "current": {
         "totalLeads": 393,
         "contacted": 0,
@@ -2078,7 +2083,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 0,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": null,
         "turnedAway": 0,
@@ -2242,7 +2247,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 1,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2341,7 +2346,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 1,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2435,7 +2440,7 @@
         "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
-        "notInPipeline": 4,
+        "notInPipeline": null,
         "qualified": 0,
         "qualifiedPct": 0,
         "turnedAway": 0,
@@ -2527,7 +2532,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-30T14:37:42.082Z",
+    "checkedAt": "2026-12-30T15:07:37.322Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
