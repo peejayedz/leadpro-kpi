@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:39:27.106Z",
+  "generatedAt": "2026-12-31T18:09:18.000Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798693200000,
-      "to": 1798738767106,
+      "to": 1798740558000,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 10,
+        "totalLeads": 11,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -160,6 +160,11 @@
             0
           ],
           [
+            "GBP - Davenport",
+            2,
+            0
+          ],
+          [
             "GBP - Orlando",
             2,
             0
@@ -183,27 +188,22 @@
             "GBP - Bradenton",
             1,
             0
-          ],
-          [
-            "GBP - Davenport",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            10,
+            11,
             0
           ]
         ],
-        "attributedLeads": 10,
+        "attributedLeads": 11,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            10,
+            11,
             "newLeads",
             null
           ],
@@ -511,7 +511,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798738767106,
+      "to": 1798740558000,
       "current": {
         "totalLeads": 52,
         "contacted": 0,
@@ -1149,8 +1149,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798133967106,
-      "to": 1798738767106,
+      "from": 1798135758000,
+      "to": 1798740558000,
       "current": {
         "totalLeads": 64,
         "contacted": 0,
@@ -1313,7 +1313,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 94,
+        "totalLeads": 93,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1388,17 +1388,17 @@
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            4,
-            0
-          ],
-          [
             "GBP - Tampa",
             3,
             0
           ],
           [
             "(direct)",
+            3,
+            0
+          ],
+          [
+            "Google Ads Assets - PMAX Only",
             3,
             0
           ],
@@ -1426,17 +1426,17 @@
         "byChannel": [
           [
             "Third Party",
-            94,
+            93,
             0
           ]
         ],
-        "attributedLeads": 94,
+        "attributedLeads": 93,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            94,
+            93,
             "newLeads",
             null
           ],
@@ -1481,8 +1481,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796146767106,
-      "to": 1798738767106,
+      "from": 1796148558000,
+      "to": 1798740558000,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -1746,8 +1746,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790962767106,
-      "to": 1798738767106,
+      "from": 1790964558000,
+      "to": 1798740558000,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -2012,7 +2012,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798738767106,
+      "to": 1798740558000,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -2440,7 +2440,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798738767106,
+      "to": 1798740558000,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -2870,7 +2870,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T17:39:27.106Z",
+    "checkedAt": "2026-12-31T18:09:18.000Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
