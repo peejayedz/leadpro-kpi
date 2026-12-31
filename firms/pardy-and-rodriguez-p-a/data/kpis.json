@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:09:18.000Z",
+  "generatedAt": "2026-12-31T18:38:54.288Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798693200000,
-      "to": 1798740558000,
+      "to": 1798742334288,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 11,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -160,6 +160,11 @@
             0
           ],
           [
+            "GBP - Bradenton",
+            2,
+            0
+          ],
+          [
             "GBP - Davenport",
             2,
             0
@@ -183,27 +188,22 @@
             "GBP - Kissimmee",
             1,
             0
-          ],
-          [
-            "GBP - Bradenton",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            11,
+            12,
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 12,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
@@ -511,7 +511,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798740558000,
+      "to": 1798742334288,
       "current": {
         "totalLeads": 52,
         "contacted": 0,
@@ -1149,8 +1149,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798135758000,
-      "to": 1798740558000,
+      "from": 1798137534288,
+      "to": 1798742334288,
       "current": {
         "totalLeads": 64,
         "contacted": 0,
@@ -1313,7 +1313,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 93,
+        "totalLeads": 91,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1393,18 +1393,18 @@
             0
           ],
           [
-            "(direct)",
-            3,
-            0
-          ],
-          [
             "Google Ads Assets - PMAX Only",
             3,
             0
           ],
           [
-            "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
+            "(direct)",
             2,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP - Orlando/Kissimmee/Poinciana",
+            1,
             0
           ],
           [
@@ -1426,17 +1426,17 @@
         "byChannel": [
           [
             "Third Party",
-            93,
+            91,
             0
           ]
         ],
-        "attributedLeads": 93,
+        "attributedLeads": 91,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            93,
+            91,
             "newLeads",
             null
           ],
@@ -1481,8 +1481,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796148558000,
-      "to": 1798740558000,
+      "from": 1796150334288,
+      "to": 1798742334288,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -1746,8 +1746,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790964558000,
-      "to": 1798740558000,
+      "from": 1790966334288,
+      "to": 1798742334288,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -2012,7 +2012,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798740558000,
+      "to": 1798742334288,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -2440,7 +2440,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798740558000,
+      "to": 1798742334288,
       "current": {
         "totalLeads": 186,
         "contacted": 0,
@@ -2870,7 +2870,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T18:09:18.000Z",
+    "checkedAt": "2026-12-31T18:38:54.288Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
