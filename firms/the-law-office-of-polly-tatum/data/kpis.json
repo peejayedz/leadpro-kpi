@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:08:36.385Z",
+  "generatedAt": "2026-12-31T14:38:40.850Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798693200000,
-      "to": 1798726116385,
+      "to": 1798727920850,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -115,7 +115,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -145,6 +145,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Justia",
             1,
             0
@@ -163,17 +168,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -461,7 +466,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798726116385,
+      "to": 1798727920850,
       "current": {
         "totalLeads": 44,
         "contacted": 0,
@@ -999,8 +1004,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798121316385,
-      "to": 1798726116385,
+      "from": 1798123120850,
+      "to": 1798727920850,
       "current": {
         "totalLeads": 52,
         "contacted": 0,
@@ -1281,8 +1286,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796134116385,
-      "to": 1798726116385,
+      "from": 1796135920850,
+      "to": 1798727920850,
       "current": {
         "totalLeads": 129,
         "contacted": 0,
@@ -1526,8 +1531,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790950116385,
-      "to": 1798726116385,
+      "from": 1790951920850,
+      "to": 1798727920850,
       "current": {
         "totalLeads": 129,
         "contacted": 0,
@@ -1772,7 +1777,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798726116385,
+      "to": 1798727920850,
       "current": {
         "totalLeads": 129,
         "contacted": 0,
@@ -2180,7 +2185,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798726116385,
+      "to": 1798727920850,
       "current": {
         "totalLeads": 129,
         "contacted": 0,
@@ -2602,7 +2607,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T14:08:36.385Z",
+    "checkedAt": "2026-12-31T14:38:40.850Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
