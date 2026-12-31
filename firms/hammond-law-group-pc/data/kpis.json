@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:08:40.392Z",
+  "generatedAt": "2026-12-31T20:38:36.227Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798700400000,
-      "to": 1798747720392,
+      "to": 1798749516227,
       "current": {
         "totalLeads": 12,
         "contacted": 0,
@@ -145,7 +145,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 13,
+        "totalLeads": 15,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -176,7 +176,12 @@
         "bySource": [
           [
             "VA Only",
-            7,
+            8,
+            0
+          ],
+          [
+            "GMB Colorado Springs",
+            2,
             0
           ],
           [
@@ -193,27 +198,22 @@
             "3 Year Review",
             1,
             0
-          ],
-          [
-            "GMB Colorado Springs",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            13,
+            15,
             0
           ]
         ],
-        "attributedLeads": 13,
+        "attributedLeads": 15,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            13,
+            15,
             "newLeads",
             null
           ],
@@ -501,7 +501,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798747720392,
+      "to": 1798749516227,
       "current": {
         "totalLeads": 82,
         "contacted": 0,
@@ -1129,8 +1129,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798142920392,
-      "to": 1798747720392,
+      "from": 1798144716227,
+      "to": 1798749516227,
       "current": {
         "totalLeads": 90,
         "contacted": 0,
@@ -1293,7 +1293,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 92,
+        "totalLeads": 89,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1324,7 +1324,7 @@
         "bySource": [
           [
             "VA Only",
-            34,
+            33,
             0
           ],
           [
@@ -1343,12 +1343,12 @@
             0
           ],
           [
-            "Google Ads Assets - Colorado Springs",
-            7,
+            "Direct Mail",
+            5,
             0
           ],
           [
-            "Direct Mail",
+            "Google Ads Assets - Colorado Springs",
             5,
             0
           ],
@@ -1396,17 +1396,17 @@
         "byChannel": [
           [
             "Third Party",
-            92,
+            89,
             0
           ]
         ],
-        "attributedLeads": 92,
+        "attributedLeads": 89,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            92,
+            89,
             "newLeads",
             null
           ],
@@ -1451,8 +1451,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796155720392,
-      "to": 1798747720392,
+      "from": 1796157516227,
+      "to": 1798749516227,
       "current": {
         "totalLeads": 236,
         "contacted": 0,
@@ -1728,8 +1728,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790971720392,
-      "to": 1798747720392,
+      "from": 1790973516227,
+      "to": 1798749516227,
       "current": {
         "totalLeads": 243,
         "contacted": 0,
@@ -1989,7 +1989,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798747720392,
+      "to": 1798749516227,
       "current": {
         "totalLeads": 237,
         "contacted": 0,
@@ -2446,7 +2446,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798747720392,
+      "to": 1798749516227,
       "current": {
         "totalLeads": 243,
         "contacted": 0,
@@ -2871,7 +2871,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T20:08:40.392Z",
+    "checkedAt": "2026-12-31T20:38:36.227Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
