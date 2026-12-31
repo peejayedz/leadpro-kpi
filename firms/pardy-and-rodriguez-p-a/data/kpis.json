@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:09:05.151Z",
+  "generatedAt": "2026-12-31T19:38:59.996Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798693200000,
-      "to": 1798744145151,
+      "to": 1798745939996,
       "current": {
         "totalLeads": 4,
         "contacted": 0,
@@ -130,7 +130,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 12,
+        "totalLeads": 14,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -160,6 +160,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Davenport",
+            3,
+            0
+          ],
+          [
             "Website Pool - New English",
             3,
             0
@@ -170,13 +175,13 @@
             0
           ],
           [
-            "GBP - Davenport",
+            "GBP - Orlando",
             2,
             0
           ],
           [
-            "GBP - Orlando",
-            2,
+            "GBP - Deltona",
+            1,
             0
           ],
           [
@@ -198,17 +203,17 @@
         "byChannel": [
           [
             "Third Party",
-            12,
+            14,
             0
           ]
         ],
-        "attributedLeads": 12,
+        "attributedLeads": 14,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            12,
+            14,
             "newLeads",
             null
           ],
@@ -516,7 +521,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798744145151,
+      "to": 1798745939996,
       "current": {
         "totalLeads": 53,
         "contacted": 0,
@@ -1154,8 +1159,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798139345151,
-      "to": 1798744145151,
+      "from": 1798141139996,
+      "to": 1798745939996,
       "current": {
         "totalLeads": 64,
         "contacted": 0,
@@ -1318,7 +1323,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 91,
+        "totalLeads": 90,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1364,7 +1369,7 @@
           ],
           [
             "GBP - Davenport",
-            10,
+            9,
             0
           ],
           [
@@ -1431,17 +1436,17 @@
         "byChannel": [
           [
             "Third Party",
-            91,
+            90,
             0
           ]
         ],
-        "attributedLeads": 91,
+        "attributedLeads": 90,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            91,
+            90,
             "newLeads",
             null
           ],
@@ -1486,8 +1491,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796152145151,
-      "to": 1798744145151,
+      "from": 1796153939996,
+      "to": 1798745939996,
       "current": {
         "totalLeads": 187,
         "contacted": 0,
@@ -1751,8 +1756,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790968145151,
-      "to": 1798744145151,
+      "from": 1790969939996,
+      "to": 1798745939996,
       "current": {
         "totalLeads": 187,
         "contacted": 0,
@@ -2017,7 +2022,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798744145151,
+      "to": 1798745939996,
       "current": {
         "totalLeads": 187,
         "contacted": 0,
@@ -2445,7 +2450,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798744145151,
+      "to": 1798745939996,
       "current": {
         "totalLeads": 187,
         "contacted": 0,
@@ -2875,7 +2880,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T19:09:05.151Z",
+    "checkedAt": "2026-12-31T19:38:59.996Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
