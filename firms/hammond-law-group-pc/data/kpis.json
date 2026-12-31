@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:38:43.968Z",
+  "generatedAt": "2026-12-31T15:08:51.518Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798700400000,
-      "to": 1798727923968,
+      "to": 1798729731518,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "LFMP Newsletter",
+            1,
+            0
+          ],
+          [
             "LSA - Colorado Springs",
             1,
             0
@@ -72,17 +77,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -125,13 +130,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -150,18 +155,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "VA Only",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -449,9 +466,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798727923968,
+      "to": 1798729731518,
       "current": {
-        "totalLeads": 73,
+        "totalLeads": 74,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -516,6 +533,11 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -539,17 +561,17 @@
         "byChannel": [
           [
             "Third Party",
-            73,
+            74,
             0
           ]
         ],
-        "attributedLeads": 73,
+        "attributedLeads": 74,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            73,
+            74,
             "newLeads",
             null
           ],
@@ -1072,10 +1094,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798123123968,
-      "to": 1798727923968,
+      "from": 1798124931518,
+      "to": 1798729731518,
       "current": {
-        "totalLeads": 84,
+        "totalLeads": 85,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1145,6 +1167,11 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            1,
+            0
+          ],
+          [
             "3 Year Review",
             1,
             0
@@ -1178,17 +1205,17 @@
         "byChannel": [
           [
             "Third Party",
-            84,
+            85,
             0
           ]
         ],
-        "attributedLeads": 84,
+        "attributedLeads": 85,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            84,
+            85,
             "newLeads",
             null
           ],
@@ -1394,10 +1421,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796135923968,
-      "to": 1798727923968,
+      "from": 1796137731518,
+      "to": 1798729731518,
       "current": {
-        "totalLeads": 228,
+        "totalLeads": 229,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1482,17 +1509,17 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            4,
+            0
+          ],
+          [
             "google / organic",
             4,
             0
           ],
           [
             "3 Year Review",
-            3,
-            0
-          ],
-          [
-            "LFMP Newsletter",
             3,
             0
           ],
@@ -1520,17 +1547,17 @@
         "byChannel": [
           [
             "Third Party",
-            228,
+            229,
             0
           ]
         ],
-        "attributedLeads": 228,
+        "attributedLeads": 229,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            228,
+            229,
             "newLeads",
             null
           ],
@@ -1671,10 +1698,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790951923968,
-      "to": 1798727923968,
+      "from": 1790953731518,
+      "to": 1798729731518,
       "current": {
-        "totalLeads": 234,
+        "totalLeads": 235,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1759,17 +1786,17 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            4,
+            0
+          ],
+          [
             "google / organic",
             4,
             0
           ],
           [
             "3 Year Review",
-            3,
-            0
-          ],
-          [
-            "LFMP Newsletter",
             3,
             0
           ],
@@ -1797,17 +1824,17 @@
         "byChannel": [
           [
             "Third Party",
-            234,
+            235,
             0
           ]
         ],
-        "attributedLeads": 234,
+        "attributedLeads": 235,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            234,
+            235,
             "newLeads",
             null
           ],
@@ -1932,9 +1959,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798727923968,
+      "to": 1798729731518,
       "current": {
-        "totalLeads": 228,
+        "totalLeads": 229,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2019,17 +2046,17 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            4,
+            0
+          ],
+          [
             "google / organic",
             4,
             0
           ],
           [
             "3 Year Review",
-            3,
-            0
-          ],
-          [
-            "LFMP Newsletter",
             3,
             0
           ],
@@ -2057,17 +2084,17 @@
         "byChannel": [
           [
             "Third Party",
-            228,
+            229,
             0
           ]
         ],
-        "attributedLeads": 228,
+        "attributedLeads": 229,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            228,
+            229,
             "newLeads",
             null
           ],
@@ -2389,9 +2416,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798727923968,
+      "to": 1798729731518,
       "current": {
-        "totalLeads": 234,
+        "totalLeads": 235,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2476,17 +2503,17 @@
             0
           ],
           [
+            "LFMP Newsletter",
+            4,
+            0
+          ],
+          [
             "google / organic",
             4,
             0
           ],
           [
             "3 Year Review",
-            3,
-            0
-          ],
-          [
-            "LFMP Newsletter",
             3,
             0
           ],
@@ -2514,17 +2541,17 @@
         "byChannel": [
           [
             "Third Party",
-            234,
+            235,
             0
           ]
         ],
-        "attributedLeads": 234,
+        "attributedLeads": 235,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            234,
+            235,
             "newLeads",
             null
           ],
@@ -2814,7 +2841,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T14:38:43.968Z",
+    "checkedAt": "2026-12-31T15:08:51.518Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
