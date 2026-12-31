@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:37:23.614Z",
+  "generatedAt": "2026-12-31T17:07:26.982Z",
   "location": "Emery Law Office",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798693200000,
-      "to": 1798735043614,
+      "to": 1798736846982,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "Google Business Profile - Louisville",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -404,9 +409,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798735043614,
+      "to": 1798736846982,
       "current": {
-        "totalLeads": 11,
+        "totalLeads": 12,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -441,6 +446,11 @@
             0
           ],
           [
+            "Google Ads Extension Number",
+            2,
+            0
+          ],
+          [
             "(direct)",
             2,
             0
@@ -459,27 +469,22 @@
             "search.brave.com / referral",
             1,
             0
-          ],
-          [
-            "Google Ads Extension Number",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            11,
+            12,
             0
           ]
         ],
-        "attributedLeads": 11,
+        "attributedLeads": 12,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            11,
+            12,
             "newLeads",
             null
           ],
@@ -847,10 +852,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798130243614,
-      "to": 1798735043614,
+      "from": 1798132046982,
+      "to": 1798736846982,
       "current": {
-        "totalLeads": 12,
+        "totalLeads": 13,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -890,6 +895,11 @@
             0
           ],
           [
+            "Google Ads Extension Number",
+            2,
+            0
+          ],
+          [
             "google / organic",
             1,
             0
@@ -903,27 +913,22 @@
             "search.brave.com / referral",
             1,
             0
-          ],
-          [
-            "Google Ads Extension Number",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            12,
+            13,
             0
           ]
         ],
-        "attributedLeads": 12,
+        "attributedLeads": 13,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            12,
+            13,
             "newLeads",
             null
           ],
@@ -1074,8 +1079,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796143043614,
-      "to": 1798735043614,
+      "from": 1796144846982,
+      "to": 1798736846982,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -1108,12 +1113,12 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            37,
+            36,
             0
           ],
           [
             "Google Ads Extension Number",
-            9,
+            10,
             0
           ],
           [
@@ -1198,7 +1203,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 24,
+        "totalLeads": 25,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1229,7 +1234,7 @@
         "bySource": [
           [
             "Google Business Profile - Louisville",
-            11,
+            12,
             0
           ],
           [
@@ -1251,17 +1256,17 @@
         "byChannel": [
           [
             "Third Party",
-            24,
+            25,
             0
           ]
         ],
-        "attributedLeads": 24,
+        "attributedLeads": 25,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            24,
+            25,
             "newLeads",
             null
           ],
@@ -1306,10 +1311,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790959043614,
-      "to": 1798735043614,
+      "from": 1790960846982,
+      "to": 1798736846982,
       "current": {
-        "totalLeads": 89,
+        "totalLeads": 90,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1345,7 +1350,7 @@
           ],
           [
             "Google Ads Extension Number",
-            13,
+            14,
             0
           ],
           [
@@ -1377,17 +1382,17 @@
         "byChannel": [
           [
             "Third Party",
-            89,
+            90,
             0
           ]
         ],
-        "attributedLeads": 89,
+        "attributedLeads": 90,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            89,
+            90,
             "newLeads",
             null
           ],
@@ -1512,9 +1517,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798735043614,
+      "to": 1798736846982,
       "current": {
-        "totalLeads": 67,
+        "totalLeads": 68,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1550,7 +1555,7 @@
           ],
           [
             "Google Ads Extension Number",
-            11,
+            12,
             0
           ],
           [
@@ -1582,17 +1587,17 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            68,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 68,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            68,
             "newLeads",
             null
           ],
@@ -1934,9 +1939,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798735043614,
+      "to": 1798736846982,
       "current": {
-        "totalLeads": 89,
+        "totalLeads": 90,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1972,7 +1977,7 @@
           ],
           [
             "Google Ads Extension Number",
-            13,
+            14,
             0
           ],
           [
@@ -2004,17 +2009,17 @@
         "byChannel": [
           [
             "Third Party",
-            89,
+            90,
             0
           ]
         ],
-        "attributedLeads": 89,
+        "attributedLeads": 90,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            89,
+            90,
             "newLeads",
             null
           ],
@@ -2304,7 +2309,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T16:37:23.614Z",
+    "checkedAt": "2026-12-31T17:07:26.982Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
