@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:08:09.823Z",
+  "generatedAt": "2026-12-31T17:38:22.926Z",
   "location": "Asghar Law",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798693200000,
-      "to": 1798736889823,
+      "to": 1798738702926,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -115,7 +115,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 7,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -145,6 +145,21 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Local Services Ads - Palm Beach, FL",
+            2,
+            0
+          ],
+          [
+            "Google Business Profile - West Palm Beach",
+            2,
+            0
+          ],
+          [
+            "Google Ads location extensions phone for GBP",
+            1,
+            0
+          ],
+          [
             "Google Ads Extension Number",
             1,
             0
@@ -153,27 +168,22 @@
             "Website Pool - 561",
             1,
             0
-          ],
-          [
-            "Google Business Profile - West Palm Beach",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            7,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 7,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            7,
             "newLeads",
             null
           ],
@@ -451,7 +461,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798736889823,
+      "to": 1798738702926,
       "current": {
         "totalLeads": 60,
         "contacted": 0,
@@ -894,8 +904,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798132089823,
-      "to": 1798736889823,
+      "from": 1798133902926,
+      "to": 1798738702926,
       "current": {
         "totalLeads": 65,
         "contacted": 0,
@@ -1013,7 +1023,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 67,
+        "totalLeads": 65,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1044,12 +1054,12 @@
         "bySource": [
           [
             "Google Business Profile - West Palm Beach",
-            38,
+            37,
             0
           ],
           [
             "Website Pool - 561",
-            18,
+            17,
             0
           ],
           [
@@ -1066,17 +1076,17 @@
         "byChannel": [
           [
             "Third Party",
-            67,
+            65,
             0
           ]
         ],
-        "attributedLeads": 67,
+        "attributedLeads": 65,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            67,
+            65,
             "newLeads",
             null
           ],
@@ -1121,8 +1131,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796144889823,
-      "to": 1798736889823,
+      "from": 1796146702926,
+      "to": 1798738702926,
       "current": {
         "totalLeads": 230,
         "contacted": 0,
@@ -1326,8 +1336,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790960889823,
-      "to": 1798736889823,
+      "from": 1790962702926,
+      "to": 1798738702926,
       "current": {
         "totalLeads": 230,
         "contacted": 0,
@@ -1532,7 +1542,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798736889823,
+      "to": 1798738702926,
       "current": {
         "totalLeads": 230,
         "contacted": 0,
@@ -1900,7 +1910,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798736889823,
+      "to": 1798738702926,
       "current": {
         "totalLeads": 230,
         "contacted": 0,
@@ -2282,7 +2292,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T17:08:09.823Z",
+    "checkedAt": "2026-12-31T17:38:22.926Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
