@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:07:38.149Z",
+  "generatedAt": "2026-12-31T16:37:27.559Z",
   "location": "Hedayati Law Group, P.C",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798693200000,
-      "to": 1798733258149,
+      "to": 1798735047559,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Website Number Pool",
+            2,
+            0
+          ],
+          [
             "paid / facebook",
             1,
             0
@@ -62,27 +67,22 @@
             "Google Ads Call Extension",
             1,
             0
-          ],
-          [
-            "Website Number Pool",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -125,7 +125,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 2,
+        "totalLeads": 5,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -156,6 +156,16 @@
         "bySource": [
           [
             "Google Local Services Ads",
+            2,
+            0
+          ],
+          [
+            "facebook / cpc",
+            1,
+            0
+          ],
+          [
+            "Website Number Pool",
             1,
             0
           ],
@@ -168,17 +178,17 @@
         "byChannel": [
           [
             "Third Party",
-            2,
+            5,
             0
           ]
         ],
-        "attributedLeads": 2,
+        "attributedLeads": 5,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            2,
+            5,
             "newLeads",
             null
           ],
@@ -436,9 +446,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798733258149,
+      "to": 1798735047559,
       "current": {
-        "totalLeads": 33,
+        "totalLeads": 34,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -474,7 +484,7 @@
           ],
           [
             "Website Number Pool",
-            7,
+            8,
             0
           ],
           [
@@ -506,17 +516,17 @@
         "byChannel": [
           [
             "Third Party",
-            33,
+            34,
             0
           ]
         ],
-        "attributedLeads": 33,
+        "attributedLeads": 34,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            33,
+            34,
             "newLeads",
             null
           ],
@@ -994,10 +1004,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798128458149,
-      "to": 1798733258149,
+      "from": 1798130247559,
+      "to": 1798735047559,
       "current": {
-        "totalLeads": 48,
+        "totalLeads": 49,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1033,7 +1043,7 @@
           ],
           [
             "Website Number Pool",
-            9,
+            10,
             0
           ],
           [
@@ -1070,17 +1080,17 @@
         "byChannel": [
           [
             "Third Party",
-            48,
+            49,
             0
           ]
         ],
-        "attributedLeads": 48,
+        "attributedLeads": 49,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            48,
+            49,
             "newLeads",
             null
           ],
@@ -1271,10 +1281,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796141258149,
-      "to": 1798733258149,
+      "from": 1796143047559,
+      "to": 1798735047559,
       "current": {
-        "totalLeads": 127,
+        "totalLeads": 128,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1310,7 +1320,7 @@
           ],
           [
             "Website Number Pool",
-            32,
+            33,
             0
           ],
           [
@@ -1377,17 +1387,17 @@
         "byChannel": [
           [
             "Third Party",
-            127,
+            128,
             0
           ]
         ],
-        "attributedLeads": 127,
+        "attributedLeads": 128,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            127,
+            128,
             "newLeads",
             null
           ],
@@ -1511,10 +1521,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790957258149,
-      "to": 1798733258149,
+      "from": 1790959047559,
+      "to": 1798735047559,
       "current": {
-        "totalLeads": 127,
+        "totalLeads": 128,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1550,7 +1560,7 @@
           ],
           [
             "Website Number Pool",
-            32,
+            33,
             0
           ],
           [
@@ -1617,17 +1627,17 @@
         "byChannel": [
           [
             "Third Party",
-            127,
+            128,
             0
           ]
         ],
-        "attributedLeads": 127,
+        "attributedLeads": 128,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            127,
+            128,
             "newLeads",
             null
           ],
@@ -1752,9 +1762,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796101200000,
-      "to": 1798733258149,
+      "to": 1798735047559,
       "current": {
-        "totalLeads": 127,
+        "totalLeads": 128,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1790,7 +1800,7 @@
           ],
           [
             "Website Number Pool",
-            32,
+            33,
             0
           ],
           [
@@ -1857,17 +1867,17 @@
         "byChannel": [
           [
             "Third Party",
-            127,
+            128,
             0
           ]
         ],
-        "attributedLeads": 127,
+        "attributedLeads": 128,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            127,
+            128,
             "newLeads",
             null
           ],
@@ -2155,9 +2165,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790827200000,
-      "to": 1798733258149,
+      "to": 1798735047559,
       "current": {
-        "totalLeads": 127,
+        "totalLeads": 128,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2193,7 +2203,7 @@
           ],
           [
             "Website Number Pool",
-            32,
+            33,
             0
           ],
           [
@@ -2260,17 +2270,17 @@
         "byChannel": [
           [
             "Third Party",
-            127,
+            128,
             0
           ]
         ],
-        "attributedLeads": 127,
+        "attributedLeads": 128,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            127,
+            128,
             "newLeads",
             null
           ],
@@ -2560,7 +2570,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T16:07:38.149Z",
+    "checkedAt": "2026-12-31T16:37:27.559Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

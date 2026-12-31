@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:08:37.736Z",
+  "generatedAt": "2026-12-31T16:38:54.106Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798700400000,
-      "to": 1798733317736,
+      "to": 1798735134106,
       "current": {
-        "totalLeads": 6,
+        "totalLeads": 8,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -55,6 +55,11 @@
         "bySource": [
           [
             "VA Only",
+            2,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             1,
             0
           ],
@@ -87,17 +92,17 @@
         "byChannel": [
           [
             "Third Party",
-            6,
+            8,
             0
           ]
         ],
-        "attributedLeads": 6,
+        "attributedLeads": 8,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            6,
+            8,
             "newLeads",
             null
           ],
@@ -388,12 +393,12 @@
         "bySource": [
           [
             "VA Only",
-            14,
+            13,
             0
           ],
           [
             "Website - Colorado Springs",
-            3,
+            4,
             0
           ],
           [
@@ -481,9 +486,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798733317736,
+      "to": 1798735134106,
       "current": {
-        "totalLeads": 76,
+        "totalLeads": 78,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -518,12 +523,12 @@
             0
           ],
           [
-            "Google Ads Assets - Colorado Springs",
-            6,
+            "Website - Colorado Springs",
+            8,
             0
           ],
           [
-            "Website - Colorado Springs",
+            "Google Ads Assets - Colorado Springs",
             6,
             0
           ],
@@ -576,17 +581,17 @@
         "byChannel": [
           [
             "Third Party",
-            76,
+            78,
             0
           ]
         ],
-        "attributedLeads": 76,
+        "attributedLeads": 78,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            76,
+            78,
             "newLeads",
             null
           ],
@@ -1109,10 +1114,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798128517736,
-      "to": 1798733317736,
+      "from": 1798130334106,
+      "to": 1798735134106,
       "current": {
-        "totalLeads": 86,
+        "totalLeads": 88,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1148,7 +1153,7 @@
           ],
           [
             "Website - Colorado Springs",
-            9,
+            11,
             0
           ],
           [
@@ -1220,17 +1225,17 @@
         "byChannel": [
           [
             "Third Party",
-            86,
+            88,
             0
           ]
         ],
-        "attributedLeads": 86,
+        "attributedLeads": 88,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            86,
+            88,
             "newLeads",
             null
           ],
@@ -1273,7 +1278,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 96,
+        "totalLeads": 95,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1371,27 +1376,22 @@
             "Google My Business - Denver",
             1,
             0
-          ],
-          [
-            "bing / organic",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            96,
+            95,
             0
           ]
         ],
-        "attributedLeads": 96,
+        "attributedLeads": 95,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            96,
+            95,
             "newLeads",
             null
           ],
@@ -1436,10 +1436,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796141317736,
-      "to": 1798733317736,
+      "from": 1796143134106,
+      "to": 1798735134106,
       "current": {
-        "totalLeads": 231,
+        "totalLeads": 233,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1475,7 +1475,7 @@
           ],
           [
             "Website - Colorado Springs",
-            27,
+            29,
             0
           ],
           [
@@ -1562,17 +1562,17 @@
         "byChannel": [
           [
             "Third Party",
-            231,
+            233,
             0
           ]
         ],
-        "attributedLeads": 231,
+        "attributedLeads": 233,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            231,
+            233,
             "newLeads",
             null
           ],
@@ -1713,10 +1713,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1790957317736,
-      "to": 1798733317736,
+      "from": 1790959134106,
+      "to": 1798735134106,
       "current": {
-        "totalLeads": 237,
+        "totalLeads": 239,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1752,7 +1752,7 @@
           ],
           [
             "Website - Colorado Springs",
-            27,
+            29,
             0
           ],
           [
@@ -1839,17 +1839,17 @@
         "byChannel": [
           [
             "Third Party",
-            237,
+            239,
             0
           ]
         ],
-        "attributedLeads": 237,
+        "attributedLeads": 239,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            237,
+            239,
             "newLeads",
             null
           ],
@@ -1974,9 +1974,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1796108400000,
-      "to": 1798733317736,
+      "to": 1798735134106,
       "current": {
-        "totalLeads": 231,
+        "totalLeads": 233,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2012,7 +2012,7 @@
           ],
           [
             "Website - Colorado Springs",
-            27,
+            29,
             0
           ],
           [
@@ -2099,17 +2099,17 @@
         "byChannel": [
           [
             "Third Party",
-            231,
+            233,
             0
           ]
         ],
-        "attributedLeads": 231,
+        "attributedLeads": 233,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            231,
+            233,
             "newLeads",
             null
           ],
@@ -2431,9 +2431,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1790834400000,
-      "to": 1798733317736,
+      "to": 1798735134106,
       "current": {
-        "totalLeads": 237,
+        "totalLeads": 239,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2469,7 +2469,7 @@
           ],
           [
             "Website - Colorado Springs",
-            27,
+            29,
             0
           ],
           [
@@ -2556,17 +2556,17 @@
         "byChannel": [
           [
             "Third Party",
-            237,
+            239,
             0
           ]
         ],
-        "attributedLeads": 237,
+        "attributedLeads": 239,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            237,
+            239,
             "newLeads",
             null
           ],
@@ -2856,7 +2856,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2026-12-31T16:08:37.736Z",
+    "checkedAt": "2026-12-31T16:38:54.106Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
