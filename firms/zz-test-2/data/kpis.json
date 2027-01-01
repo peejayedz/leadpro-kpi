@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:37:29.900Z",
+  "generatedAt": "2027-01-01T05:07:26.536Z",
   "location": "ZZ TEST 2",
   "targets": {
     "leadToSignedPct": 8,
@@ -21,8 +21,8 @@
   "periods": {
     "today": {
       "label": "Today",
-      "from": 1798693200000,
-      "to": 1798778249900,
+      "from": 1798779600000,
+      "to": 1798780046536,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -184,8 +184,8 @@
     },
     "yesterday": {
       "label": "Yesterday",
-      "from": 1798606800000,
-      "to": 1798693200000,
+      "from": 1798693200000,
+      "to": 1798779600000,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -348,7 +348,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798778249900,
+      "to": 1798780046536,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -673,8 +673,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798173449900,
-      "to": 1798778249900,
+      "from": 1798175246536,
+      "to": 1798780046536,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -836,8 +836,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796186249900,
-      "to": 1798778249900,
+      "from": 1796188046536,
+      "to": 1798780046536,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -1011,8 +1011,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791002249900,
-      "to": 1798778249900,
+      "from": 1791004046536,
+      "to": 1798780046536,
       "current": {
         "totalLeads": 3,
         "contacted": 2,
@@ -1186,8 +1186,8 @@
     },
     "thisMonth": {
       "label": "This month",
-      "from": 1796101200000,
-      "to": 1798778249900,
+      "from": 1798779600000,
+      "to": 1798780046536,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -1268,85 +1268,73 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
-        "contacted": 2,
-        "contactRatePct": 66.7,
+        "totalLeads": 0,
+        "contacted": 0,
+        "contactRatePct": null,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": 0,
+        "within5Pct": null,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
-        "qualified": 1,
-        "qualifiedPct": 50,
+        "qualified": 0,
+        "qualifiedPct": null,
         "turnedAway": 0,
         "turnedAwayReasons": [],
-        "consultBooked": 1,
-        "bookRatePct": 100,
-        "bookedPast": 1,
-        "consultHeld": 1,
-        "showRatePct": 100,
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
         "noShows": 0,
-        "noShowPct": 0,
-        "agreementSent": 1,
-        "sentRatePct": 100,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
         "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
+        "signRatePct": null,
+        "leadToSignedPct": null,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [
-          [
-            "Unknown",
-            3,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "CRM UI",
-            3,
-            0
-          ]
-        ],
-        "attributedLeads": 3,
-        "stageMoved": 2,
-        "attributionPct": 100,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
+        "stageMoved": 0,
+        "attributionPct": null,
         "funnel": [
           [
             "New leads",
-            3,
+            0,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            2,
+            0,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            1,
+            0,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            1,
+            0,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            1,
+            0,
             "consultHeld",
             "of booked"
           ],
           [
             "Agreement sent",
-            1,
+            0,
             "agreementSent",
             "of held"
           ],
@@ -1361,100 +1349,9 @@
     },
     "lastMonth": {
       "label": "Last month",
-      "from": 1793505600000,
-      "to": 1796101200000,
+      "from": 1796101200000,
+      "to": 1798779600000,
       "current": {
-        "totalLeads": 3,
-        "contacted": 2,
-        "contactRatePct": 66.7,
-        "speedToLeadAvgMin": null,
-        "speedMeasured": 0,
-        "within5": 0,
-        "within5Pct": 0,
-        "missedCalls": 0,
-        "missedNotReturned": 0,
-        "notInPipeline": 0,
-        "qualified": 1,
-        "qualifiedPct": 50,
-        "turnedAway": 0,
-        "turnedAwayReasons": [],
-        "consultBooked": 1,
-        "bookRatePct": 100,
-        "bookedPast": 1,
-        "consultHeld": 1,
-        "showRatePct": 100,
-        "noShows": 0,
-        "noShowPct": 0,
-        "agreementSent": 1,
-        "sentRatePct": 100,
-        "signed": 0,
-        "signRatePct": 0,
-        "leadToSignedPct": 0,
-        "adSpend": null,
-        "costPerSigned": null,
-        "bySource": [
-          [
-            "Unknown",
-            3,
-            0
-          ]
-        ],
-        "byChannel": [
-          [
-            "CRM UI",
-            3,
-            0
-          ]
-        ],
-        "attributedLeads": 3,
-        "stageMoved": 2,
-        "attributionPct": 100,
-        "funnel": [
-          [
-            "New leads",
-            3,
-            "newLeads",
-            null
-          ],
-          [
-            "Contacted",
-            2,
-            "contacted",
-            "of leads"
-          ],
-          [
-            "Qualified",
-            1,
-            "qualified",
-            "of contacted"
-          ],
-          [
-            "Consult booked",
-            1,
-            "consultBooked",
-            "of qualified"
-          ],
-          [
-            "Consult held",
-            1,
-            "consultHeld",
-            "of booked"
-          ],
-          [
-            "Agreement sent",
-            1,
-            "agreementSent",
-            "of held"
-          ],
-          [
-            "Signed",
-            0,
-            "signed",
-            "of sent"
-          ]
-        ]
-      },
-      "previous": {
         "totalLeads": 0,
         "contacted": 0,
         "contactRatePct": null,
@@ -1532,13 +1429,8 @@
             "of sent"
           ]
         ]
-      }
-    },
-    "thisQuarter": {
-      "label": "This quarter",
-      "from": 1790827200000,
-      "to": 1798778249900,
-      "current": {
+      },
+      "previous": {
         "totalLeads": 3,
         "contacted": 2,
         "contactRatePct": 66.7,
@@ -1618,6 +1510,90 @@
           [
             "Agreement sent",
             1,
+            "agreementSent",
+            "of held"
+          ],
+          [
+            "Signed",
+            0,
+            "signed",
+            "of sent"
+          ]
+        ]
+      }
+    },
+    "thisQuarter": {
+      "label": "This quarter",
+      "from": 1798779600000,
+      "to": 1798780046536,
+      "current": {
+        "totalLeads": 0,
+        "contacted": 0,
+        "contactRatePct": null,
+        "speedToLeadAvgMin": null,
+        "speedMeasured": 0,
+        "within5": 0,
+        "within5Pct": null,
+        "missedCalls": 0,
+        "missedNotReturned": 0,
+        "notInPipeline": 0,
+        "qualified": 0,
+        "qualifiedPct": null,
+        "turnedAway": 0,
+        "turnedAwayReasons": [],
+        "consultBooked": 0,
+        "bookRatePct": null,
+        "bookedPast": 0,
+        "consultHeld": 0,
+        "showRatePct": null,
+        "noShows": 0,
+        "noShowPct": null,
+        "agreementSent": 0,
+        "sentRatePct": null,
+        "signed": 0,
+        "signRatePct": null,
+        "leadToSignedPct": null,
+        "adSpend": null,
+        "costPerSigned": null,
+        "bySource": [],
+        "byChannel": [],
+        "attributedLeads": 0,
+        "stageMoved": 0,
+        "attributionPct": null,
+        "funnel": [
+          [
+            "New leads",
+            0,
+            "newLeads",
+            null
+          ],
+          [
+            "Contacted",
+            0,
+            "contacted",
+            "of leads"
+          ],
+          [
+            "Qualified",
+            0,
+            "qualified",
+            "of contacted"
+          ],
+          [
+            "Consult booked",
+            0,
+            "consultBooked",
+            "of qualified"
+          ],
+          [
+            "Consult held",
+            0,
+            "consultHeld",
+            "of booked"
+          ],
+          [
+            "Agreement sent",
+            0,
             "agreementSent",
             "of held"
           ],
@@ -1711,76 +1687,88 @@
     },
     "lastQuarter": {
       "label": "Last quarter",
-      "from": 1782878400000,
-      "to": 1790827200000,
+      "from": 1790827200000,
+      "to": 1798779600000,
       "current": {
-        "totalLeads": 0,
-        "contacted": 0,
-        "contactRatePct": null,
+        "totalLeads": 3,
+        "contacted": 2,
+        "contactRatePct": 66.7,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
-        "qualified": 0,
-        "qualifiedPct": null,
+        "qualified": 1,
+        "qualifiedPct": 50,
         "turnedAway": 0,
         "turnedAwayReasons": [],
-        "consultBooked": 0,
-        "bookRatePct": null,
-        "bookedPast": 0,
-        "consultHeld": 0,
-        "showRatePct": null,
+        "consultBooked": 1,
+        "bookRatePct": 100,
+        "bookedPast": 1,
+        "consultHeld": 1,
+        "showRatePct": 100,
         "noShows": 0,
-        "noShowPct": null,
-        "agreementSent": 0,
-        "sentRatePct": null,
+        "noShowPct": 0,
+        "agreementSent": 1,
+        "sentRatePct": 100,
         "signed": 0,
-        "signRatePct": null,
-        "leadToSignedPct": null,
+        "signRatePct": 0,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
-        "stageMoved": 0,
-        "attributionPct": null,
+        "bySource": [
+          [
+            "Unknown",
+            3,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "CRM UI",
+            3,
+            0
+          ]
+        ],
+        "attributedLeads": 3,
+        "stageMoved": 2,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            3,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            0,
+            2,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            0,
+            1,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            0,
+            1,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            0,
+            1,
             "consultHeld",
             "of booked"
           ],
           [
             "Agreement sent",
-            0,
+            1,
             "agreementSent",
             "of held"
           ],
@@ -1889,7 +1877,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T04:37:29.900Z",
+    "checkedAt": "2027-01-01T05:07:26.536Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
