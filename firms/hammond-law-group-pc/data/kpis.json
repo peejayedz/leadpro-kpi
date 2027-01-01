@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:08:43.077Z",
+  "generatedAt": "2027-01-01T12:38:27.678Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798786800000,
-      "to": 1798805323077,
+      "to": 1798807107678,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,13 +103,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -128,18 +128,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "(direct)",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -432,7 +444,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798805323077,
+      "to": 1798807107678,
       "current": {
         "totalLeads": 85,
         "contacted": 0,
@@ -1065,8 +1077,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798200523077,
-      "to": 1798805323077,
+      "from": 1798202307678,
+      "to": 1798807107678,
       "current": {
         "totalLeads": 92,
         "contacted": 0,
@@ -1387,8 +1399,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796213323077,
-      "to": 1798805323077,
+      "from": 1796215107678,
+      "to": 1798807107678,
       "current": {
         "totalLeads": 239,
         "contacted": 0,
@@ -1664,8 +1676,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791029323077,
-      "to": 1798805323077,
+      "from": 1791031107678,
+      "to": 1798807107678,
       "current": {
         "totalLeads": 246,
         "contacted": 0,
@@ -1925,7 +1937,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798786800000,
-      "to": 1798805323077,
+      "to": 1798807107678,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2365,7 +2377,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798786800000,
-      "to": 1798805323077,
+      "to": 1798807107678,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2790,7 +2802,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T12:08:43.077Z",
+    "checkedAt": "2027-01-01T12:38:27.678Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
