@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:37:52.978Z",
+  "generatedAt": "2027-01-01T14:07:45.955Z",
   "location": "Dumas & Sanclemente",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798779600000,
-      "to": 1798810672978,
+      "to": 1798812465955,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 3,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +133,16 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "PMAX- Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
+            "Google Ads Extension Number",
+            1,
+            0
+          ],
+          [
             "(direct)",
             1,
             0
@@ -141,17 +151,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            3,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 3,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            3,
             "newLeads",
             null
           ],
@@ -404,7 +414,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798810672978,
+      "to": 1798812465955,
       "current": {
         "totalLeads": 14,
         "contacted": 0,
@@ -872,8 +882,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798205872978,
-      "to": 1798810672978,
+      "from": 1798207665955,
+      "to": 1798812465955,
       "current": {
         "totalLeads": 18,
         "contacted": 0,
@@ -1104,10 +1114,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796218672978,
-      "to": 1798810672978,
+      "from": 1796220465955,
+      "to": 1798812465955,
       "current": {
-        "totalLeads": 85,
+        "totalLeads": 84,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1153,7 +1163,7 @@
           ],
           [
             "Google Business Profile - Fort Lauderdale",
-            9,
+            8,
             0
           ],
           [
@@ -1180,17 +1190,17 @@
         "byChannel": [
           [
             "Third Party",
-            85,
+            84,
             0
           ]
         ],
-        "attributedLeads": 85,
+        "attributedLeads": 84,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            85,
+            84,
             "newLeads",
             null
           ],
@@ -1233,7 +1243,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 40,
+        "totalLeads": 41,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1274,7 +1284,7 @@
           ],
           [
             "Google Business Profile - Fort Lauderdale",
-            9,
+            10,
             0
           ],
           [
@@ -1291,17 +1301,17 @@
         "byChannel": [
           [
             "Third Party",
-            40,
+            41,
             0
           ]
         ],
-        "attributedLeads": 40,
+        "attributedLeads": 41,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            40,
+            41,
             "newLeads",
             null
           ],
@@ -1346,8 +1356,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791034672978,
-      "to": 1798810672978,
+      "from": 1791036465955,
+      "to": 1798812465955,
       "current": {
         "totalLeads": 165,
         "contacted": 0,
@@ -1579,7 +1589,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798779600000,
-      "to": 1798810672978,
+      "to": 1798812465955,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -1996,7 +2006,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798779600000,
-      "to": 1798810672978,
+      "to": 1798812465955,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2393,7 +2403,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T13:37:52.978Z",
+    "checkedAt": "2027-01-01T14:07:45.955Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
