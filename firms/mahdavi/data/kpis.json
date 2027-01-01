@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:03:03.902Z",
+  "generatedAt": "2027-01-01T16:37:33.913Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798783200000,
-      "to": 1798819383902,
+      "to": 1798821453913,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -108,7 +108,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -138,6 +138,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Houston",
+            1,
+            0
+          ],
+          [
             "Facebook / META ads",
             1,
             0
@@ -146,17 +151,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -378,7 +383,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798437600000,
-      "to": 1798819383902,
+      "to": 1798821453913,
       "current": {
         "totalLeads": 31,
         "contacted": 0,
@@ -833,8 +838,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798214583902,
-      "to": 1798819383902,
+      "from": 1798216653913,
+      "to": 1798821453913,
       "current": {
         "totalLeads": 39,
         "contacted": 0,
@@ -940,7 +945,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 44,
+        "totalLeads": 43,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -976,7 +981,7 @@
           ],
           [
             "Facebook / META ads",
-            13,
+            12,
             0
           ],
           [
@@ -1013,17 +1018,17 @@
         "byChannel": [
           [
             "Third Party",
-            44,
+            43,
             0
           ]
         ],
-        "attributedLeads": 44,
+        "attributedLeads": 43,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            44,
+            43,
             "newLeads",
             null
           ],
@@ -1056,8 +1061,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796227383902,
-      "to": 1798819383902,
+      "from": 1796229453913,
+      "to": 1798821453913,
       "current": {
         "totalLeads": 198,
         "contacted": 0,
@@ -1334,8 +1339,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791043383902,
-      "to": 1798819383902,
+      "from": 1791045453913,
+      "to": 1798821453913,
       "current": {
         "totalLeads": 407,
         "contacted": 0,
@@ -1593,7 +1598,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798783200000,
-      "to": 1798819383902,
+      "to": 1798821453913,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -2044,7 +2049,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798783200000,
-      "to": 1798819383902,
+      "to": 1798821453913,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -2477,7 +2482,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T16:03:03.902Z",
+    "checkedAt": "2027-01-01T16:37:33.913Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

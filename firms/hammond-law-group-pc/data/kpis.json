@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:04:19.483Z",
+  "generatedAt": "2027-01-01T16:38:34.808Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798786800000,
-      "to": 1798819459483,
+      "to": 1798821514808,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 6,
+        "totalLeads": 8,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -134,6 +134,11 @@
         "bySource": [
           [
             "VA Only",
+            2,
+            0
+          ],
+          [
+            "Website - Colorado Springs",
             1,
             0
           ],
@@ -166,17 +171,17 @@
         "byChannel": [
           [
             "Third Party",
-            6,
+            8,
             0
           ]
         ],
-        "attributedLeads": 6,
+        "attributedLeads": 8,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            6,
+            8,
             "newLeads",
             null
           ],
@@ -469,7 +474,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798819459483,
+      "to": 1798821514808,
       "current": {
         "totalLeads": 85,
         "contacted": 0,
@@ -617,7 +622,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 60,
+        "totalLeads": 61,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -682,6 +687,11 @@
             0
           ],
           [
+            "google / organic",
+            2,
+            0
+          ],
+          [
             "Direct Mail",
             2,
             0
@@ -710,27 +720,22 @@
             "Professional Referral Life Well Lived",
             1,
             0
-          ],
-          [
-            "google / organic",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            60,
+            61,
             0
           ]
         ],
-        "attributedLeads": 60,
+        "attributedLeads": 61,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            60,
+            61,
             "newLeads",
             null
           ],
@@ -1102,10 +1107,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798214659483,
-      "to": 1798819459483,
+      "from": 1798216714808,
+      "to": 1798821514808,
       "current": {
-        "totalLeads": 92,
+        "totalLeads": 91,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1198,27 +1203,22 @@
             "Google Ads location extensions phone for GBP - Denver",
             1,
             0
-          ],
-          [
-            "google / organic",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            92,
+            91,
             0
           ]
         ],
-        "attributedLeads": 92,
+        "attributedLeads": 91,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            92,
+            91,
             "newLeads",
             null
           ],
@@ -1261,7 +1261,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 82,
+        "totalLeads": 83,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1316,6 +1316,11 @@
             0
           ],
           [
+            "google / organic",
+            4,
+            0
+          ],
+          [
             "(direct)",
             4,
             0
@@ -1327,11 +1332,6 @@
           ],
           [
             "Website Pool - Denver, CO",
-            3,
-            0
-          ],
-          [
-            "google / organic",
             3,
             0
           ],
@@ -1369,17 +1369,17 @@
         "byChannel": [
           [
             "Third Party",
-            82,
+            83,
             0
           ]
         ],
-        "attributedLeads": 82,
+        "attributedLeads": 83,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            82,
+            83,
             "newLeads",
             null
           ],
@@ -1424,8 +1424,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796227459483,
-      "to": 1798819459483,
+      "from": 1796229514808,
+      "to": 1798821514808,
       "current": {
         "totalLeads": 239,
         "contacted": 0,
@@ -1701,8 +1701,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791043459483,
-      "to": 1798819459483,
+      "from": 1791045514808,
+      "to": 1798821514808,
       "current": {
         "totalLeads": 246,
         "contacted": 0,
@@ -1962,7 +1962,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798786800000,
-      "to": 1798819459483,
+      "to": 1798821514808,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2402,7 +2402,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798786800000,
-      "to": 1798819459483,
+      "to": 1798821514808,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2827,7 +2827,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T16:04:19.483Z",
+    "checkedAt": "2027-01-01T16:38:34.808Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
