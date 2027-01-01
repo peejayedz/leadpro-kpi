@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:08:20.674Z",
+  "generatedAt": "2027-01-01T15:38:23.894Z",
   "location": "The Law Office of Polly Tatum",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798779600000,
-      "to": 1798816100674,
+      "to": 1798817903894,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +133,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Website Pool - Existing Clients (NEW/Active)",
+            1,
+            0
+          ],
+          [
             "Google Ads location extensions phone for GBP",
             1,
             0
@@ -141,17 +146,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -424,7 +429,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798816100674,
+      "to": 1798817903894,
       "current": {
         "totalLeads": 47,
         "contacted": 0,
@@ -567,7 +572,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 41,
+        "totalLeads": 42,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -617,13 +622,13 @@
             0
           ],
           [
-            "Justia",
+            "(direct)",
             4,
             0
           ],
           [
-            "(direct)",
-            3,
+            "Justia",
+            4,
             0
           ],
           [
@@ -645,17 +650,17 @@
         "byChannel": [
           [
             "Third Party",
-            41,
+            42,
             0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 42,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            41,
+            42,
             "newLeads",
             null
           ],
@@ -962,10 +967,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798211300674,
-      "to": 1798816100674,
+      "from": 1798213103894,
+      "to": 1798817903894,
       "current": {
-        "totalLeads": 52,
+        "totalLeads": 51,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1016,7 +1021,7 @@
           ],
           [
             "(direct)",
-            5,
+            4,
             0
           ],
           [
@@ -1053,17 +1058,17 @@
         "byChannel": [
           [
             "Third Party",
-            52,
+            51,
             0
           ]
         ],
-        "attributedLeads": 52,
+        "attributedLeads": 51,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            52,
+            51,
             "newLeads",
             null
           ],
@@ -1106,7 +1111,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 52,
+        "totalLeads": 50,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1137,17 +1142,17 @@
         "bySource": [
           [
             "Website Pool - Existing Clients (NEW/Active)",
-            13,
-            0
-          ],
-          [
-            "Google Business Profile - Worcester",
             12,
             0
           ],
           [
+            "Google Business Profile - Worcester",
+            11,
+            0
+          ],
+          [
             "Google Ads Extension Number",
-            8,
+            7,
             0
           ],
           [
@@ -1156,13 +1161,13 @@
             0
           ],
           [
-            "Justia",
+            "(direct)",
             5,
             0
           ],
           [
-            "(direct)",
-            4,
+            "Justia",
+            5,
             0
           ],
           [
@@ -1184,17 +1189,17 @@
         "byChannel": [
           [
             "Third Party",
-            52,
+            50,
             0
           ]
         ],
-        "attributedLeads": 52,
+        "attributedLeads": 50,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            52,
+            50,
             "newLeads",
             null
           ],
@@ -1239,8 +1244,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796224100674,
-      "to": 1798816100674,
+      "from": 1796225903894,
+      "to": 1798817903894,
       "current": {
         "totalLeads": 132,
         "contacted": 0,
@@ -1484,8 +1489,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791040100674,
-      "to": 1798816100674,
+      "from": 1791041903894,
+      "to": 1798817903894,
       "current": {
         "totalLeads": 132,
         "contacted": 0,
@@ -1730,7 +1735,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798779600000,
-      "to": 1798816100674,
+      "to": 1798817903894,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2138,7 +2143,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798779600000,
-      "to": 1798816100674,
+      "to": 1798817903894,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2560,7 +2565,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T15:08:20.674Z",
+    "checkedAt": "2027-01-01T15:38:23.894Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
