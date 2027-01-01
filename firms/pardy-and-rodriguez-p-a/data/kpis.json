@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:39:02.653Z",
+  "generatedAt": "2027-01-01T23:09:10.306Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798779600000,
-      "to": 1798843142653,
+      "to": 1798844950306,
       "current": {
         "totalLeads": 6,
         "contacted": 0,
@@ -491,7 +491,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798843142653,
+      "to": 1798844950306,
       "current": {
         "totalLeads": 63,
         "contacted": 0,
@@ -649,7 +649,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 53,
+        "totalLeads": 54,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -719,6 +719,11 @@
             0
           ],
           [
+            "(direct)",
+            2,
+            0
+          ],
+          [
             "GBP - Tampa",
             2,
             0
@@ -747,27 +752,22 @@
             "Google Ads location extensions phone for GBP - Davenport/Lakeland",
             1,
             0
-          ],
-          [
-            "(direct)",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            53,
+            54,
             0
           ]
         ],
-        "attributedLeads": 53,
+        "attributedLeads": 54,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            53,
+            54,
             "newLeads",
             null
           ],
@@ -1134,10 +1134,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798238342653,
-      "to": 1798843142653,
+      "from": 1798240150306,
+      "to": 1798844950306,
       "current": {
-        "totalLeads": 73,
+        "totalLeads": 72,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1217,11 +1217,6 @@
             0
           ],
           [
-            "(direct)",
-            2,
-            0
-          ],
-          [
             "Google Ads Assets - Toll Free 866",
             1,
             0
@@ -1235,22 +1230,27 @@
             "google / organic",
             1,
             0
+          ],
+          [
+            "(direct)",
+            1,
+            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            73,
+            72,
             0
           ]
         ],
-        "attributedLeads": 73,
+        "attributedLeads": 72,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            73,
+            72,
             "newLeads",
             null
           ],
@@ -1293,7 +1293,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 59,
+        "totalLeads": 60,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1353,6 +1353,11 @@
             0
           ],
           [
+            "(direct)",
+            3,
+            0
+          ],
+          [
             "GBP - Poinciana",
             3,
             0
@@ -1364,11 +1369,6 @@
           ],
           [
             "GBP - Tampa",
-            2,
-            0
-          ],
-          [
-            "(direct)",
             2,
             0
           ],
@@ -1411,17 +1411,17 @@
         "byChannel": [
           [
             "Third Party",
-            59,
+            60,
             0
           ]
         ],
-        "attributedLeads": 59,
+        "attributedLeads": 60,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            59,
+            60,
             "newLeads",
             null
           ],
@@ -1466,8 +1466,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796251142653,
-      "to": 1798843142653,
+      "from": 1796252950306,
+      "to": 1798844950306,
       "current": {
         "totalLeads": 197,
         "contacted": 0,
@@ -1731,8 +1731,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791067142653,
-      "to": 1798843142653,
+      "from": 1791068950306,
+      "to": 1798844950306,
       "current": {
         "totalLeads": 197,
         "contacted": 0,
@@ -1997,7 +1997,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798779600000,
-      "to": 1798843142653,
+      "to": 1798844950306,
       "current": {
         "totalLeads": 6,
         "contacted": 0,
@@ -2457,7 +2457,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798779600000,
-      "to": 1798843142653,
+      "to": 1798844950306,
       "current": {
         "totalLeads": 6,
         "contacted": 0,
@@ -2919,7 +2919,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T22:39:02.653Z",
+    "checkedAt": "2027-01-01T23:09:10.306Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
