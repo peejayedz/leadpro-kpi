@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:38:41.198Z",
+  "generatedAt": "2027-01-01T15:08:22.901Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798786800000,
-      "to": 1798814321198,
+      "to": 1798816102901,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +133,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "LFMP Newsletter",
+            1,
+            0
+          ],
+          [
             "LSA - Colorado Springs",
             1,
             0
@@ -151,17 +156,17 @@
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -454,7 +459,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798814321198,
+      "to": 1798816102901,
       "current": {
         "totalLeads": 85,
         "contacted": 0,
@@ -1087,8 +1092,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798209521198,
-      "to": 1798814321198,
+      "from": 1798211302901,
+      "to": 1798816102901,
       "current": {
         "totalLeads": 92,
         "contacted": 0,
@@ -1409,8 +1414,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796222321198,
-      "to": 1798814321198,
+      "from": 1796224102901,
+      "to": 1798816102901,
       "current": {
         "totalLeads": 239,
         "contacted": 0,
@@ -1686,8 +1691,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791038321198,
-      "to": 1798814321198,
+      "from": 1791040102901,
+      "to": 1798816102901,
       "current": {
         "totalLeads": 246,
         "contacted": 0,
@@ -1947,7 +1952,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798786800000,
-      "to": 1798814321198,
+      "to": 1798816102901,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2387,7 +2392,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798786800000,
-      "to": 1798814321198,
+      "to": 1798816102901,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2812,7 +2817,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T14:38:41.198Z",
+    "checkedAt": "2027-01-01T15:08:22.901Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
