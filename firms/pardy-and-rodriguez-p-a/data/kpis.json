@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:09:20.957Z",
+  "generatedAt": "2027-01-01T17:38:57.709Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798779600000,
-      "to": 1798823360957,
+      "to": 1798825137709,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Kissimmee",
+            1,
+            0
+          ],
+          [
             "Google Ads Assets - PMAX Only",
             1,
             0
@@ -62,17 +67,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -461,9 +466,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798823360957,
+      "to": 1798825137709,
       "current": {
-        "totalLeads": 58,
+        "totalLeads": 59,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -503,13 +508,13 @@
             0
           ],
           [
-            "Website Pool - New English",
+            "GBP - Kissimmee",
             6,
             0
           ],
           [
-            "GBP - Kissimmee",
-            5,
+            "Website Pool - New English",
+            6,
             0
           ],
           [
@@ -566,17 +571,17 @@
         "byChannel": [
           [
             "Third Party",
-            58,
+            59,
             0
           ]
         ],
-        "attributedLeads": 58,
+        "attributedLeads": 59,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            58,
+            59,
             "newLeads",
             null
           ],
@@ -1099,10 +1104,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798218560957,
-      "to": 1798823360957,
+      "from": 1798220337709,
+      "to": 1798825137709,
       "current": {
-        "totalLeads": 69,
+        "totalLeads": 70,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1143,7 +1148,7 @@
           ],
           [
             "GBP - Kissimmee",
-            6,
+            7,
             0
           ],
           [
@@ -1210,17 +1215,17 @@
         "byChannel": [
           [
             "Third Party",
-            69,
+            70,
             0
           ]
         ],
-        "attributedLeads": 69,
+        "attributedLeads": 70,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            69,
+            70,
             "newLeads",
             null
           ],
@@ -1263,7 +1268,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 70,
+        "totalLeads": 69,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1333,12 +1338,12 @@
             0
           ],
           [
-            "GBP - Lakeland",
-            4,
+            "GBP - Tampa",
+            3,
             0
           ],
           [
-            "GBP - Tampa",
+            "GBP - Lakeland",
             3,
             0
           ],
@@ -1376,17 +1381,17 @@
         "byChannel": [
           [
             "Third Party",
-            70,
+            69,
             0
           ]
         ],
-        "attributedLeads": 70,
+        "attributedLeads": 69,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            70,
+            69,
             "newLeads",
             null
           ],
@@ -1431,10 +1436,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796231360957,
-      "to": 1798823360957,
+      "from": 1796233137709,
+      "to": 1798825137709,
       "current": {
-        "totalLeads": 192,
+        "totalLeads": 193,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1479,13 +1484,13 @@
             0
           ],
           [
-            "GBP - Deltona",
+            "GBP - Kissimmee",
             21,
             0
           ],
           [
-            "GBP - Kissimmee",
-            20,
+            "GBP - Deltona",
+            21,
             0
           ],
           [
@@ -1562,17 +1567,17 @@
         "byChannel": [
           [
             "Third Party",
-            192,
+            193,
             0
           ]
         ],
-        "attributedLeads": 192,
+        "attributedLeads": 193,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            192,
+            193,
             "newLeads",
             null
           ],
@@ -1696,10 +1701,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791047360957,
-      "to": 1798823360957,
+      "from": 1791049137709,
+      "to": 1798825137709,
       "current": {
-        "totalLeads": 192,
+        "totalLeads": 193,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1744,13 +1749,13 @@
             0
           ],
           [
-            "GBP - Deltona",
+            "GBP - Kissimmee",
             21,
             0
           ],
           [
-            "GBP - Kissimmee",
-            20,
+            "GBP - Deltona",
+            21,
             0
           ],
           [
@@ -1827,17 +1832,17 @@
         "byChannel": [
           [
             "Third Party",
-            192,
+            193,
             0
           ]
         ],
-        "attributedLeads": 192,
+        "attributedLeads": 193,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            192,
+            193,
             "newLeads",
             null
           ],
@@ -1962,9 +1967,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798779600000,
-      "to": 1798823360957,
+      "to": 1798825137709,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1994,6 +1999,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Kissimmee",
+            1,
+            0
+          ],
+          [
             "Google Ads Assets - PMAX Only",
             1,
             0
@@ -2002,17 +2012,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -2402,9 +2412,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798779600000,
-      "to": 1798823360957,
+      "to": 1798825137709,
       "current": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2434,6 +2444,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "GBP - Kissimmee",
+            1,
+            0
+          ],
+          [
             "Google Ads Assets - PMAX Only",
             1,
             0
@@ -2442,17 +2457,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -2844,7 +2859,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T17:09:20.957Z",
+    "checkedAt": "2027-01-01T17:38:57.709Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
