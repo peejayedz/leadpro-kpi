@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:37:37.119Z",
+  "generatedAt": "2027-01-01T16:03:03.902Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798783200000,
-      "to": 1798817857119,
+      "to": 1798819383902,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -378,7 +378,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798437600000,
-      "to": 1798817857119,
+      "to": 1798819383902,
       "current": {
         "totalLeads": 31,
         "contacted": 0,
@@ -833,8 +833,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798213057119,
-      "to": 1798817857119,
+      "from": 1798214583902,
+      "to": 1798819383902,
       "current": {
         "totalLeads": 39,
         "contacted": 0,
@@ -1056,8 +1056,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796225857119,
-      "to": 1798817857119,
+      "from": 1796227383902,
+      "to": 1798819383902,
       "current": {
         "totalLeads": 198,
         "contacted": 0,
@@ -1334,8 +1334,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791041857119,
-      "to": 1798817857119,
+      "from": 1791043383902,
+      "to": 1798819383902,
       "current": {
         "totalLeads": 407,
         "contacted": 0,
@@ -1593,7 +1593,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798783200000,
-      "to": 1798817857119,
+      "to": 1798819383902,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -1679,7 +1679,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 1,
+        "totalLeads": 2,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1709,6 +1709,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Business Profile - Houston",
+            1,
+            0
+          ],
+          [
             "Website Number Pool - Houston",
             1,
             0
@@ -1717,17 +1722,17 @@
         "byChannel": [
           [
             "Third Party",
-            1,
+            2,
             0
           ]
         ],
-        "attributedLeads": 1,
+        "attributedLeads": 2,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            1,
+            2,
             "newLeads",
             null
           ],
@@ -2039,7 +2044,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798783200000,
-      "to": 1798817857119,
+      "to": 1798819383902,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -2472,7 +2477,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T15:37:37.119Z",
+    "checkedAt": "2027-01-01T16:03:03.902Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
