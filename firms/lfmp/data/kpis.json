@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:37:25.510Z",
+  "generatedAt": "2027-01-01T13:07:33.105Z",
   "location": "Law Firm Marketing Pros",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798779600000,
-      "to": 1798807045510,
+      "to": 1798808853105,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -384,7 +384,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798807045510,
+      "to": 1798808853105,
       "current": {
         "totalLeads": 25,
         "contacted": 0,
@@ -812,8 +812,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798202245510,
-      "to": 1798807045510,
+      "from": 1798204053105,
+      "to": 1798808853105,
       "current": {
         "totalLeads": 44,
         "contacted": 0,
@@ -916,9 +916,9 @@
         ]
       },
       "previous": {
-        "totalLeads": 46,
-        "contacted": 8,
-        "contactRatePct": 17.4,
+        "totalLeads": 44,
+        "contacted": 7,
+        "contactRatePct": 15.9,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
@@ -926,45 +926,45 @@
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
-        "qualified": 8,
+        "qualified": 7,
         "qualifiedPct": 100,
         "turnedAway": 0,
         "turnedAwayReasons": [],
-        "consultBooked": 8,
+        "consultBooked": 7,
         "bookRatePct": 100,
-        "bookedPast": 8,
-        "consultHeld": 8,
+        "bookedPast": 7,
+        "consultHeld": 7,
         "showRatePct": 100,
         "noShows": 0,
         "noShowPct": 0,
-        "agreementSent": 8,
+        "agreementSent": 7,
         "sentRatePct": 100,
         "signed": 7,
-        "signRatePct": 87.5,
-        "leadToSignedPct": 15.2,
+        "signRatePct": 100,
+        "leadToSignedPct": 15.9,
         "adSpend": null,
         "costPerSigned": null,
         "bySource": [
           [
             "[DLF] 2027 AI Ready Growth Kit",
-            38,
+            37,
             0
           ],
           [
             "System – Internal Notification",
-            8,
+            7,
             7
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            33,
+            32,
             0
           ],
           [
             "Unknown source",
-            7,
+            6,
             6
           ],
           [
@@ -978,43 +978,43 @@
             1
           ]
         ],
-        "attributedLeads": 39,
-        "stageMoved": 8,
-        "attributionPct": 84.8,
+        "attributedLeads": 38,
+        "stageMoved": 7,
+        "attributionPct": 86.4,
         "funnel": [
           [
             "New leads",
-            46,
+            44,
             "newLeads",
             null
           ],
           [
             "Contacted",
-            8,
+            7,
             "contacted",
             "of leads"
           ],
           [
             "Qualified",
-            8,
+            7,
             "qualified",
             "of contacted"
           ],
           [
             "Consult booked",
-            8,
+            7,
             "consultBooked",
             "of qualified"
           ],
           [
             "Consult held",
-            8,
+            7,
             "consultHeld",
             "of booked"
           ],
           [
             "Agreement sent",
-            8,
+            7,
             "agreementSent",
             "of held"
           ],
@@ -1029,8 +1029,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796215045510,
-      "to": 1798807045510,
+      "from": 1796216853105,
+      "to": 1798808853105,
       "current": {
         "totalLeads": 168,
         "contacted": 16,
@@ -1431,8 +1431,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791031045510,
-      "to": 1798807045510,
+      "from": 1791032853105,
+      "to": 1798808853105,
       "current": {
         "totalLeads": 301,
         "contacted": 31,
@@ -1799,7 +1799,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798779600000,
-      "to": 1798807045510,
+      "to": 1798808853105,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -2388,7 +2388,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798779600000,
-      "to": 1798807045510,
+      "to": 1798808853105,
       "current": {
         "totalLeads": 2,
         "contacted": 0,
@@ -2932,7 +2932,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T12:37:25.510Z",
+    "checkedAt": "2027-01-01T13:07:33.105Z",
     "counts": {
       "Call": 58,
       "SMS": 1,
