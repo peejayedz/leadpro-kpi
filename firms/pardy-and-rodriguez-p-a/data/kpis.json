@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:09:14.705Z",
+  "generatedAt": "2027-01-01T18:39:19.149Z",
   "location": "Pardy & Rodriguez, P.A.",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,9 +22,9 @@
     "today": {
       "label": "Today",
       "from": 1798779600000,
-      "to": 1798826954705,
+      "to": 1798828759149,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -54,6 +54,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Assets - PMAX Only",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             1,
             0
@@ -62,27 +67,22 @@
             "GBP - Kissimmee",
             1,
             0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -471,9 +471,9 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798826954705,
+      "to": 1798828759149,
       "current": {
-        "totalLeads": 60,
+        "totalLeads": 61,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -523,13 +523,13 @@
             0
           ],
           [
-            "GBP - Deltona",
+            "Google Ads Assets - PMAX Only",
             5,
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            4,
+            "GBP - Deltona",
+            5,
             0
           ],
           [
@@ -576,17 +576,17 @@
         "byChannel": [
           [
             "Third Party",
-            60,
+            61,
             0
           ]
         ],
-        "attributedLeads": 60,
+        "attributedLeads": 61,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            60,
+            61,
             "newLeads",
             null
           ],
@@ -1109,10 +1109,10 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798222154705,
-      "to": 1798826954705,
+      "from": 1798223959149,
+      "to": 1798828759149,
       "current": {
-        "totalLeads": 71,
+        "totalLeads": 72,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1168,7 +1168,7 @@
           ],
           [
             "Google Ads Assets - PMAX Only",
-            4,
+            5,
             0
           ],
           [
@@ -1220,17 +1220,17 @@
         "byChannel": [
           [
             "Third Party",
-            71,
+            72,
             0
           ]
         ],
-        "attributedLeads": 71,
+        "attributedLeads": 72,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            71,
+            72,
             "newLeads",
             null
           ],
@@ -1441,10 +1441,10 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796234954705,
-      "to": 1798826954705,
+      "from": 1796236759149,
+      "to": 1798828759149,
       "current": {
-        "totalLeads": 194,
+        "totalLeads": 195,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1499,13 +1499,13 @@
             0
           ],
           [
-            "GBP - Poinciana",
+            "Google Ads Assets - PMAX Only",
             11,
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            10,
+            "GBP - Poinciana",
+            11,
             0
           ],
           [
@@ -1572,17 +1572,17 @@
         "byChannel": [
           [
             "Third Party",
-            194,
+            195,
             0
           ]
         ],
-        "attributedLeads": 194,
+        "attributedLeads": 195,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            194,
+            195,
             "newLeads",
             null
           ],
@@ -1706,10 +1706,10 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791050954705,
-      "to": 1798826954705,
+      "from": 1791052759149,
+      "to": 1798828759149,
       "current": {
-        "totalLeads": 194,
+        "totalLeads": 195,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1764,13 +1764,13 @@
             0
           ],
           [
-            "GBP - Poinciana",
+            "Google Ads Assets - PMAX Only",
             11,
             0
           ],
           [
-            "Google Ads Assets - PMAX Only",
-            10,
+            "GBP - Poinciana",
+            11,
             0
           ],
           [
@@ -1837,17 +1837,17 @@
         "byChannel": [
           [
             "Third Party",
-            194,
+            195,
             0
           ]
         ],
-        "attributedLeads": 194,
+        "attributedLeads": 195,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            194,
+            195,
             "newLeads",
             null
           ],
@@ -1972,9 +1972,9 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798779600000,
-      "to": 1798826954705,
+      "to": 1798828759149,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2004,6 +2004,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Assets - PMAX Only",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             1,
             0
@@ -2012,27 +2017,22 @@
             "GBP - Kissimmee",
             1,
             0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -2422,9 +2422,9 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798779600000,
-      "to": 1798826954705,
+      "to": 1798828759149,
       "current": {
-        "totalLeads": 3,
+        "totalLeads": 4,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -2454,6 +2454,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "Google Ads Assets - PMAX Only",
+            2,
+            0
+          ],
+          [
             "GBP - Poinciana",
             1,
             0
@@ -2462,27 +2467,22 @@
             "GBP - Kissimmee",
             1,
             0
-          ],
-          [
-            "Google Ads Assets - PMAX Only",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            3,
+            4,
             0
           ]
         ],
-        "attributedLeads": 3,
+        "attributedLeads": 4,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            3,
+            4,
             "newLeads",
             null
           ],
@@ -2874,7 +2874,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T18:09:14.705Z",
+    "checkedAt": "2027-01-01T18:39:19.149Z",
     "counts": {
       "Call": 0,
       "SMS": 0,

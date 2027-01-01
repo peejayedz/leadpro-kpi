@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:07:27.640Z",
+  "generatedAt": "2027-01-01T18:37:42.604Z",
   "location": "The Mahdavi Law Firm",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798783200000,
-      "to": 1798826847640,
+      "to": 1798828662604,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -388,7 +388,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798437600000,
-      "to": 1798826847640,
+      "to": 1798828662604,
       "current": {
         "totalLeads": 32,
         "contacted": 0,
@@ -843,8 +843,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798222047640,
-      "to": 1798826847640,
+      "from": 1798223862604,
+      "to": 1798828662604,
       "current": {
         "totalLeads": 40,
         "contacted": 0,
@@ -950,7 +950,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 41,
+        "totalLeads": 40,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1013,27 +1013,22 @@
             "Google Ads Assets - PMAX Houston",
             1,
             0
-          ],
-          [
-            "Google Ads location extensions phone for GBP",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            41,
+            40,
             0
           ]
         ],
-        "attributedLeads": 41,
+        "attributedLeads": 40,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            41,
+            40,
             "newLeads",
             null
           ],
@@ -1066,8 +1061,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796234847640,
-      "to": 1798826847640,
+      "from": 1796236662604,
+      "to": 1798828662604,
       "current": {
         "totalLeads": 197,
         "contacted": 0,
@@ -1344,8 +1339,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791050847640,
-      "to": 1798826847640,
+      "from": 1791052662604,
+      "to": 1798828662604,
       "current": {
         "totalLeads": 408,
         "contacted": 0,
@@ -1603,7 +1598,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798783200000,
-      "to": 1798826847640,
+      "to": 1798828662604,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -2059,7 +2054,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798783200000,
-      "to": 1798826847640,
+      "to": 1798828662604,
       "current": {
         "totalLeads": 3,
         "contacted": 0,
@@ -2492,7 +2487,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T18:07:27.640Z",
+    "checkedAt": "2027-01-01T18:37:42.604Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
