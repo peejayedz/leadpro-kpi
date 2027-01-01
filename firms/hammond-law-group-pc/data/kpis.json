@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:38:42.308Z",
+  "generatedAt": "2027-01-01T19:08:58.937Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798786800000,
-      "to": 1798828722308,
+      "to": 1798830538937,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -103,7 +103,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 9,
+        "totalLeads": 10,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -133,6 +133,11 @@
         "costPerSigned": null,
         "bySource": [
           [
+            "LFMP Newsletter",
+            2,
+            0
+          ],
+          [
             "Website - Colorado Springs",
             2,
             0
@@ -144,11 +149,6 @@
           ],
           [
             "Google Ads Assets - Colorado Springs",
-            1,
-            0
-          ],
-          [
-            "LFMP Newsletter",
             1,
             0
           ],
@@ -171,17 +171,17 @@
         "byChannel": [
           [
             "Third Party",
-            9,
+            10,
             0
           ]
         ],
-        "attributedLeads": 9,
+        "attributedLeads": 10,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            9,
+            10,
             "newLeads",
             null
           ],
@@ -474,7 +474,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798828722308,
+      "to": 1798830538937,
       "current": {
         "totalLeads": 85,
         "contacted": 0,
@@ -1107,8 +1107,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798223922308,
-      "to": 1798828722308,
+      "from": 1798225738937,
+      "to": 1798830538937,
       "current": {
         "totalLeads": 91,
         "contacted": 0,
@@ -1261,7 +1261,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 80,
+        "totalLeads": 78,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1336,17 +1336,17 @@
             0
           ],
           [
-            "Google Ads Assets - Denver",
-            2,
-            0
-          ],
-          [
             "LFMP Newsletter",
             2,
             0
           ],
           [
             "google / cpc",
+            1,
+            0
+          ],
+          [
+            "Google Ads Assets - Denver",
             1,
             0
           ],
@@ -1359,27 +1359,22 @@
             "Professional Referral Life Well Lived",
             1,
             0
-          ],
-          [
-            "Google My Business - Denver",
-            1,
-            0
           ]
         ],
         "byChannel": [
           [
             "Third Party",
-            80,
+            78,
             0
           ]
         ],
-        "attributedLeads": 80,
+        "attributedLeads": 78,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            80,
+            78,
             "newLeads",
             null
           ],
@@ -1424,8 +1419,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796236722308,
-      "to": 1798828722308,
+      "from": 1796238538937,
+      "to": 1798830538937,
       "current": {
         "totalLeads": 239,
         "contacted": 0,
@@ -1701,8 +1696,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791052722308,
-      "to": 1798828722308,
+      "from": 1791054538937,
+      "to": 1798830538937,
       "current": {
         "totalLeads": 246,
         "contacted": 0,
@@ -1962,7 +1957,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798786800000,
-      "to": 1798828722308,
+      "to": 1798830538937,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2043,13 +2038,13 @@
         ]
       },
       "previous": {
-        "totalLeads": 0,
+        "totalLeads": 1,
         "contacted": 0,
-        "contactRatePct": null,
+        "contactRatePct": 0,
         "speedToLeadAvgMin": null,
         "speedMeasured": 0,
         "within5": 0,
-        "within5Pct": null,
+        "within5Pct": 0,
         "missedCalls": 0,
         "missedNotReturned": 0,
         "notInPipeline": 0,
@@ -2068,18 +2063,30 @@
         "sentRatePct": null,
         "signed": 0,
         "signRatePct": null,
-        "leadToSignedPct": null,
+        "leadToSignedPct": 0,
         "adSpend": null,
         "costPerSigned": null,
-        "bySource": [],
-        "byChannel": [],
-        "attributedLeads": 0,
+        "bySource": [
+          [
+            "Google My Business - Denver",
+            1,
+            0
+          ]
+        ],
+        "byChannel": [
+          [
+            "Third Party",
+            1,
+            0
+          ]
+        ],
+        "attributedLeads": 1,
         "stageMoved": 0,
-        "attributionPct": null,
+        "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            0,
+            1,
             "newLeads",
             null
           ],
@@ -2402,7 +2409,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798786800000,
-      "to": 1798828722308,
+      "to": 1798830538937,
       "current": {
         "totalLeads": 0,
         "contacted": 0,
@@ -2827,7 +2834,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-01T18:38:42.308Z",
+    "checkedAt": "2027-01-01T19:08:58.937Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
