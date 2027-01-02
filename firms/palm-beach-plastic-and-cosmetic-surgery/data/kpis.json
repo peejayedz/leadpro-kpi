@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:39:15.782Z",
+  "generatedAt": "2027-01-02T05:08:48.721Z",
   "location": "Palm Beach Plastic and Cosmetic Surgery",
   "targets": {
     "leadToSignedPct": 8,
@@ -41,8 +41,45 @@
   "periods": {
     "today": {
       "label": "Today",
+      "from": 1798866000000,
+      "to": 1798866528721,
+      "current": {
+        "totalLeads": 0,
+        "enquiries": 0,
+        "contacted": 0,
+        "booked": 0,
+        "attended": 0,
+        "yes": 0,
+        "done": 0,
+        "lost": 0,
+        "value": 0,
+        "showRatePct": null,
+        "noShows": null,
+        "noShowPct": null,
+        "yesPct": null,
+        "stageMoved": 0
+      },
+      "previous": {
+        "totalLeads": 0,
+        "enquiries": 0,
+        "contacted": 0,
+        "booked": 0,
+        "attended": 0,
+        "yes": 0,
+        "done": 0,
+        "lost": 0,
+        "value": 0,
+        "showRatePct": null,
+        "noShows": null,
+        "noShowPct": null,
+        "yesPct": null,
+        "stageMoved": 0
+      }
+    },
+    "yesterday": {
+      "label": "Yesterday",
       "from": 1798779600000,
-      "to": 1798864755782,
+      "to": 1798866000000,
       "current": {
         "totalLeads": 6,
         "enquiries": 6,
@@ -76,47 +113,10 @@
         "stageMoved": 0
       }
     },
-    "yesterday": {
-      "label": "Yesterday",
-      "from": 1798693200000,
-      "to": 1798779600000,
-      "current": {
-        "totalLeads": 5,
-        "enquiries": 5,
-        "contacted": 0,
-        "booked": 0,
-        "attended": 0,
-        "yes": 0,
-        "done": 0,
-        "lost": 0,
-        "value": 0,
-        "showRatePct": null,
-        "noShows": null,
-        "noShowPct": null,
-        "yesPct": 0,
-        "stageMoved": 0
-      },
-      "previous": {
-        "totalLeads": 5,
-        "enquiries": 5,
-        "contacted": 0,
-        "booked": 0,
-        "attended": 0,
-        "yes": 0,
-        "done": 0,
-        "lost": 0,
-        "value": 0,
-        "showRatePct": null,
-        "noShows": null,
-        "noShowPct": null,
-        "yesPct": 0,
-        "stageMoved": 0
-      }
-    },
     "thisWeek": {
       "label": "This week",
       "from": 1798434000000,
-      "to": 1798864755782,
+      "to": 1798866528721,
       "current": {
         "totalLeads": 25,
         "enquiries": 25,
@@ -189,8 +189,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798259955782,
-      "to": 1798864755782,
+      "from": 1798261728721,
+      "to": 1798866528721,
       "current": {
         "totalLeads": 33,
         "enquiries": 33,
@@ -226,8 +226,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796272755782,
-      "to": 1798864755782,
+      "from": 1796274528721,
+      "to": 1798866528721,
       "current": {
         "totalLeads": 131,
         "enquiries": 131,
@@ -263,8 +263,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791088755782,
-      "to": 1798864755782,
+      "from": 1791090528721,
+      "to": 1798866528721,
       "current": {
         "totalLeads": 414,
         "enquiries": 414,
@@ -301,7 +301,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798779600000,
-      "to": 1798864755782,
+      "to": 1798866528721,
       "current": {
         "totalLeads": 6,
         "enquiries": 6,
@@ -375,7 +375,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798779600000,
-      "to": 1798864755782,
+      "to": 1798866528721,
       "current": {
         "totalLeads": 6,
         "enquiries": 6,
@@ -451,7 +451,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-02T04:39:15.782Z",
+    "checkedAt": "2027-01-02T05:08:48.721Z",
     "holds": 0,
     "heldSince": null,
     "incomplete": false
