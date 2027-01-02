@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:08:38.724Z",
+  "generatedAt": "2027-01-02T02:38:35.186Z",
   "location": "Hammond Law Group PC",
   "targets": {
     "leadToSignedPct": 8,
@@ -22,7 +22,7 @@
     "today": {
       "label": "Today",
       "from": 1798786800000,
-      "to": 1798855718724,
+      "to": 1798857515186,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -491,7 +491,7 @@
     "thisWeek": {
       "label": "This week",
       "from": 1798441200000,
-      "to": 1798855718724,
+      "to": 1798857515186,
       "current": {
         "totalLeads": 86,
         "contacted": 0,
@@ -1124,8 +1124,8 @@
     },
     "last7": {
       "label": "Last 7 days",
-      "from": 1798250918724,
-      "to": 1798855718724,
+      "from": 1798252715186,
+      "to": 1798857515186,
       "current": {
         "totalLeads": 89,
         "contacted": 0,
@@ -1278,7 +1278,7 @@
         ]
       },
       "previous": {
-        "totalLeads": 68,
+        "totalLeads": 67,
         "contacted": 0,
         "contactRatePct": 0,
         "speedToLeadAvgMin": null,
@@ -1338,11 +1338,6 @@
             0
           ],
           [
-            "Direct Mail",
-            3,
-            0
-          ],
-          [
             "Website Pool - Denver, CO",
             3,
             0
@@ -1350,6 +1345,11 @@
           [
             "Google Ads Assets - Colorado Springs",
             3,
+            0
+          ],
+          [
+            "Direct Mail",
+            2,
             0
           ],
           [
@@ -1381,17 +1381,17 @@
         "byChannel": [
           [
             "Third Party",
-            68,
+            67,
             0
           ]
         ],
-        "attributedLeads": 68,
+        "attributedLeads": 67,
         "stageMoved": 0,
         "attributionPct": 100,
         "funnel": [
           [
             "New leads",
-            68,
+            67,
             "newLeads",
             null
           ],
@@ -1436,8 +1436,8 @@
     },
     "last30": {
       "label": "Last 30 days",
-      "from": 1796263718724,
-      "to": 1798855718724,
+      "from": 1796265515186,
+      "to": 1798857515186,
       "current": {
         "totalLeads": 240,
         "contacted": 0,
@@ -1713,8 +1713,8 @@
     },
     "last90": {
       "label": "Last 90 days",
-      "from": 1791079718724,
-      "to": 1798855718724,
+      "from": 1791081515186,
+      "to": 1798857515186,
       "current": {
         "totalLeads": 247,
         "contacted": 0,
@@ -1974,7 +1974,7 @@
     "thisMonth": {
       "label": "This month",
       "from": 1798786800000,
-      "to": 1798855718724,
+      "to": 1798857515186,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -2438,7 +2438,7 @@
     "thisQuarter": {
       "label": "This quarter",
       "from": 1798786800000,
-      "to": 1798855718724,
+      "to": 1798857515186,
       "current": {
         "totalLeads": 1,
         "contacted": 0,
@@ -2875,7 +2875,7 @@
     "graduatedAt": null
   },
   "sync": {
-    "checkedAt": "2027-01-02T02:08:38.724Z",
+    "checkedAt": "2027-01-02T02:38:35.186Z",
     "counts": {
       "Call": 0,
       "SMS": 0,
